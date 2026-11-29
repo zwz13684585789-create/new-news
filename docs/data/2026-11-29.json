@@ -1,0 +1,868 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:45:20+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "内塔尼亚胡提议与艾森科特轮值总理",
+      "facts": [
+        "以色列看守总理内塔尼亚胡提议与反对派领导人加迪·艾森科特轮流担任总理，并称后者可先上任。",
+        "艾森科特随后邀请内塔尼亚胡立即举行会谈，讨论组建联合政府事宜。",
+        "《耶路撒冷邮报》社论指出，无论艾森科特选择与利库德集团联合还是组建其他联盟，下届政府都需要明确议程。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "社论强调下届政府需明确议程，而非仅以推翻内塔尼亚胡为目标。",
+          "url": "https://www.jpost.com/opinion/article-916399"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出内塔尼亚胡为生存而战，提出与艾森科特分享总理职位。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "详述内塔尼亚胡提议艾森科特先任总理、两人轮流执政的具体安排。",
+          "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦艾森科特在内塔尼亚胡提议联合政府后邀请其立即会谈。",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦内塔尼亚胡为政治生存提出轮值方案及艾森科特回应；《耶路撒冷邮报》额外强调下届政府需超越“倒内塔尼亚胡”的共识。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Israel's next government needs more than an agreement to oust Netanyahu - editorial",
+          "summary": "Israel needs more than a government without Netanyahu. Whether Eisenkot chooses unity with Likud or a coalition of unlikely partners, the next government will need a clear agenda.",
+          "url": "https://www.jpost.com/opinion/article-916399"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Netanyahu proposes rotational govt as he fights for survival",
+          "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+          "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu on Saturday offered to make way for opposition leader Gadi Eisenkot, saying his rival could take office first if the two agree to alternate as prime minister. Netanyahu said threats to the country's very existence justified dropping the custom that the biggest party leads the government.",
+          "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu’s party said he would meet Eisenkot for coalition talks early on Sunday. Continue reading...",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ],
+      "_score": 69.86
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "台湾地方选举后北京重申统一立场",
+      "facts": [
+        "台湾举行地方选举，选出市长及其他地方领导人，民进党获得十年来最佳地方选举结果。",
+        "北京在选举后警告“统一”不可阻挡，并重申台湾是其领土、从未放弃使用武力。",
+        "台北方面呼吁北京以务实态度对待选举结果并展开对话。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "报道北京警告统一不可阻挡，并重申对台领土主张与武力选项。",
+          "url": "https://www.jpost.com/international/article-916411"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出北京坚持“统一”及台北呼吁务实对话的回应。",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以台北直播形式报道台湾地方选举投票。",
+          "url": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以“民主胜利”为框架，强调民进党获十年来最佳地方选举结果。",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        }
+      ],
+      "framing": "各来源叙事差异明显：《卫报》以“民主胜利”框架突出民进党胜选；《耶路撒冷邮报》与半岛电视台侧重北京“统一”警告；法国24台仅提供台北直播，未展开立场。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "China warns 'reunification' cannot be stopped following Taiwan's local elections",
+          "summary": "China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring Taiwan under its control. Taiwan's government rejects Beijing's territorial claims.",
+          "url": "https://www.jpost.com/international/article-916411"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+          "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Taiwan holds elections to choose mayors and other local leaders",
+          "summary": "Jan Camenzind Broomby is live from Taipei, Taiwan.",
+          "url": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        }
+      ],
+      "_score": 69.64
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "西班牙大选投票，极右翼或首次入阁",
+      "facts": [
+        "西班牙周日举行大选，民调显示保守派人民党可能获胜，但需与极右翼Vox联合才能执政。",
+        "社会党首相桑切斯表示其党内民调仍显示社会党领先，寻求连任。",
+        "若右翼上台，可能影响西班牙在移民、防务及加沙战争等议题上的欧盟立场。"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "称选举可能使保守派与崛起的极右翼Vox联合执政。",
+          "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出极右翼半世纪来首次有望进入政府，桑切斯寻求连任。",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "从欧洲视角分析西班牙右转对移民、防务和加沙政策的影响。",
+          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调极右翼自佛朗哥以来首次可能执政，桑切斯豪赌面临失败。",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦极右翼Vox可能首次进入政府；《卫报》与半岛电视台强调“自佛朗哥以来首次”，德国之声则从欧洲影响角度切入。",
+      "items": [
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Spain votes in election that could see far-right Vox enter government",
+          "summary": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a clear pathway to forming government.",
+          "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Spain votes as far right eyes first government role in half a century",
+          "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "As Spain votes, what could change for Europe?",
+          "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
+          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Spain to vote in election that could put far right in power for first time since Franco",
+          "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        }
+      ],
+      "_score": 63.91
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "乌克兰多地遇袭至少九名平民死亡",
+      "facts": [
+        "乌克兰多地遭袭，切尔尼希夫等地至少九名平民死亡；乌方无人机袭击俄占扎波罗热造成两人死亡。",
+        "俄罗斯称击落接近创纪录数量的无人机。",
+        "有报道称乌克兰使用以色列技术对俄发动重大攻击，同时星链服务面临速度限制。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "报道乌克兰多地遇袭致九名平民死亡，俄方击落近创纪录无人机。",
+          "url": "https://www.channelnewsasia.com/world/least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-drones-6589491"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "称乌克兰使用以色列技术发动重大攻击，并提及星链速度限制。",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916388"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "聚焦乌克兰无人机专长与欧洲国家扩大无人机合作。",
+          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "framing": "各来源角度分散：Channel NewsAsia聚焦伤亡与无人机拦截；《耶路撒冷邮报》侧重以色列技术与星链限制；德国之声关注乌克兰无人机专长与国际联盟。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones",
+          "summary": "Nine civilians die across Ukraine as Russian strikes hit Chernihiv and a Ukrainian drone strike kills two in occupied Zaporizhzhia.",
+          "url": "https://www.channelnewsasia.com/world/least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-drones-6589491"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Ukraine used Israeli technology for major attack on Russia amid Starlink speed limit - report",
+          "summary": "The Ukrainian military is being forced to consider alternative satellite communications networks as Elon Musk's Starshield has imposed speed limits on the service.",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916388"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "Ukraine's expertise comes in handy for international drone alliances",
+          "summary": "Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.",
+          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "_score": 52.49
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "华尔街感恩节缩短交易周大幅反弹",
+      "facts": [
+        "华尔街在感恩节缩短的交易周内大幅反弹，标普500指数创一年多来最大周涨幅。",
+        "投资者重返此前受挫的AI股票，推动市场回升。",
+        "另一条报道回顾美国军队在战争期间为部队运送感恩节晚餐的历史传统。"
+      ],
+      "sources": [
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "强调标普500创一年多最大周涨幅，投资者重返AI股票。",
+          "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "回顾从内战到越战美军为部队运送感恩节晚餐的传统。",
+          "url": "https://www.foxnews.com/politics/turkey-shortages-helicopter-deliveries-extraordinary-history-thanksgiving-war"
+        }
+      ],
+      "framing": "两条来源角度不同：Fox Business聚焦市场反弹与AI股回升；Fox News则讲述战时感恩节传统，与市场无直接关联。",
+      "items": [
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
+          "summary": "Wall Street staged a strong comeback as the S&P 500 posted its largest weekly gain in more than a year, with investors returning to battered AI stocks.",
+          "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "From turkey shortages to helicopter deliveries: The extraordinary history of Thanksgiving during war",
+          "summary": "The U.S. military has delivered Thanksgiving dinner to troops from Civil War Union troops to Vietnam's War Zone D, a tradition born in wartime.",
+          "url": "https://www.foxnews.com/politics/turkey-shortages-helicopter-deliveries-extraordinary-history-thanksgiving-war"
+        }
+      ],
+      "_score": 29.21
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "国际能源署警告欧洲寒冬或推高能源价格",
+      "facts": [
+        "国际能源署署长法提赫·比罗尔警告，欧洲严寒冬季可能推动能源价格“进一步上涨”。",
+        "比罗尔表示，“无法想象”能源系统将回到战前状态。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "引述国际能源署署长警告，寒冬或使能源价格更高，系统难回战前。",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.87
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "金融高管支撑香港豪宅市场但持续性存疑",
+      "facts": [
+        "香港不断扩大的金融高管群体正支撑豪宅市场，尤其在租赁板块。",
+        "分析师对需求能否在明年持续存在分歧，部分归因于北京收紧资本管制措施。",
+        "报道未提供具体成交或价格数据。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "探讨金融高管对香港豪宅租赁市场的支撑及明年可持续性分歧。",
+          "url": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
+          "summary": "Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sector surged 20 per cent to HK$42.2 trillion (US$5.4 trillion) in 2025, according to the Securities and Futures Commission. Assets managed by private banks and family offices, a major driver of luxury...",
+          "url": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last"
+        }
+      ],
+      "_score": 27.87
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "香港市建局项目中标价低于市场估值22%",
+      "facts": [
+        "香港市建局本月早些时候以低于市场估值22%的价格批出土瓜湾道/荣光街发展项目。",
+        "报道称这反映市场分化：核心地段仍可获高价，其他区域则常低于估值。",
+        "报道未披露具体中标金额或估值数字。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "分析市建局项目中标价低于估值22%所反映的市场分化现象。",
+          "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
+          "summary": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts. The project drew just three bids on November 11, when the tender submission closed, and the land sold for HK$2.69 billion (US$343.5 million) – or about HK$5,068 per square foot across its...",
+          "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation"
+        }
+      ],
+      "_score": 27.21
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "卡塔尔站排位后两车手受罚，拉塞尔夺杆",
+      "facts": [
+        "哈斯新秀拉斐尔·卡马拉因在Q2阻挡加布里埃尔·博尔托莱托被罚退后三位发车。",
+        "另一名在拉斯维加斯站发生冲突的车手同样在卡塔尔站面临发车格处罚。",
+        "乔治·拉塞尔在卡塔尔站排位赛中击败队友基米·安东内利夺得杆位，梅赛德斯包揽头排。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "报道卡塔尔站发车格因两起处罚调整，提及拉斯维加斯冲突车手。",
+          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称卡马拉因阻挡博尔托莱托被罚卡塔尔站退后三位。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "确认卡马拉在Q2事件后被处以发车格处罚。",
+          "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "详述卡马拉在Q2末弯阻挡博尔托莱托，被罚退后三位。",
+          "url": "https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/10878798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "各来源角度接近，均报道卡马拉因阻挡被罚；The Race提及两名车手受罚，Sky Sports与Motorsport.com详述卡马拉与博尔托莱托事件，Formula1.com确认处罚。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "F1 2026 Qatar GP starting grid after two penalties",
+          "summary": "Two drivers who clashed during the previous F1 race in Las Vegas both have grid penalties for the Qatar GP",
+          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Camara given Qatar GP three-place grid drop for impeding Bortoleto",
+          "summary": "",
+          "url": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Camara handed penalty after Qatar Qualifying incident",
+          "summary": "Haas' Rafael Camara is set to serve a penalty following an incident during Q2 of Qualifying for the Qatar Grand Prix.",
+          "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying",
+          "summary": "Haas rookie Rafael Camara has received a three-place grid drop for impeding fellow Brazilian Gabriel Bortoleto in qualifying at Formula 1's Qatar Grand Prix. Approaching the Lusail circuit's final corner on his first Q2 run, Audi's Bortoleto suddenly came across Haas driver Camara, who had already finished his lap and was slowly cruising back to the pits. Bortoleto had to back off, yelling ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/10878798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 68.66
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "卡塔尔站排位赛：拉塞尔杆位，轮胎策略受关注",
+      "facts": [
+        "乔治·拉塞尔在卡塔尔站排位赛夺得杆位，梅赛德斯包揽头排。",
+        "F1官网分析正赛轮胎策略与进站选项。",
+        "Motorsport.com发布各车队队友排位对决记录，不计发车格处罚。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "评选卡塔尔站排位赛的赢家与输家，拉塞尔夺杆。",
+          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "提供卡塔尔站排位赛集锦。",
+          "url": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "分析正赛可用的轮胎与进站策略选项。",
+          "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "发布卡塔尔站队友排位对决数据，排除发车格处罚影响。",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "各来源角度不同：The Race评析排位赛赢家与输家；Sky Sports提供集锦；F1官网聚焦轮胎策略；Motorsport.com统计队友排位对决。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Winners and losers from F1 2026 Qatar Grand Prix qualifying",
+          "summary": "Our winners and losers from qualifying in Qatar, where George Russell took pole",
+          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Qatar Grand Prix - Qualifying Highlights",
+          "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
+          "url": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "What are the tyre strategy options for the Qatar Grand Prix?",
+          "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
+          "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 2026 qualifying head-to-head: Qatar GP",
+          "summary": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying results so that grid penalties don't alter the statistics. When a driver can't put in a representative lap time due to a technical issue or an incident, this will be mentioned in the table. Read ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 68.48
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "拉塞尔卡塔尔站夺杆，安东内利头排",
+      "facts": [
+        "乔治·拉塞尔在卡塔尔站排位赛中以0.128秒优势击败队友基米·安东内利，夺得杆位。",
+        "梅赛德斯包揽头排，兰多·诺里斯第三，奥斯卡·皮亚斯特里第四。",
+        "拉塞尔赛后开玩笑称“别撞墙”，其近一个月周六速度出色但周日转化不佳。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称拉塞尔表现出色，击败队友安东内利夺卡塔尔站杆位。",
+          "url": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "引述拉塞尔玩笑“别撞墙”，并提及其周六快但周日转化难。",
+          "url": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "直播报道拉塞尔以0.128秒优势夺杆，诺里斯第三、皮亚斯特里第四。",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道拉塞尔领先安东内利，梅赛德斯包揽头排。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源角度接近，均突出拉塞尔击败安东内利夺杆、梅赛德斯包揽头排；Motorsport.com额外提及拉塞尔周日转化问题。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
+          "summary": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position.",
+          "url": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "George Russell sets a low bar after Qatar pole with joke response: \"Keep it out the wall\"",
+          "summary": "George Russell has spent the last month proving there is nothing wrong with his Saturday speed. Turning those front-row performances into clean Sunday trophies has been an entirely different story. After trailing team-mate Kimi Antonelli through all three practice sessions at the Losail International Circuit, Russell flipped the script when qualifying began Saturday night - topping Q1, Q2, and ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Qatar Grand Prix: George Russell takes F1 pole from Kimi Antonelli – as it happened",
+          "summary": "Russell faster by 0.128 in Mercedes front-row lockout Lando Norris third with Oscar Piastri fourth Oscar Piastri chatting to Ted Kravitz. Says McLaren are on the right path, but still work to be done. He will be having his first Christmas outside Australia. Breaking, breaking: he does not like brussels sprouts. What abut the drivers? Russell could really do with bettering Verstappen and a few others this weekend, and move up to third in the standings before Abu Dhabi. He is in fourth, level with Lando Norris and th",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Russell beats champion Antonelli to Qatar pole",
+          "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 68.42
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "安东内利对梅赛德斯排位策略不满",
+      "facts": [
+        "基米·安东内利对梅赛德斯未满足其Q3最后一次跑位的赛道位置请求表示不满，称将与车队复盘。",
+        "梅赛德斯领队托托·沃尔夫解释了车队为何在排位赛中违背安东内利意愿。",
+        "安东内利在卡塔尔站练习赛中为梅赛德斯完成三节最快，但排位赛负于拉塞尔。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称安东内利对梅赛德斯未满足其赛道位置请求感到沮丧，欲复盘。",
+          "url": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "解释沃尔夫为何在Q3违背安东内利意愿，梅赛德斯仍包揽头排。",
+          "url": "https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "报道安东内利在卡塔尔站练习赛中为梅赛德斯完成三节最快。",
+          "url": "https://www.the-race.com/formula-1/antonelli-and-mercedes-sweep-qatar-gp-practice/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称世界冠军安东内利在受干扰的二练中领先队友拉塞尔。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦安东内利对车队Q3策略不满及沃尔夫解释；The Race与BBC则侧重练习赛梅赛德斯速度。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Frustrated Antonelli left unhappy with Mercedes decision",
+          "summary": "A frustrated Kimi Antonelli said he wanted to \"review\" with Mercedes why they did not grant his track-positioning request for the final run of a Qatar Grand Prix qualifying session in which he was beaten to pole position by team-mate George Russell.",
+          "url": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Why Mercedes caused an unhappy Kimi Antonelli in Q3 at F1's Qatar GP",
+          "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Antonelli and Mercedes sweep Qatar GP practice",
+          "summary": "Kimi Antonelli completed a hattrick of practice sweeps for Mercedes in Qatar.",
+          "url": "https://www.the-race.com/formula-1/antonelli-and-mercedes-sweep-qatar-gp-practice/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Mercedes set pace in eventful Qatar second practice",
+          "summary": "World champion Kimi Antonelli sets the pace ahead of Mercedes team-mate George Russell in a disrupted second practice at the Qatar Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 62.51
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "OpenAI反诉苹果窃取商业秘密",
+      "facts": [
+        "OpenAI对苹果提起反诉，指控苹果“非法施压供应商”并窃取商业秘密。",
+        "此反诉源于苹果今年夏天先起诉OpenAI。",
+        "OpenAI还指控苹果通过前员工获取商业秘密，并劝阻硬件供应商与OpenAI合作。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "突出OpenAI反诉指控苹果“非法施压供应商”。",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称OpenAI反诉苹果窃取商业秘密并施压硬件供应商。",
+          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道OpenAI反诉苹果，称其通过前员工窃取商业秘密。",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源角度接近，均报道OpenAI反诉苹果窃取商业秘密；TechCrunch突出“非法施压供应商”，BBC提及前员工途径。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future OpenAI devices. The suit, filed in northern California federal court, comes after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology. Continue reading...",
+          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.84
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "黄仁勋回归英伟达，AI市场期待提振",
+      "facts": [
+        "黄仁勋于11月23日被英伟达董事会恢复职务后，公司股价上涨31.5%。",
+        "美国总统特朗普对黄仁勋回归表示欢迎，将其领导力与美国繁荣相联系。",
+        "CNBC指出AI股票近期下跌，投资者质疑AI热潮可持续性。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "问黄仁勋回归能否成为疲软AI市场所需火花，提及AI股近期下跌。",
+          "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道黄仁勋回归后英伟达股价涨31.5%，但称美国仍需B计划。",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3375731/jensen-huang-back-nvidia-us-still-needs-plan-b"
+        }
+      ],
+      "framing": "两条来源角度不同：CNBC聚焦黄仁勋回归能否提振摇摇欲坠的AI市场；南华早报则称美国仍需“B计划”，并提及股价涨幅与特朗普反应。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+          "summary": "AI stocks have fallen in recent times as investors question the sustainability of the AI boom.",
+          "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Jensen Huang is back at Nvidia, but the US still needs a plan B",
+          "summary": "Jensen Huang is back at Nvidia, and investors have delivered their verdict. After the board reinstated him on November 23, shares rose 31.5 per cent. US President Donald Trump welcomed the decision, linking Huang’s leadership to the prosperity of the American economy. The board said meetings with Huang had satisfied it about his candour and ability to lead. Input from senior US officials reassured directors that his return posed no national security risk. The independent investigation into...",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3375731/jensen-huang-back-nvidia-us-still-needs-plan-b"
+        }
+      ],
+      "_score": 30.87
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "中国AI芯片热潮推升相关股票",
+      "facts": [
+        "中国芯片股录得史上最大单日涨幅，因北京释放更广泛市场支持信号。",
+        "中国家电制造商九阳股份因AI芯片热潮飙升370%，尽管其主业为豆浆机等家电。",
+        "散户投资者争相寻求GPU相关敞口，甚至转向“粮食加工单元”概念。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道中国芯片股创史上最大单日涨幅，因北京释放市场支持信号。",
+          "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以九阳股份飙升370%为例，解析散户追逐GPU概念。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390"
+        }
+      ],
+      "framing": "两条来源角度不同：CNBC聚焦政策信号与芯片股整体大涨；南华早报以九阳个案切入，突出散户对GPU概念的追逐。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+          "summary": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.",
+          "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Why did an AI chip frenzy send a Chinese blender maker’s stock soaring 370%?",
+          "summary": "China’s artificial intelligence boom has sent retail investors scrambling for exposure to graphics processing units (GPUs) – even if it means settling for “grain processing units” instead. Shares of Joyoung, a Chinese home appliance maker best known for its soy milk makers, surged to an all-time high of 45.54 yuan during Friday trading, extending a five-day winning streak. The Shenzhen-listed stock later gave back some of the gains to close 0.6 per cent higher at 42.15 yuan. The rally caps an...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390"
+        }
+      ],
+      "_score": 30.58
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "AI用于解决医护人员排班难题",
+      "facts": [
+        "健康科技公司与医院正使用AI构建员工排班表。",
+        "AI应用旨在减少临床医生花在文书工作上的时间。",
+        "报道未提供具体医院名称或效率提升数据。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道AI被用于医院排班与减少临床医生文书时间。",
+          "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+          "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+          "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+        }
+      ],
+      "_score": 27.87
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 286,
+    "clusters": 185,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 3.0
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "AI 单一来源条目：A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——以色列组阁博弈、台湾地方选举后的两岸表态、西班牙大选与乌克兰战事——均围绕权力重组与安全焦虑展开；经济线聚焦能源与楼市分化，F1线呈现梅赛德斯内部竞争与判罚争议，AI线则交织法律诉讼与市场狂热。各线共同点是：旧秩序承压，新变量尚未定型。",
+  "takeaways": [
+    "以色列轮值总理提议与艾森科特互让首任，反映内塔尼亚胡在选举压力下以制度安排换取生存空间。",
+    "台湾地方选举结果与北京“统一不可阻挡”表态形成张力，双方均未关闭对话窗口但立场未松动。",
+    "西班牙右翼与极右翼联合执政可能性上升，欧洲移民与防务政策或面临连锁调整。",
+    "F1卡塔尔站梅赛德斯包揽头排，但安东内利对车队策略不满，内部张力可能影响正赛执行。"
+  ]
+}
