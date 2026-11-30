@@ -1,0 +1,816 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:27:22+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "西班牙大选右转，Vox或首次进入中央政府",
+      "facts": [
+        "西班牙人民党与极右翼Vox党若达成联盟，有望在议会获得多数席位。",
+        "Vox可能自1975年西班牙恢复民主以来首次进入国家政府。",
+        "首相桑切斯已致电人民党领导人费霍表示祝贺，其自2018年以来一直领导少数派政府。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦极右翼51年来首次有望在权力中扮演角色。",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调西班牙右转并赋予Vox造王者角色。",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出人民党获胜并可能首次将极右翼带入政府。",
+          "url": "https://www.jpost.com/international/article-916528"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "以选举夜最大赢家与输家盘点历史性右转。",
+          "url": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "framing": "各来源均聚焦右转与Vox的造王者角色，但BBC强调51年来首次，Al Jazeera突出 swings，耶路撒冷邮报关联佛朗哥时代，Politico以赢家输家框架呈现。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Spain's far right eyeing role in power for first time in 51 years",
+          "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Spain swings to the right, handing Vox kingmaker role",
+          "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Spain's PP wins election, may bring far Right into government for first time since Franco",
+          "summary": "Prime Minister Pedro Sanchez, who has governed with fragile minority coalitions since 2018, said in a speech he had called PP leader Alberto Nuñez Feijoo to congratulate him.",
+          "url": "https://www.jpost.com/international/article-916528"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "The biggest winners and losers of Spain’s election night",
+          "summary": "We take stock of who’s up and who’s down after the country saw a historic shift to the right.",
+          "url": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "_score": 69.77
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "以色列批准国际稳定部队试点进入加沙",
+      "facts": [
+        "以色列看守政府宣布批准国际稳定部队在加沙地带进行试点部署。",
+        "该多国部队是美国斡旋达成的2025年停火协议的一部分。",
+        "耶路撒冷邮报分析称，解除哈马斯武装的路径仍不清晰，计划进入下一阶段面临困难。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "分析停火一年后解除哈马斯武装路径仍不清晰。",
+          "url": "https://www.jpost.com/middle-east/article-916549"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "报道以色列内阁批准外国部队试点进入加沙。",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "称以色列授权稳定部队试点部署以解除哈马斯武装。",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+        }
+      ],
+      "framing": "Al Jazeera与France 24聚焦以色列批准试点部署，耶路撒冷邮报则分析解除武装的困境，角度差异明显。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "A year into the Gaza ceasefire, the path to disarming Hamas remains unclear - analysis",
+          "summary": "The challenge in Gaza remains a Catch-22. Without clear, achievable goals, it’s difficult to see how the disarmament plan can move to the next phase.",
+          "url": "https://www.jpost.com/middle-east/article-916549"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+          "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+          "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government said the pilot deployment has one mission: “disarming Hamas”.",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+        }
+      ],
+      "_score": 59.9
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "艾森科特淡化与内塔尼亚胡组建联合政府选项",
+      "facts": [
+        "艾森科特与内塔尼亚胡会面后，似乎对组建联合政府持保留态度。",
+        "内塔尼亚胡为政治生存提出与主要对手轮换最高职位的方案。",
+        "耶路撒冷邮报分析称，艾森科特若崛起可能重塑以色列对伊朗的打击方式。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "分析艾森科特崛起可能重塑以色列打击伊朗的方式。",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916514"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道艾森科特与内塔尼亚胡会面后淡化联合政府选项。",
+          "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称艾森科特似乎拒绝内塔尼亚胡推动的联合政府协议。",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ],
+      "framing": "France 24与卫报均聚焦艾森科特淡化联合政府选项，耶路撒冷邮报则分析其对伊朗政策的潜在影响，角度侧重不同。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran - analysis",
+          "summary": "Like Netanyahu, Eisenkot opposes a deal that merely delays Iran's nuclear threat, but prefers to challenge Washington behind closed doors rather than publicly.",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916514"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+          "summary": "Joshua Leifer, journalist and columnist, and Noga Tarnopolsky, our correspondent in Jerusalem, are with us.",
+          "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+          "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday m",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ],
+      "_score": 57.98
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "金正恩应习近平邀请访华，系年内第二次会面",
+      "facts": [
+        "朝中两国官方媒体周一报道，金正恩应习近平邀请将访问中国，未公布日期。",
+        "此次访问将是金正恩自2011年上台以来第七次访华。",
+        "BBC称此访将是金正恩今年第二次与习近平会面，此前习近平于6月访问平壤。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称此访是金正恩今年第二次与习近平会面。",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道金正恩将赴华国事访问，提及火车与金特会猜测。",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "称金正恩应习近平邀请访华，系上台后第七次。",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+        }
+      ],
+      "framing": "三家来源均报道金正恩应习近平邀请访华，BBC强调年内第二次会面，卫报提及可能乘火车及金特会猜测，France 24突出第七次访华与扩大合作。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Kim Jong Un to visit China, says state media",
+          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+          "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards North Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency (KCNA) said Kim’s trip to China will come “soon”, while China’s state news agency Xinhua confirmed only that a state visit by ",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "North Korea’s Kim Jong Un to meet Xi Jinping on state visit to China",
+          "summary": "North Korean leader Kim Jong Un will visit China at President Xi Jinping’s invitation, state media in both countries said on Monday, without giving a date. The trip, Kim’s seventh since taking office in 2011, is expected to focus on expanding cooperation and follows his visit to China last month.",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+        }
+      ],
+      "_score": 53.86
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "美国监管机构关闭United Fidelity银行",
+      "facts": [
+        "美国联邦监管机构查封并关闭了United Fidelity Bank，该行在四个州及美属维尔京群岛设有分支。",
+        "监管机构称该行处于“不安全或不稳健的经营状况”。",
+        "这是2024年以来美国最大银行倒闭案，也是今年第七家倒闭的美国银行。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出监管机构称该行处于不安全或不稳健状况。",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "强调这是2024年以来最大银行关闭及今年第七家。",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦监管机构关闭该行及今年第七家倒闭的事实。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+          "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it the seventh US bank failure of 2026. The office of the comptroller of the currency, the US treasury division that regulates banks, said in a statement on Friday that it concluded the failed bank was in “unsafe or unsound condition to transact business”. Contin",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+        }
+      ],
+      "_score": 32.24
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "英国财政大臣建议家庭在1月涨价前锁定能源价格",
+      "facts": [
+        "英国财政大臣约翰·希利将在1月价格上限大幅上涨前建议家庭锁定能源价格。",
+        "这一罕见干预发生在1月价格上限大幅上涨之前。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道财政大臣罕见干预，建议家庭在1月涨价前锁定能源价格。",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+          "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.99
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "日本央行称2027年核心通胀或超3%",
+      "facts": [
+        "日本央行行长植田和男指出，日本生产者价格指数因AI相关需求、高油价和日元贬值而维持在约7%的高位。",
+        "日本央行提示月度核心通胀在2027年可能超过3%。",
+        "这一信号提高了市场对加息的预期。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道日本央行提示2027年核心通胀或超3%，推升加息预期。",
+          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+          "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+        }
+      ],
+      "_score": 27.88
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "香港中环租金上涨，企业转向九龙商业区",
+      "facts": [
+        "分析师称，香港中环主要商业区写字楼租金强劲复苏，促使企业租户考虑尖沙咀等九龙商业区作为替代选址。",
+        "10月数据细节有限。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道中环租金上涨强化企业考虑九龙商业区作为替代。",
+          "url": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
+          "summary": "The robust office property rental recovery in Hong Kong’s main business zone of Central is strengthening the case for corporate tenants to consider Tsim Sha Tsui and other business districts in the city as alternative locations, according to analysts. In October, Hong Kong’s overall prime office vacancy rate edged down to 12.2 per cent from 12.4 per cent in the preceding month, according to JLL. The improvement was led by declines of 0.2 to 0.4 percentage points in the vacancy rates in Central,...",
+          "url": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space"
+        }
+      ],
+      "_score": 27.76
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "卡塔尔站：安东内利夺冠，拉塞尔称不愿被“赠予”胜利",
+      "facts": [
+        "安东内利在卢赛尔赛道赢得卡塔尔大奖赛，这是其本赛季第10场胜利。",
+        "拉塞尔表示，尽管安东内利提出让出胜利，他不希望胜利被“赠予”。",
+        "沃尔夫称安东内利与拉塞尔的竞争“太像2016年的重演”。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "聚焦拉塞尔与维斯塔潘在卡塔尔站的损伤代价。",
+          "url": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "突出拉塞尔称不愿被安东内利“赠予”胜利。",
+          "url": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以直播形式报道安东内利赢得赛季第10胜。",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "报道沃尔夫称安东内利与拉塞尔竞争太像2016年。",
+          "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr"
+        }
+      ],
+      "framing": "各来源角度差异明显：The Race聚焦损伤代价，Sky Sports突出拉塞尔表态，卫报以赛事直播为主，Formula1.com关注沃尔夫评论。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What Qatar damage cost Russell and Verstappen",
+          "summary": "The extent of the damage to the Mercedes of George Russell and the Red Bull of Max Verstappen has become clear after the Qatar F1 race",
+          "url": "https://www.the-race.com/formula-1/what-qatar-damage-cost-russell-and-verstappen/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
+          "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
+          "url": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+          "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+          "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
+          "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr"
+        }
+      ],
+      "_score": 74.41
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "拉塞尔卡塔尔站夺杆位，法拉利称排位赛“最差”",
+      "facts": [
+        "拉塞尔在卡塔尔站夺得杆位，领先安东内利0.128秒，梅赛德斯锁定头排。",
+        "法拉利领队瓦塞尔称这是本赛季“最差”排位赛，勒克莱尔和汉密尔顿分列第七和第九。",
+        "拉塞尔承认需要将杆位转化为胜利，此前比赛表现“相当糟糕”。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道拉塞尔坏运气延续，法拉利赛季收官“痛苦”。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出拉塞尔称需将杆位转化为胜利以积累势头。",
+          "url": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以直播形式报道拉塞尔夺杆位，梅赛德斯头排。",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道法拉利领队称这是本赛季“最差”排位赛。",
+          "url": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc"
+        }
+      ],
+      "framing": "BBC聚焦拉塞尔坏运气延续与法拉利痛苦收官，Motorsport.com突出拉塞尔需转化杆位，卫报以直播呈现杆位，Sky Sports报道法拉利自评最差排位。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+          "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
+          "summary": "George Russell admits he needs to turn his Qatar Grand Prix pole position into victory to build momentum, after some “pretty rubbish” race performances at the end of this Formula 1 season. The Mercedes driver took his first pole since September’s Azerbaijan GP – a race he went on to win – and has acknowledged he must do the same in Qatar after a run of poor performances. Read ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Qatar Grand Prix: George Russell takes F1 pole from Kimi Antonelli – as it happened",
+          "summary": "Russell faster by 0.128 in Mercedes front-row lockout Lando Norris third with Oscar Piastri fourth Oscar Piastri chatting to Ted Kravitz. Says McLaren are on the right path, but still work to be done. He will be having his first Christmas outside Australia. Breaking, breaking: he does not like brussels sprouts. What abut the drivers? Russell could really do with bettering Verstappen and a few others this weekend, and move up to third in the standings before Abu Dhabi. He is in fourth, level with Lando Norris and th",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Ferrari lament 'worst qualifying' of season",
+          "summary": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix.",
+          "url": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc"
+        }
+      ],
+      "_score": 68.37
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "法拉利卡塔尔站速度低迷，接近 Racing Bulls 水平",
+      "facts": [
+        "勒克莱尔排位第七，落后杆位得主拉塞尔整整一秒。",
+        "Motorsport.com称法拉利在卡塔尔站速度糟糕，实际在与Racing Bulls争夺中游。",
+        "勒克莱尔表示法拉利在卡塔尔的挣扎源于平滑赛道表面的根本弱点。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道Racing Bulls车手劳森与林德布拉德将复盘卡塔尔站接触。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称法拉利速度糟糕，与Racing Bulls而非红牛更接近。",
+          "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "报道Racing Bulls车手对卡塔尔站首圈接触的看法。",
+          "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "报道勒克莱尔就法拉利卡塔尔站速度困境发出2027年警告。",
+          "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
+        }
+      ],
+      "framing": "Sky Sports与Formula1.com聚焦Racing Bulls车手接触，Motorsport.com与The Race则分析法拉利速度困境，角度分化。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Racing Bulls pair Lawson, Lindblad to review Qatar GP contact",
+          "summary": "",
+          "url": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+          "summary": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified seventh, a full second off polesitter George Russell in the dominant Mercedes, with Lewis Hamilton splitting the Racing Bulls cars of Arvid Lindblad and Liam Lawson in ninth. Qatar's twisty, high downforce Lusail ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+          "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
+          "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Leclerc's 2027 warning for Ferrari amid dire Qatar GP pace struggle",
+          "summary": "Charles Leclerc says Ferrari’s struggles in Qatar are down to a fundamental weakness on smooth F1 track surfaces",
+          "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
+        }
+      ],
+      "_score": 68.26
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "卡塔尔大奖赛赢家与输家盘点",
+      "facts": [
+        "The Race称梅赛德斯拥有统治性赛车，但比赛并不轻松。",
+        "Motorsport.com称卡塔尔站缺乏超车，卢赛尔赛道不适合F1。",
+        "Sky Sports提供赛事集锦，Formula1.com汇总车队赛后表态。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "盘点卡塔尔站赢家与输家，称梅赛德斯赛车统治但过程不易。",
+          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-the-qatar-gp/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "提供2026年卡塔尔大奖赛赛事集锦。",
+          "url": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "汇总车队在卢赛尔赛道赛后的表态。",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "盘点缺乏超车的卡塔尔站赢家与输家。",
+          "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "各来源均以总结盘点为主，The Race与Motorsport.com侧重赢家输家分析，Sky Sports与Formula1.com提供集锦与车队表态，角度接近。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Winners and losers from the Qatar GP",
+          "summary": "Our winners and losers from the Qatar Grand Prix, where Mercedes had a dominant car but even that wasn't straightforward",
+          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-the-qatar-gp/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Qatar Grand Prix: Race highlights",
+          "summary": "Highlights from the 2026 Qatar Grand Prix.",
+          "url": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "What the teams said – Race day in Qatar",
+          "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
+          "summary": "One week after Las Vegas' overtaking bonanza, the contrast with Doha's Qatar Grand Prix could hardly be any bigger. The 2026 edition provided yet more evidence that the Lusail circuit, while great for bikes, is not a proper F1 grand prix venue. With a distinct lack of overtaking opportunities, the main excitement came from the amount of gravel and other debris that was strewn onto the racing ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 68.11
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "黄仁勋本周将赴美国国会作证",
+      "facts": [
+        "英伟达首席执行官黄仁勋本周将在美国国会作证。",
+        "英伟达总法律顾问蒂姆·泰特也将于周三在众议院部分委员会闭门会议上接受质询。",
+        "BBC称黄仁勋将面对国会议员的闭门质询。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "提出黄仁勋面对国会需回答的三个问题。",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道黄仁勋本周将在两院作证，总法律顾问亦接受质询。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦黄仁勋国会作证安排。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ],
+      "_score": 43.76
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "OpenAI反诉苹果，指控其非法施压供应商",
+      "facts": [
+        "OpenAI对苹果提起反诉，此前苹果于今年夏天起诉OpenAI。",
+        "OpenAI指控苹果通过一名前员工窃取商业机密。",
+        "TechCrunch称OpenAI指控苹果“非法施压供应商”。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "突出OpenAI指控苹果“非法施压供应商”。",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道OpenAI反诉苹果，称其通过前员工窃取商业机密。",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道OpenAI反诉苹果及商业机密指控。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 31.72
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "百度考虑首次派发现金股息，回应AI投资回报压力",
+      "facts": [
+        "百度正考虑首次派发现金股息，分析师认为此举旨在安抚投资者。",
+        "中国大型科技公司面临越来越大的压力，需证明其巨额AI投资能够产生回报。",
+        "百度已向香港交易所提交文件。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道百度考虑首次派息以安抚投资者，应对AI回报压力。",
+          "url": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Baidu weighs first cash dividend as China’s tech giants face pressure on AI returns",
+          "summary": "Baidu is considering its first cash dividend in what analysts see as an effort to reassure investors, as China’s Big Tech firms face mounting pressure to prove their massive artificial intelligence investments can pay off. In a filing with the Hong Kong stock exchange on Monday, the Beijing-based internet search and AI giant said its board would meet on December 10 to weigh declaring and paying the inaugural cash dividend, with a resolution to be adopted that day if directors approved the...",
+          "url": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns"
+        }
+      ],
+      "_score": 27.84
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "美国收紧芯片出口，中美AI差距或扩大",
+      "facts": [
+        "美国对芯片获取的限制以及遏制模型蒸馏的努力，可能扩大美中领先AI模型之间的差距。",
+        "CNBC称这一差距可能持续到2027年。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道美国芯片限制与模型蒸馏遏制或扩大中美AI差距至2027年。",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+          "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        }
+      ],
+      "_score": 26.6
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 290,
+    "clusters": 180,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.9
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "AI 单一来源条目：A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线均呈现权力与资源的重新配置：西班牙右转与以色列联盟博弈重塑政治版图，美国小银行倒闭与日本通胀信号牵动经济神经，F1卡塔尔站胜负背后是车队策略与运气的角力，AI领域则围绕国会听证、法律诉讼与投资回报展开多重博弈。",
+  "takeaways": [
+    "西班牙与以色列的政治重组显示，传统大党在 coalition 压力下不得不与边缘力量交易，政策连续性面临考验。",
+    "美国小银行倒闭与日本通胀预期升温，反映高利率环境下金融脆弱性与货币政策正常化的两难。",
+    "F1 与 AI 领域的竞争已从赛道和模型延伸至法律、监管与资本市场，规则制定权成为新战场。"
+  ]
+}
