@@ -1,0 +1,922 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T15:22:15+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "英国召见俄外交官 驻基辅使馆遭无人机碎片击中",
+      "facts": [
+        "英国外交大臣米利班德宣布已召见俄罗斯驻英代办，称俄方不能逃避其行动后果的责任。",
+        "英国首相称俄方发动“鲁莽的俄罗斯攻击”，英国驻基辅大使官邸在俄军打击中受损。",
+        "多家媒体报道俄军对乌克兰首都基辅发动日间袭击，造成至少4至5人死亡，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦英国召见俄外交官及米利班德的追责表态。",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916741"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以英国首相谴责“鲁莽攻击”为主线，滚动报道欧洲局势。",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "突出基辅至少5人死亡及英国使馆受损。",
+          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调日间袭击致4人死亡及泽连斯基的戒备令。",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
+        }
+      ],
+      "framing": "英媒侧重外交追责与首相表态，美媒突出伤亡数字，半岛电视台强调袭击发生在泽连斯基下令高度戒备之后。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "UK summons Russian diplomat after drone fragments hit British ambassador’s residence in Kyiv",
+          "summary": "UK Foreign Secretary Ed Miliband later announced that the Russian Chargé d'Affaires has been summoned, and noted that \"Russia cannot evade responsibility for the consequences of its action.",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916741"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
+          "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said Ukraine is “holding the frontline” and even pushing back in some areas. The Nato secretary general, Mark Rutte , has begun his address to journalists ahead of a",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "Russian strikes kill at least 5 in Kyiv",
+          "summary": "The British embassy in the Ukrainian capital was also damaged, U.K. Prime Minister Andy Burnham told reporters on Tuesday.",
+          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+          "summary": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
+        }
+      ],
+      "_score": 69.99
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "黄仁勋赴国会作证 英伟达同时面临入股传闻与审查",
+      "facts": [
+        "黄仁勋在国会作证时表示，他不认为曾向Alice Huang提供英伟达或其他的敏感机密信息。",
+        "有报道称特朗普政府正考虑入股英伟达，Semafor周二披露了这一消息。",
+        "法国总统马克龙表示正等待美方就黄仁勋一事作出澄清，并称不认为这对法国构成安全风险。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出特朗普政府考虑入股英伟达的传闻。",
+          "url": "https://nypost.com/2026/12/01/business/white-house-considers-taking-stake-in-nvidia-report/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以国会审查和AI突破带来的新担忧为框架。",
+          "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦黄仁勋作证时坚称自己没有不当行为。",
+          "url": "https://www.channelnewsasia.com/world/jensen-huang-congress-testimony-nvidia-ceo-6596606"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "报道马克龙等待美方澄清且不认为存在法国安全风险。",
+          "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "framing": "右翼媒体聚焦政府入股传闻，左翼媒体强调国会审查与AI突破引发的担忧，亚洲媒体突出黄仁勋的否认。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Trump administration mulls buying stake in Nvidia as Jensen Huang testifies to Congress: report",
+          "summary": "The Trump administration is weighing whether to take a stake in Nvidia, Semafor reported Tuesday.",
+          "url": "https://nypost.com/2026/12/01/business/white-house-considers-taking-stake-in-nvidia-report/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+          "summary": "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Hello, and welcome to TechScape. I’m your host, Blake Montgomery, US tech editor at the Guardian, writing to you while contemplating my antipathy towards menus with photos obviously generated by artificial intelligence . Why do I recoil when I se",
+          "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Nvidia's Huang insists he did nothing wrong in high-stakes Congress testimony",
+          "summary": "\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" Nvidia CEO Jensen Huang said in his opening statement.",
+          "url": "https://www.channelnewsasia.com/world/jensen-huang-congress-testimony-nvidia-ceo-6596606"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "Macron ‘waiting for clarification’ from US on Nvidia’s Huang",
+          "summary": "In an interview with POLITICO, the French president said he doesn't see a security risk for France regarding the Nvidia CEO.",
+          "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "_score": 69.97
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "约旦河西岸教堂遭袭 以色列承诺拨款修复",
+      "facts": [
+        "以色列极端分子袭击约旦河西岸两座教堂，造成损坏，其中一座受损严重，并留下“圣战”涂鸦。",
+        "美国大使谴责针对教堂的定居者袭击为恐怖主义，称这些行为“令人作呕”。",
+        "以色列外长萨尔表示将拨款100万谢克尔修复受损教堂，并称不会仅止于谴责。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以美国大使谴责定居者袭击为恐怖主义为切入点。",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出两座教堂受损及袭击者留下“圣战”涂鸦。",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦以色列拨款100万谢克尔修复教堂及外长表态。",
+          "url": "https://www.jpost.com/israel-news/article-916728"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调袭击包括焚烧圣诞场景，意大利考虑加入抵制。",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        }
+      ],
+      "framing": "巴勒斯坦视角强调定居者暴力持续，英媒突出罕见跨光谱谴责，以媒聚焦修复拨款与追责表态。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Israeli settler attacks on churches in the West Bank: What we know",
+          "summary": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Israel to allocate a million shekels to restore West Bank church after attack, FM Sa'ar says",
+          "summary": "\"We will not settle for condemning these criminal acts alongside ensuring the perpetrators are brought to justice,\" Sa'ar said.",
+          "url": "https://www.jpost.com/israel-news/article-916728"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+          "summary": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car, and leaving graffiti calling for “religious war”. The scale and apparent coordination of the attacks, on the first day of the festive advent season for many denominations, marked an escalation in violence against Christian plac",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        }
+      ],
+      "_score": 69.92
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "联合国报告指以色列在黎巴嫩或犯战争罪 以方驳斥",
+      "facts": [
+        "联合国人权办公室发布报告，称有“合理理由”相信以色列在黎巴嫩犯下战争罪，行为可能构成反人类罪。",
+        "报告同时指真主党犯有战争罪，并提到强制转移和故意杀害平民。",
+        "以色列外交部驳斥报告为虚假和“偏袒”，称打击目标为真主党并称疏散令是法律义务。"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出联合国报告详述以色列在黎巴嫩的系列违规。",
+          "url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调报告指以色列犯反人类罪，同时指真主党犯战争罪。",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦以方驳斥报告为“真主党颂歌”并辩护行动。",
+          "url": "https://www.jpost.com/middle-east/article-916710"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "以“可能有战争罪”为标题，并引以方称报告虚假偏袒。",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "framing": "联合国与左翼媒体聚焦战争罪指控，以媒突出以方驳斥并称报告是“真主党颂歌”，德媒平衡呈现双方说法。",
+      "items": [
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "UN slams likely Israeli 'crimes against humanity' in Lebanon",
+          "summary": "The United Nations human rights office on Tuesday published a report detailing a litany of violations committed by Israel in Lebanon this year. The report \"found reasonable grounds to believe that Israel committed war crimes and that its conduct may have amounted to specific crimes against humanity in the conflict in Lebanon\", the office said in a statement accompanying the findings of an assessment mission established in June.",
+          "url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes The UN human rights body has said that it has “reasonable grounds” to believe Israel has committed crimes against humanity and war crimes in Lebanon since the beginning of the latest war in March 2026. In a report released on Tuesday, the UN Office of the High Commissioner for Human Rights (OHCHR) detailed the findings of its three-month assessment mission in Lebanon, covering the period betwee",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "UN report accuses Israel of war crimes in Lebanon, Israel dismisses findings as 'Ode to Hezbollah'",
+          "summary": "Israeli officials have defended their actions in Lebanon, saying strikes were aimed at Hezbollah terrorists and that evacuation orders were a legal obligation meant to protect people.",
+          "url": "https://www.jpost.com/middle-east/article-916710"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "Israel might have committed war crimes in Lebanon — UN",
+          "summary": "The UN human rights office says it has \"reasonable grounds to believe\" Israel is guilty of war crimes in Lebanon. Israel's Foreign Ministry has called the report false and \"biased.\"",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "_score": 69.49
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "facts": [
+        "The discount chain has been put on the market just days after the collapse of rival Poundland."
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "1 家来源 · 中",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+          "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+          "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.97
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+      "facts": [
+        "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say."
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "WP-MKTW-0005375206"
+        }
+      ],
+      "framing": "1 家来源 · 中",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+          "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
+          "url": "WP-MKTW-0005375206"
+        }
+      ],
+      "_score": 27.95
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
+      "facts": [
+        "“My wife stopped working outside the home in 1970.”"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "WP-MKTW-0005364353"
+        }
+      ],
+      "framing": "1 家来源 · 中",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
+          "summary": "“My wife stopped working outside the home in 1970.”",
+          "url": "WP-MKTW-0005364353"
+        }
+      ],
+      "_score": 27.77
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
+      "facts": [
+        "The AI revolution may be developing slightly faster than some of its historical precedents but in general, it’s tracking most other new technologies in terms of a development cycle, say Deutsche Bank’s analysts."
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "WP-MKTW-0005375175"
+        }
+      ],
+      "framing": "1 家来源 · 中",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
+          "summary": "The AI revolution may be developing slightly faster than some of its historical precedents but in general, it’s tracking most other new technologies in terms of a development cycle, say Deutsche Bank’s analysts.",
+          "url": "WP-MKTW-0005375175"
+        }
+      ],
+      "_score": 27.75
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "F1 2026 team-mate head-to-heads after Qatar GP",
+      "facts": [
+        "The 2026 Formula 1 head-to-heads with all of the latest Qualifying, Sprint and Grand Prix scores in each of the 11 teams."
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.the-race.com/formula-1/fia-reinforces-procedures-after-qatar-grid-running-marshal-scare/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+        }
+      ],
+      "framing": "6 家来源 · 一手 / 专业 / 中 / 左",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "FIA reinforces procedures after Qatar grid running marshal scare",
+          "summary": "The FIA has reinforced its start procedures after a marshal ran alongside cars up the Qatar GP grid",
+          "url": "https://www.the-race.com/formula-1/fia-reinforces-procedures-after-qatar-grid-running-marshal-scare/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "F1 2026 team-mate head-to-heads after Qatar GP",
+          "summary": "The 2026 Formula 1 head-to-heads with all of the latest Qualifying, Sprint and Grand Prix scores in each of the 11 teams.",
+          "url": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+          "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Qatar GP 'was far worse than we thought' for Alpine",
+          "summary": "Franco Colapinto and Pierre Gasly have reflected on a tough Qatar Grand Prix for Alpine, with the latter driver suggesting \"it was far worse than we thought\".",
+          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+        }
+      ],
+      "_score": 75.79
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "Qatar showcased Mercedes culture -- and more bad luck for George Russell",
+      "facts": [
+        "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him."
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage"
+        }
+      ],
+      "framing": "5 家来源 · 专业 / 中 / 左",
+      "items": [
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Qatar showcased Mercedes culture -- and more bad luck for George Russell",
+          "summary": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
+          "url": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP",
+          "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail. That was ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
+          "summary": "Mercedes secure one-two with dominant display at Lusail Piastri third, Verstappen fourth and Norris in fifth The title is long gone for George Russell but the British driver must now be simply counting the days until he can put what has been a beating of a season behind him. As his world champion teammate Kimi Antonelli took the flag at the Qatar Grand Prix, Russell trailed in his wake, stymied once more by the bad luck that has cursed his season. Antonelli earned the victory, as did Mercedes who were utterly domin",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
+          "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
+          "url": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage"
+        }
+      ],
+      "_score": 69.98
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+      "facts": [
+        "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled."
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/"
+        },
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.skysports.com/f1/news/12433/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports"
+        }
+      ],
+      "framing": "5 家来源 · 一手 / 专业 / 中",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What time is F1's 2026 Abu Dhabi Grand Prix? Full weekend schedule",
+          "summary": "All the times you need to know for Formula 1's next race - the 2026 Abu Dhabi Grand Prix",
+          "url": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/"
+        },
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+          "summary": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
+          "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Abu Dhabi Grand Prix betting guide and latest odds",
+          "summary": "Our experts bring you all the important betting information you need before making your predictions for Yas Marina.",
+          "url": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Abu Dhabi GP: UK schedule and how to watch on Sky Sports",
+          "summary": "The 2026 season comes to a close at the Yas Marina Circuit this weekend with the Abu Dhabi Grand Prix serving as your final fix of Formula 1 racing action until March.",
+          "url": "https://www.skysports.com/f1/news/12433/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports"
+        }
+      ],
+      "_score": 69.58
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "Wolff: Russell's 'massive damage' led to Antonelli Qatar win offer denied",
+      "facts": [
+        "Toto Wolff explained why Mercedes rejected Kimi Antonelli's offer to slow down and gift victory to teammate George Russell at the Qatar Grand Prix."
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.the-race.com/formula-1/antonelli-giving-f1-win-to-russell-would-have-been-2026-low/"
+        },
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "5 家来源 · 一手 / 专业 / 中",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Antonelli giving away a win would've been a 2026 low",
+          "summary": "Generous though it may have been, had Kimi Antonelli moved over for George Russell in F1's Qatar GP it would've been a big blemish on his title-winning season",
+          "url": "https://www.the-race.com/formula-1/antonelli-giving-f1-win-to-russell-would-have-been-2026-low/"
+        },
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Wolff: Russell's 'massive damage' led to Antonelli Qatar win offer denied",
+          "summary": "Toto Wolff explained why Mercedes rejected Kimi Antonelli's offer to slow down and gift victory to teammate George Russell at the Qatar Grand Prix.",
+          "url": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "5 betting lessons after Antonelli wins in Qatar",
+          "summary": "Formula 1’s youngest-ever World Champions stormed to another Grand Prix win, but what can bettors learn going into the final race of the 2026 season.",
+          "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+          "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 65.78
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "facts": [
+        "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "6 家来源 · 中 / 中左",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "outlet": "MIT Technology Review",
+          "lean": "中",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 63.86
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "facts": [
+        "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        }
+      ],
+      "framing": "4 家来源 · 中 / 中左",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "How Nvidia became a money-making machine worth trillions",
+          "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+          "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        }
+      ],
+      "_score": 63.17
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "facts": [
+        "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "3 家来源 · 中 / 中左",
+      "items": [
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his relationship with the former […]",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+          "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 54.0
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+      "facts": [
+        "Beijing’s sweeping new export controls on high-performance robotics are set to deal a blow to Western innovation, hampering research and development across a sector still heavily reliant on Chinese hardware and software, analysts say. The restrictions come just weeks after China showcased its robotics advances at the Apec summit in Shenzhen, a global hub for the sector that has drawn even top US competitors such as Boston Dynamics to scout local progress, according to sources. The new rules,..."
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ],
+      "framing": "3 家来源 · 中 / 左",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+          "summary": "Beijing’s sweeping new export controls on high-performance robotics are set to deal a blow to Western innovation, hampering research and development across a sector still heavily reliant on Chinese hardware and software, analysts say. The restrictions come just weeks after China showcased its robotics advances at the Apec summit in Shenzhen, a global hub for the sector that has drawn even top US competitors such as Boston Dynamics to scout local progress, according to sources. The new rules,...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
+          "summary": "In a country used to economic disruption, people are enthusiastically adapting to the technology – not to opt out, but to increase their productivity The mainstream debate over AI in the English-speaking world tends towards the philosophical: whether we should use it, the morality of it, whether it will kill us all. In Beijing, where I’ve lived for eight years, AI is generally not perceived as heralding a doomsday. I’m more often asked prosaic questions such as which China-based chatbot I’m using: DeepSeek or Douba",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China restricts exports of humanoid robots — and underlying tech",
+          "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ],
+      "_score": 53.77
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 381,
+    "clusters": 240,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 3.0
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E1, E2, E3, E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线都围绕“外部压力下的应对”展开：英国就驻基辅使馆受损召见俄外交官，美国国会与欧洲盟友同时审视英伟达及其CEO，联合国报告指以色列在黎巴嫩可能犯下战争罪，F1卡塔尔站则因车队指令与安全程序成为焦点。",
+  "takeaways": [
+    "英国召见俄外交官表明，使馆受损正被伦敦用作对俄施压的外交杠杆，而非孤立事件。",
+    "英伟达同时面临国会审查、出口管制加码和特朗普政府入股传闻，政治风险已与商业风险并列。",
+    "联合国报告与以色列的驳斥形成固定叙事对峙，短期内难以改变各方立场。",
+    "F1卡塔尔站的焦点从赛道转向车队指令与安全程序，说明管理决策正成为比赛叙事的一部分。"
+  ]
+}
