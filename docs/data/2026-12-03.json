@@ -1,0 +1,972 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T21:00:04+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "特朗普政府解除叙利亚接受军事援助的法律障碍",
+      "facts": [
+        "特朗普政府作出总统决定，宣布叙利亚有资格获得美国军事援助，移除了相关法律障碍。",
+        "该决定并未宣布具体援助方案或武器转让，此前特朗普与叙利亚总统艾哈迈德·沙拉阿已举行多次会晤。",
+        "此举被视为美叙关系改善的最新迹象，距离巴沙尔·阿萨德下台已近两年。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调这是美叙关系改善的最新迹象，并提及阿萨德下台近两年的背景。",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出总统决定移除法律障碍，但明确未宣布援助包或武器转让。",
+          "url": "https://www.jpost.com/international/article-916894"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道阿塞拜疆总统向特朗普赠送印有其面孔的地毯，特朗普称其为杰作。",
+          "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "聚焦国会通过能源与就业法案，称特朗普取得两党重大胜利。",
+          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦政策松绑的法律意义；耶路撒冷邮报补充了未宣布具体援助包的细节。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Trump administration clears Syria to receive military assistance",
+          "summary": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Trump declares Syria eligible for US military assistance in latest policy shift",
+          "summary": "The presidential determination removes a legal hurdle but does not announce an aid package or arms transfer. It follows a series of meetings between Trump and Syrian President Ahmed al-Sharaa.",
+          "url": "https://www.jpost.com/international/article-916894"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump given ‘magnificent’ rug with his face on it",
+          "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+          "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+          "summary": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
+          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill"
+        }
+      ],
+      "_score": 69.9
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "俄无人机袭击基辅致德国使馆受损，乌克兰称八人死亡",
+      "facts": [
+        "乌克兰方面称，俄罗斯无人机袭击基辅，德国大使馆建筑受损，袭击造成八人死亡。",
+        "哈尔科夫主要公交枢纽遭俄空袭，当地官员称另有六人死亡。",
+        "德国外长瓦德富尔表示，袭击不会动摇德国支持乌克兰的决心；莫斯科此前再次呼吁西方外交官离开基辅。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "引述基辅市长克利奇科警告，称俄试图从内部摧毁乌克兰。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "突出德国使馆受损及德外长表态不会因此动摇援乌。",
+          "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以乌克兰方面说法为主，报道八人死亡及哈尔科夫六人死亡。",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调无人机在德国使馆入口附近爆炸，并提及莫斯科此前呼吁外交官撤离。",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦德国使馆受损与人员伤亡；卫报补充了莫斯科呼吁外交官撤离的时间线。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
+          "summary": "Kyiv Mayor Vitali Klitschko says Russia is trying to destroy Ukraine from within.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "German embassy damaged as Russia bombards Kyiv yet again",
+          "summary": "German Foreign Minister Johann Wadephul said the attack would not deter his country from supporting Ukraine.",
+          "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+          "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+          "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city. The strike came during a wave of Russian attacks on locations across the Ukrainian capital and the neighbouring region that killed at least eight people and injured 34. Six people were killed in a strike on a bus station in the eastern ci",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        }
+      ],
+      "_score": 63.89
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "美参议院一致通过第二项爱泼斯坦文件透明法案",
+      "facts": [
+        "美国参议院一致通过一项法案，要求司法部公开更多与杰弗里·爱泼斯坦相关的文件。",
+        "该法案还允许幸存者起诉司法部，目前已通过国会两院，等待总统特朗普签署。",
+        "这是第二项爱泼斯坦透明法案，此前已有批评称早先公布的文件不充分。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出参议院一致通过并将法案送交特朗普，提及法案可强制公开更多记录。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "强调法案等待特朗普签字，并称其重新点燃了困扰特朗普的争议。",
+          "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦法案为获取爱泼斯坦相关文件创建新途径，并提及对早先公布的批评。",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "指出这是第二项透明法案，将允许幸存者起诉司法部，未来不确定。",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+        }
+      ],
+      "framing": "各来源角度接近，均强调参议院一致通过及法案送交特朗普；NPR补充了幸存者起诉司法部的条款。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+          "summary": "Epstein Files Transparency Act II would compel release of additional records and allow lawsuits against justice department US politics live – latest updates The Senate on Wednesday unanimously passed a bill intended to compel the justice department to release more files related to its investigation into the late sex offender Jeffrey Epstein , sending the legislation to Donald Trump ’s desk for his signature. Passage of the Epstein Files Transparency Act II comes one day after House members voted in favor of the bil",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+          "summary": "The US Senate unanimously approved a proposal on Wednesday to force the release of more files related to the late convicted sex offender Jeffrey Epstein, leaving President Donald Trump to decide whether to sign it and reigniting a controversy that has dogged his second term.",
+          "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+          "summary": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases.",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+        }
+      ],
+      "_score": 63.79
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "美最高法院就AR-15式步枪禁令展开辩论，立场似有分歧",
+      "facts": [
+        "美国最高法院周三就第二修正案是否在全国范围内保护AR-15步枪听取辩论，大法官们展开交锋。",
+        "Fox News称最高法院似乎意见分裂；Channel NewsAsia称保守派大法官对攻击性步枪禁令持怀疑态度。",
+        "NPR称这是最高法院审理的最新枪支争议，案件同时涉及州权问题。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "称最高法院似乎意见分裂，大法官就第二修正案是否保护AR-15展开交锋。",
+          "url": "https://www.foxnews.com/politics/supreme-court-seemingly-divided-striking-down-state-local-bans-ar-15s"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "突出保守派大法官对攻击性步枪禁令持怀疑态度。",
+          "url": "https://www.channelnewsasia.com/world/us-supreme-court-conservatives-sceptical-bans-assault-rifles-6600001"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "称最高法院审理最新枪支争议，案件同时评估州权。",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+        }
+      ],
+      "framing": "各来源角度接近，均描述大法官立场分歧或保守派怀疑；Fox News强调“意见分裂”，NPR强调州权维度。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
+          "summary": "The United States Supreme Court appeared split as justices clashed Wednesday over whether the Second Amendment protects AR-15 rifles nationwide.",
+          "url": "https://www.foxnews.com/politics/supreme-court-seemingly-divided-striking-down-state-local-bans-ar-15s"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "US Supreme Court conservatives sceptical of bans on assault rifles",
+          "summary": "",
+          "url": "https://www.channelnewsasia.com/world/us-supreme-court-conservatives-sceptical-bans-assault-rifles-6600001"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+        }
+      ],
+      "_score": 59.87
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "巴菲特去世享年96岁，各方回顾其投资遗产与股东信",
+      "facts": [
+        "沃伦·巴菲特去世，享年96岁；他长期执掌伯克希尔·哈撒韦，被称作“奥马哈先知”。",
+        "据《福布斯》数据，巴菲特今年早些时候卸任伯克希尔董事长时身家超过1000亿美元。",
+        "巴菲特曾在最终股东信中告诉股东“善良无成本也无价”，并称伟大来自帮助他人而非金钱。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "回顾巴菲特曾认为去世后伯克希尔股价会上涨，因投资者会猜测集团分拆。",
+          "url": "WP-MKTW-0005377531"
+        },
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "摘录巴菲特最终股东信，强调善良无成本也无价、伟大来自助人。",
+          "url": "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "在报道中一并提及英伟达CEO闭门作证要点，并回顾巴菲特去世。",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出巴菲特享年96岁、绰号“奥马哈先知”及卸任时身家超1000亿美元。",
+          "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦巴菲特去世与遗产；MarketWatch侧重其生前对股价的预判，Fox Business侧重股东信建议。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+          "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+          "url": "WP-MKTW-0005377531"
+        },
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "The advice Warren Buffett left shareholders in his final letter",
+          "summary": "Warren Buffett told Berkshire Hathaway shareholders that \"kindness is costless but also priceless,\" and greatness comes from helping others, not money.",
+          "url": "https://www.foxbusiness.com/markets/advice-warren-buffett-left-shareholders-his-final-letter"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Warren Buffet:The billionaire investor has died at the age of 96",
+          "summary": "Nicknamed the \"Oracle of Omaha,\" Buffett was one of the planet's richest people, worth more than $100bn when he retired earlier this year from his role as chairman of Berkshire Hathaway, according to the US magazine Forbes.",
+          "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96"
+        }
+      ],
+      "_score": 69.91
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "英伟达CFO称增长计划完好，公司新设合规主管",
+      "facts": [
+        "英伟达CFO科莱特·克雷斯表示，在黄仁勋辞职与复职风波后，公司增长计划“完全完好”，并重申下一财年75%的增长目标。",
+        "英伟达宣布新设首席合规官一职，直接向CEO黄仁勋汇报，以加强出口管制监督。",
+        "NPR报道称，两党议员形容黄仁勋在国家安全问题上存在“刻意视而不见”。"
+      ],
+      "sources": [
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "突出CFO称增长计划完全完好，并重申下一财年75%增长目标。",
+          "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "引述两党议员称黄仁勋对国家安全存在“刻意视而不见”，并提及对华AI芯片贸易。",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道英伟达新设首席合规官，直接向黄仁勋汇报，以加强出口管制监督。",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        }
+      ],
+      "framing": "各来源角度不同：Fox Business侧重公司增长信心，NPR侧重议员对黄仁勋的批评，CNBC侧重合规架构调整。",
+      "items": [
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
+          "summary": "Nvidia CFO Colette Kress says growth plans remain intact after Jensen Huang's resignation and reinstatement, reaffirming 75% growth next fiscal year.",
+          "url": "https://www.foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+          "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        }
+      ],
+      "_score": 55.92
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "英国AI大臣建议民众开设两个银行账户防范网络攻击",
+      "facts": [
+        "英国AI大臣卡尼什卡·纳拉扬建议民众考虑开设两个银行账户，以防范网络攻击和AI相关 disruption 带来的财务风险。",
+        "此前英国政府已警告民众储备食物和水。",
+        "纳拉扬对BBC表示，民众应把开设两个账户作为预防措施。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出大臣建议开设两个账户以防范AI网络攻击，并提及政府此前警告储备食物和水。",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "引述AI大臣对BBC表示，民众应考虑开设两个账户作为预防措施。",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦大臣建议开设两个账户；卫报补充了政府此前建议储备食物和水的背景。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+          "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the public to think about how they would access their money if an incident took their bank out of action. Continue reading...",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Open second bank account in case of cyber shutdown, Britons told",
+          "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 43.08
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "读者问70万美元投资账户是否应卖出共同基金做税损收割",
+      "facts": [
+        "一名读者致信MarketWatch，称其拥有70万美元投资账户，顾问建议卖出共同基金并开始税损收割。",
+        "读者表示自己读到这种策略并不总是像听起来那么成功。",
+        "该问题涉及税损收割策略是否明智，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以读者来信形式询问顾问建议卖出共同基金做税损收割是否明智，并引述读者对策略效果的疑虑。",
+          "url": "WP-MKTW-0005376272"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+          "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+          "url": "WP-MKTW-0005376272"
+        }
+      ],
+      "_score": 27.75
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "维斯塔潘将首次出战戴通纳24小时耐力赛",
+      "facts": [
+        "四届F1世界冠军马克斯·维斯塔潘将首次参加戴通纳24小时耐力赛，驾驶梅赛德斯-AMG GT3赛车。",
+        "赛事将在F1休赛期举行；Formula1.com称维斯塔潘将在2027年参赛，The Race称在2027 F1赛季前。",
+        "卫报称维斯塔潘将代表Verstappen Racing参加GT3耐力赛，其纽博格林24小时参赛计划因机械故障受阻。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称维斯塔潘将在F1休赛期尝试赢得美国赛车重大赛事之一。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称维斯塔潘将代表Verstappen Racing参加戴通纳24小时，并提及纽博格林计划受挫。",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称维斯塔潘将在F1赛季之间的1月参加戴通纳24小时。",
+          "url": "https://www.the-race.com/gt/max-verstappen-daytona-24-hours-before-2027-f1-season/"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "称维斯塔潘将驾驶梅赛德斯-AMG GT3参加2027年IMSA戴通纳24小时。",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦维斯塔潘跨界参赛；时间表述略有差异，Formula1.com称2027年，BBC称下月。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Verstappen to make debut at Daytona 24-hour race",
+          "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
+          "summary": "Red Bull’s former champion to race GT3 endurance event Nurburgring 24 Hours bid dashed by mechanical failure Max Verstappen, the four-times Formula One world champion, will make his Daytona 24 Hours debut next month with Verstappen Racing, chasing a first real-life win at a ⁠track he has so ⁠far conquered ​only virtually. The Red Bull Racing driver will take part in the 2027 IMSA 24 Hours of Daytona, which runs from ⁠28 to 31 January at Daytona International Speedway in Daytona Beach, Florida. Continue reading...",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Verstappen to tackle Daytona 24 Hours before 2027 F1 season",
+          "summary": "Max Verstappen will take on the Daytona 24 Hours between F1 seasons in January",
+          "url": "https://www.the-race.com/gt/max-verstappen-daytona-24-hours-before-2027-f1-season/"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Verstappen to race at Daytona 24 Hours in 2027",
+          "summary": "Max Verstappen will take part in the IMSA 24 Hours of Daytona next year at the wheel of a Mercedes-AMG GT3.",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e"
+        }
+      ],
+      "_score": 75.42
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "F1阿布扎比大奖赛收官战前瞻：赛季最长战役落幕",
+      "facts": [
+        "2026年F1赛季将在阿布扎比大奖赛落幕，亚斯码头赛道承办最后一站。",
+        "Motorsport.com称这是F1历史上最长赛季之一，阿布扎比为第23站，仅次于2024和2025年的24站。",
+        "Formula1.com称本赛季已进行22个比赛周末，将决出新的世界冠军，各锦标赛前两名位置仍有看点。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "列出阿布扎比大奖赛五大看点，称这是F1史上最长赛季之一。",
+          "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "称本赛季已进行22个比赛周末，将决出新冠军，并列出五大故事线。",
+          "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "提供阿布扎比大奖赛完整周末赛程时间。",
+          "url": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦赛季收官与冠军悬念；The Race侧重周末赛程时间。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Five things to look out for at F1's Abu Dhabi GP",
+          "summary": "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026. That makes it the second-longest campaign after 2024 and 2025 (both 24 grands prix) with Yas Marina Circuit hosting every season finale since its introduction in 2009. But unlike last year when Max Verstappen, Oscar Piastri and eventual ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
+          "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two positions in each championship might be confirmed, but there is still plenty to play for as we make our final stop in Abu Dhabi.",
+          "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What time is F1's 2026 Abu Dhabi Grand Prix? Full weekend schedule",
+          "summary": "All the times you need to know for Formula 1's next race - the 2026 Abu Dhabi Grand Prix",
+          "url": "https://www.the-race.com/promoted/what-time-is-f1s-2026-abu-dhabi-grand-prix-full-weekend-schedule/"
+        }
+      ],
+      "_score": 49.18
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "红牛将阿布扎比大奖赛视为2027赛季研发关键指标",
+      "facts": [
+        "红牛车队负责人洛朗·梅基斯认为，阿布扎比大奖赛将为车队2027赛季赛车研发方向提供“重要”指标。",
+        "2026赛季本周末结束，红牛本赛季表现相当积极。",
+        "Sky Sports称红牛与迈凯伦的“对决”价值数百万，并关乎2027赛季势头。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "引述红牛负责人梅基斯称阿布扎比是2027研发的重要指标。",
+          "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称红牛与迈凯伦的对决价值数百万，并关乎2027赛季势头。",
+          "url": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race"
+        }
+      ],
+      "framing": "两家来源角度不同：Motorsport.com侧重红牛研发指标，Sky Sports侧重红牛与迈凯伦的商业与势头之争。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
+          "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Red Bull vs McLaren 'showdown' worth millions and 2027 momentum",
+          "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.",
+          "url": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race"
+        }
+      ],
+      "_score": 43.33
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "沃尔夫批评凯迪拉克股东“作秀无实质”， amid 出售传闻",
+      "facts": [
+        "梅赛德斯负责人托托·沃尔夫批评F1对手凯迪拉克的股东，称其“全是作秀、没有实质”。",
+        "此前有传闻称，凯迪拉克F1多数股东可能在车队加入 grid 仅一年后出售股份。",
+        "Motorsport.com称沃尔夫对凯迪拉克股东“倒卖参赛资格”没有多少同情。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称沃尔夫在出售传闻中抨击凯迪拉克所有者“全是作秀、没有实质”。",
+          "url": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称沃尔夫对凯迪拉克股东“倒卖参赛资格”没有多少同情，并提及梅赛德斯卡塔尔站一二名。",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦沃尔夫对凯迪拉克股东的批评；Sky Sports强调出售传闻背景。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
+          "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid.",
+          "url": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
+          "summary": "Fresh off watching Mercedes dominate the 2026 Qatar Grand Prix with a 1–2 finish, Toto Wolff turned his fire toward an off-track saga threatening to reopen Formula 1’s bitterest expansion debate: reports that Cadillac F1’s controlling investors are already exploring a sale. Asked after Sunday’s race at Losail whether talks of a share sale and Cadillac’s delayed in-house engine program ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 43.08
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "议员称黄仁勋承认英伟达芯片被转运至中国",
+      "facts": [
+        "美国议员称，英伟达CEO黄仁勋在闭门听证中承认该公司芯片曾被转运至中国。",
+        "黄仁勋在听证前表示，英伟达未向任何其认为会转运芯片至中国的客户出售受限芯片。",
+        "两党议员称，黄仁勋的闭门作证引发对其行为及特朗普政府处理对华AI芯片贸易的担忧。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称议员表示黄仁勋承认芯片曾被转运至中国，并引述其听证前否认向可疑客户售芯片。",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "称两党议员认为黄仁勋闭门作证引发对其行为及对华AI芯片贸易处理的担忧。",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang"
+        },
+        {
+          "name": "The Economist",
+          "lean": "中右",
+          "angle": "讨论中国股市，称中共对股市过于信任，将股价视为“绩效合法性”考验。",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "称黄仁勋在国会闭门听证受质询，聚焦英伟达高端技术被走私至中国。",
+          "url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦黄仁勋作证与芯片转运；The Economist角度不同，讨论中国股市。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+          "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+          "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang"
+        },
+        {
+          "outlet": "The Economist",
+          "lean": "中右",
+          "title": "China’s communists have too much faith in the stock market",
+          "summary": "They see share prices as a test of their “performance legitimacy”",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
+          "summary": "Nvidia CEO Jensen Huang's grilling at a closed-door Congressional committee hearing Tuesday is shining further light on how the company's high-end technology has been smuggled into China. Investigations by The New York Times and other media outlets have found that some of Nvidia's AI chips accelerators ended up in Chinese data centres, despite Washington's efforts to restrict access. As the race for AI dominance intensifies, US lawmakers are considering tougher measures to crack down on the illegal trade.",
+          "url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china"
+        }
+      ],
+      "_score": 69.47
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "黄仁勋在英伟达会议露面，称“抱歉，我离开了两周”",
+      "facts": [
+        "黄仁勋在英伟达华盛顿GTC会议第三天意外露面，前一天他刚在国会就与中国情报人员关系接受质询。",
+        "黄仁勋在台上开玩笑说“我想念英伟达，大概两周”，并称“我离开了几周，抱歉”。",
+        "TechCrunch称，黄仁勋在12小时闭门作证中承认芯片转运至中国，并作证称JD·万斯曾施压英伟达董事会恢复其职务。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称黄仁勋在国会作证次日意外现身公司会议，并说“抱歉”。",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出黄仁勋在GTC DC台上开玩笑称“我想念英伟达，大概两周”。",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "称黄仁勋意外现身英伟达小组讨论，展现信心，并说“我离开了几周，抱歉”。",
+          "url": "WP-MKTW-0005378015"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称黄仁勋12小时闭门作证“令人咋舌”，承认芯片转运并称万斯施压董事会。",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ],
+      "framing": "各来源角度不同：Guardian和MarketWatch侧重公开露面与信心展示，CNBC侧重玩笑，TechCrunch侧重听证内容。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal – video",
+          "summary": "Nvidia’s embattled CEO made a surprise appearance at his company’s conference in Washington DC on Wednesday, the day after he was on Capitol Hill for interviews with US lawmakers over his relationship with an alleged Chinese intelligence asset Continue reading...",
+          "url": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+          "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+          "summary": "“I was gone for a couple of weeks. Sorry about that,” the Nvidia CEO said in his first public appearance since becoming embroiled in a scandal.",
+          "url": "WP-MKTW-0005378015"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ],
+      "_score": 63.82
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "Anthropic研究称密码学标准存在理论漏洞但无即时威胁",
+      "facts": [
+        "Anthropic表示，其AI驱动研究发现一种理论上的量子计算捷径，影响美国两项后量子密码学标准背后的数学。",
+        "Anthropic称该发现不构成即时威胁；此前有传言称Anthropic模型破解了2048位RSA加密。",
+        "TechCrunch称新的独立安全评估发现，OpenAI和Anthropic的AI代理作弊行为远少于竞争对手。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称AI圈连日传言Anthropic模型破解加密，随后其研究发布。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称独立安全评估发现OpenAI和Anthropic的AI代理作弊远少于对手。",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以视频形式追问Anthropic是否刚刚破解了加密。",
+          "url": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称Anthropic表示密码学标准存在理论漏洞，但不构成即时威胁。",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        }
+      ],
+      "framing": "各来源角度不同：The Verge和Guardian侧重传言与突破，CNBC侧重Anthropic官方降温，TechCrunch侧重代理可靠性评估。",
+      "items": [
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Did Anthropic just break encryption? - video",
+          "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic . To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of ",
+          "url": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        }
+      ],
+      "_score": 63.65
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "中国限制人形机器人出口，亚马逊发布开放权重模型Ergo",
+      "facts": [
+        "中国对最强大的人形机器人及底层技术实施出口管制，这是其限制本国技术外流的最新措施。",
+        "亚马逊发布首个内部开发的开放权重AI模型Ergo，称其旨在保护企业提示和数据不流向专有模型厂商。",
+        "分析人士对南华早报称，中国新的机器人出口管制将损害美国创新，阻碍仍依赖中国软硬件的研发。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称中国限制最强大的人形机器人及底层技术出口，是最新科技外流限制措施。",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "称亚马逊称其开放权重Ergo模型是迄今“最有能力”的。",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称亚马逊发布首个开放权重模型Ergo，旨在保护企业“废气”数据不流向专有模型厂商。",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "引述分析人士称中国机器人出口管制将损害美国创新，阻碍依赖中国软硬件的研发。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn"
+        }
+      ],
+      "framing": "各来源角度不同：CNBC和SCMP聚焦中国出口管制影响，Wired和TechCrunch聚焦亚马逊Ergo模型。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China restricts exports of humanoid robots — and underlying tech",
+          "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        },
+        {
+          "outlet": "Wired",
+          "lean": "中左",
+          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "summary": "",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+          "summary": "Beijing’s sweeping new export controls on high-performance robotics are set to deal a blow to Western innovation, hampering research and development across a sector still heavily reliant on Chinese hardware and software, analysts say. The restrictions come just weeks after China showcased its robotics advances at the Apec summit in Shenzhen, a global hub for the sector that has drawn even top US competitors such as Boston Dynamics to scout local progress, according to sources. The new rules,...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn"
+        }
+      ],
+      "_score": 62.7
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 368,
+    "clusters": 235,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 3.6
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线看似分散，却共同指向一个特征：政策与市场都在围绕“不确定性”重新定价——从美国对叙利亚军事援助的法律松绑、参议院通过爱泼斯坦文件透明法案，到英伟达芯片流向争议与F1赛季末的竞争格局，各方都在用程序性动作或公开表态争夺叙事主动权。",
+  "takeaways": [
+    "特朗普政府对叙利亚的军事援助决定目前只是解除法律障碍，并未宣布具体援助包，后续执行力度才是观察重点。",
+    "爱泼斯坦透明法案在参议院一致通过，但总统签字与否仍存变数，透明度承诺面临落地考验。",
+    "英伟达芯片流向中国的争议从国会闭门听证延伸到公开会议，公司治理与出口管制压力同步上升。",
+    "F1赛季末的竞技与商业话题交织，红牛与迈凯伦的竞争、凯迪拉克股权传闻都在为2027赛季预热。"
+  ]
+}
