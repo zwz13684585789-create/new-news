@@ -1,0 +1,990 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:40:14+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "金正恩访华与纽森言论引发多方解读",
+      "facts": [
+        "金正恩首次国事访问中国，北京试图强化对朝影响力，同时淡化核武器项目分歧。",
+        "分析人士称，更紧密的关系不一定转化为更大杠杆；《卫报》称中国正将自己定位为世界调解者。",
+        "加州州长纽森因将美国与中国、沙特阿拉伯并列列入行刑队名单而遭批评，尼达尔·哈桑处决临近。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出纽森将美国与中朝并列的争议及哈桑处决临近。",
+          "url": "https://www.foxnews.com/politics/newsom-draws-ire-grouping-us-china-north-korea-fort-hood-gunman-seeks-reprieve"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "分析金正恩访华揭示中国对朝优先事项变化。",
+          "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-state-visit-denuclearisation-6602256"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调中国铺红毯将自身定位为世界调解者。",
+          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道中国拟监管人类与机器人关系，防止过度情感陪伴。",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "来源角度差异明显：Fox News聚焦纽森言论争议，CNA与《卫报》分别从中国对朝影响力与调解者角色解读金正恩访华，BBC则转向人类与机器人关系监管。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Newsom draws ire for grouping US with China and North Korea as Fort Hood gunman seeks reprieve",
+          "summary": "California Gov. Gavin Newsom faces backlash for listing the U.S. alongside China and Saudi Arabia on firing squads as Nidal Hasan's execution nears.",
+          "url": "https://www.foxnews.com/politics/newsom-draws-ire-grouping-us-china-north-korea-fort-hood-gunman-seeks-reprieve"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "What Kim’s state visit reveals about China’s evolving priorities on North Korea",
+          "summary": "Kim Jong Un’s first state visit to China highlights Beijing’s efforts to reinforce its influence over North Korea while playing down differences over its nuclear weapons programme. But closer ties do not necessarily translate into greater leverage, say analysts.",
+          "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-state-visit-denuclearisation-6602256"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+          "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades apart in age but joined by communist ideologies and a diplomatic alliance, greeted each other warmly as a military band provided a triumphant soundtrack on Tuesday. A choir of children dressed in matching red and black uniforms sang songs abo",
+          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "China seeks to regulate relationships between humans and robots",
+          "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 69.89
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "美最高法院审理疫苗豁免与步枪禁令",
+      "facts": [
+        "最高法院驳回缅因州一名家长以宗教理由为儿子申请疫苗豁免的请求。",
+        "福特胡德枪击案凶手尼达尔·哈桑向最高法院提出最后上诉，要求停止定于周六的枪决。",
+        "九名大法官听取关于AR-15等攻击性步枪禁令是否合宪的辩论。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "报道最高法院驳回家长宗教理由疫苗豁免请求。",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "称哈桑主张特朗普因穆斯林身份批准处决。",
+          "url": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "聚焦哈桑最后上诉及可能首次枪决执行。",
+          "url": "https://www.france24.com/en/americas/20261203-fort-hood-shooter-files-last-ditch-appeal-to-stop-firing-squad-execution"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道大法官就攻击性步枪禁令合宪性存在分歧。",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "NPR聚焦疫苗豁免被拒，Fox News与France 24聚焦哈桑上诉及行刑方式，BBC则报道步枪禁令辩论，角度分散。",
+      "items": [
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+          "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+          "summary": "Fort Hood shooter Nidal Hasan claims Trump approved his death sentence over anti-Muslim bias as his lawyers urge the Supreme Court to reinstate a stay.",
+          "url": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Fort Hood shooter files last-minute Supreme Court appeal to halt firing squad execution",
+          "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood in 2009, has made a last-ditch appeal to the US Supreme Court to halt his execution by firing squad, set for Saturday. If it goes ahead, it would be the first execution carried out by the US military in more than 60 years.",
+          "url": "https://www.france24.com/en/americas/20261203-fort-hood-shooter-files-last-ditch-appeal-to-stop-firing-squad-execution"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 69.54
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "黄仁勋听证牵出Megaspeed前高管关系",
+      "facts": [
+        "Nvidia律师称，前Megaspeed高管Alice Huang曾向黄仁勋申请Nvidia政府关系团队职位。",
+        "黄仁勋首次承认Nvidia先进AI芯片被走私至中国，并提及与Alice Huang的婚外情。",
+        "France 24称听证显示黄与Megaspeed及Alice Huang的关系比此前所示更密切。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "称Nvidia律师证词与CEO在关键问题上矛盾。",
+          "url": "https://www.jpost.com/business-and-innovation/article-917063"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "总结黄仁勋首次承认芯片被走私至中国。",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "指出听证揭示时间线差异与更密切关系。",
+          "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "预告黄将道歉并否认向疑似中国间谍提供机密。",
+          "url": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony"
+        }
+      ],
+      "framing": "来源角度接近但侧重不同：均围绕黄仁勋与Alice Huang关系及芯片走私，Fox News突出道歉与否认分享机密，NPR强调走私承认。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues",
+          "summary": "Teter told lawmakers that Alice Huang had asked Jensen Huang for a job with Nvidia's government relations team working on China, when he visited Beijing as part of Trump's business delegation.",
+          "url": "https://www.jpost.com/business-and-innovation/article-917063"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+          "summary": "Nvidia CEO Jensen Huang’s testimony at a US Senate committee hearing Thursday revealed new details about his ties to Megaspeed and its former executive Alice Huang, showing that the relationship was much closer than the AI boss previously indicated. FRANCE 24's Leela Jacinto explains the web of relations and the stakes for US national security.",
+          "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
+          "summary": "Nvidia CEO Jensen Huang will tell the Senate Banking Committee he never shared sensitive information with Alice Huang, who is accused of being a Chinese spy.",
+          "url": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony"
+        }
+      ],
+      "_score": 69.54
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "民主党称黄仁勋听证只是追查开端",
+      "facts": [
+        "顶级民主党人警告，周四对黄仁勋的高调质询“只是开始”，两党均承诺加强审查。",
+        "黄仁勋作证称，他因与一名高级员工发生婚外情违反公司行为准则而辞去Nvidia职务。",
+        "Al Jazeera称黄在听证中承认芯片走私，并涉及与疑似中国间谍的婚外情及特朗普干预。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称民主党人承诺对黄仁勋的审查“只是开始”。",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "突出黄称董事会未要求其离开，因婚外情辞职。",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "总结听证关键点：芯片走私、婚外情与特朗普干预。",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以视频呈现黄仁勋首次公开听证关键时刻。",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "角度接近，均聚焦黄仁勋听证；《卫报》突出民主党后续追查，TechCrunch聚焦辞职原因，BBC与Al Jazeera提供关键片段与要点。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+          "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress. Chuck Schumer, who will soon be the next Senate majority leader, said Huang’s testimony before the Senate banking committee today “only further makes clear he cannot be trusted to tell the truth”. Continue reading...",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+          "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 63.72
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "巴菲特去世后投资记录与建议被重提",
+      "facts": [
+        "BBC报道，美国商人、慈善家沃伦·巴菲特去世，享年96岁，并回顾其通过投资积累财富的历程。",
+        "《经济学人》称巴菲特懂得如何估值，市场通常会最终认同。",
+        "Fox Business称巴菲特遗嘱将90%现金投入低成本标普500指数基金，10%投入政府债券。"
+      ],
+      "sources": [
+        {
+          "name": "The Economist",
+          "lean": "中右",
+          "angle": "剖析巴菲特非凡投资记录，称其懂得估值。",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称巴菲特选股能力与犀利金句相匹配。",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道巴菲特去世享年96岁及其投资致富历程。",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "解释巴菲特推荐普通投资者的90/10规则。",
+          "url": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
+        }
+      ],
+      "framing": "角度接近但侧重不同：均回顾巴菲特投资生涯，BBC突出去世与财富积累，《卫报》强调股东信中的金句，Fox Business聚焦90/10配置建议。",
+      "items": [
+        {
+          "outlet": "The Economist",
+          "lean": "中右",
+          "title": "Unpacking Warren Buffett’s remarkable record",
+          "summary": "He knew what to value. Usually, the market came to agree",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
+          "summary": "Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zinger – the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger. “You only find out who is swimming naked when the tide goes out,” was Buffett’s famous verdict, in his letter covering 2001 , on the dotcom crash and the exposure of the un",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Watch: How Warren Buffett became a billionaire through investing",
+          "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
+          "summary": "Billionaire Warren Buffett's will puts 90% of cash in a low-cost S&P 500 index fund and 10% in government bonds, advice he said beats high-fee managers.",
+          "url": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors"
+        }
+      ],
+      "_score": 65.69
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "英国11月汽油价格创纪录下跌16便士",
+      "facts": [
+        "BBC报道，英国11月汽油价格下跌16便士，创有记录以来最大月度跌幅。",
+        "《卫报》称RAC欢迎降价，但指出司机仍支付远高于美以对伊朗战争前的价格。",
+        "尽管降价，汽油和柴油价格仍远高于美以与伊朗冲突前水平。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出16便士跌幅为有记录以来最大月度下降。",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称RAC欢迎降价但指司机仍承受远高于战前成本。",
+          "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道创纪录跌幅并强调价格仍高于冲突前水平。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "UK petrol prices fall by record 16p a litre in November",
+          "summary": "RAC welcomes drop but notes motorists are still paying significantly more than before US-Israel war on Iran The price of petrol at the pumps fell by a record 16p a litre last month, offering “cold comfort” for motorists who continue to face costs well above those before the war in the Middle East. Global oil prices jumped after two tankers struck sea mines in the strait of Hormuz on Tuesday night, pushing the international crude benchmark up to $96 a barrel after weeks of falls. Continue reading...",
+          "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november"
+        }
+      ],
+      "_score": 41.09
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "英国部长建议民众开两个银行账户防AI攻击",
+      "facts": [
+        "英国AI部长Kanishka Narayan建议民众考虑拥有两个银行账户，以防网络攻击和AI相关 disruption。",
+        "此前政府警告民众储备食物和水。",
+        "Narayan对BBC表示，民众应将两个账户作为预防措施。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称部长建议开两个账户以防AI网络攻击，并提政府储备警告。",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道AI部长建议民众考虑两个银行账户作为预防。",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道部长建议开设第二个银行账户以应对网络关闭风险。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+          "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of cyber-attacks and AI-related disruption, a minister has said. Hard on the heels of government warnings to stock up on food and water in case of a disaster, officials are now urging the public to think about how they would access their money if an incident took their bank out of action. Continue reading...",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Open second bank account in case of cyber shutdown, Britons told",
+          "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 38.47
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "摩根士丹利下调香港房价涨幅预测至9%",
+      "facts": [
+        "摩根士丹利将今年香港住宅房价涨幅预测从12%下调至9%，因11月销售疲软。",
+        "北京修订的对外投资规则于本月生效。",
+        "该行称逆风上升。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道摩根士丹利因销售疲软下调香港房价预测。",
+          "url": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
+          "summary": "Morgan Stanley has slashed its Hong Kong residential property price growth forecast for this year to 9 per cent from the previous estimate of 12 per cent following a soft sales month in November. Beijing’s revised outbound investment rules that took effect this month as well as an expected interest rate increase by the US Federal Reserve are keeping buyers on the sidelines, according to the New York-headquartered investment bank. Knight Frank likewise believes that home prices in Hong Kong are...",
+          "url": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise"
+        }
+      ],
+      "_score": 27.72
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "汉密尔顿希望法拉利采纳其避免冲突计划",
+      "facts": [
+        "汉密尔顿称法拉利在卡塔尔下达车队指令是必要的，但希望自己的计划能防止与勒克莱尔进一步碰撞。",
+        "汉密尔顿表示，在避免与勒克莱尔赛道冲突方面“可以做得更好”。",
+        "勒克莱尔称对法拉利内部讨论保持私密感到“高兴”，此前汉密尔顿披露了队内计划。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称汉密尔顿希望法拉利采纳其避免与勒克莱尔冲突的计划。",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "引汉密尔顿称与勒克莱尔比赛时可以做得更好。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称勒克莱尔在汉密尔顿披露计划后保持讨论私密。",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称勒克莱尔收回对汉密尔顿规则批评，并问下一步。",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
+        }
+      ],
+      "framing": "角度接近，均围绕汉密尔顿与勒克莱尔的队内关系；《卫报》突出汉密尔顿的计划，Motorsport.com与The Race聚焦勒克莱尔回应。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Hamilton wants Ferrari to engage with his plan to avoid clashes with Leclerc in 2027",
+          "summary": "Orders working but they can ‘do better’, says Hamilton Ferrari drivers have collided repeatedly on track in 2026 Lewis Hamilton has insisted Ferrari’s issue of team orders in Qatar was necessary, but wants his own plan to prevent further on-track clashes with his teammate, Charles Leclerc, to be discussed in the close season. Their relationship has been under intense scrutiny in recent races after a series of fractious encounters on track. At Monza earlier in the season Leclerc squeezed Hamilton wide into the grave",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "I can do better when racing Leclerc, says Hamilton",
+          "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
+          "summary": "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the Maranello outfit a plan on how to handle intra-team battles. The seven-time champion said in Thursday's FIA press conference ahead of the Abu Dhabi Grand Prix that he \"presented a plan\" to Ferrari after the Italian Grand Prix ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Leclerc walks back Hamilton rules criticism - but what's next?",
+          "summary": "Charles Leclerc has walked back his post-Qatar hints that Lewis Hamilton broke Ferrari’s secretive Formula 1 racing rules",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
+        }
+      ],
+      "_score": 68.73
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "F1阿布扎比收官周媒体日话题密集",
+      "facts": [
+        "F1 2026赛季第23站也是最后一站阿布扎比大奖赛于12月4日至6日举行。",
+        "车手和车队周四在亚斯码头赛道重新集结。",
+        "维斯塔潘在阿布扎比告别赛前回顾与比赛工程师Gianpiero Lambiase的关系，称“肯定会”想念他。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "总结阿布扎比周四媒体日带来的信息。",
+          "url": "https://www.the-race.com/formula-1/what-we-learned-on-thursday-at-f1s-abu-dhabi-gp/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "提供12月4日至6日阿布扎比大奖赛BBC报道细节。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "汇总阿布扎比围场引发讨论的故事。",
+          "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道维斯塔潘称会想念即将告别的比赛工程师。",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "角度分散：The Race与Formula1.com聚焦媒体日话题，BBC提供观赛指南，Motorsport.com突出维斯塔潘与工程师告别。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What we learned on Thursday at F1's Abu Dhabi GP",
+          "summary": "F1 2026's final media day of the year taught us plenty",
+          "url": "https://www.the-race.com/formula-1/what-we-learned-on-thursday-at-f1s-abu-dhabi-gp/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+          "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "All the stories that got the Abu Dhabi paddock talking",
+          "summary": "Formula 1 drivers and teams regrouped at the Yas Marina Circuit on Thursday ahead of this weekend’s Abu Dhabi Grand Prix – the 23rd and final stop on the 2026 calendar. As always, there was plenty to talk about...",
+          "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
+          "summary": "Four-time Formula 1 champion Max Verstappen has admitted he will \"for sure\" miss his Red Bull race engineer Gianpiero Lambiase, as the pair prepare for their final race working together at the Abu Dhabi Grand Prix. Lambiase, affectionately known as GP, has engineered the Dutchman since he was promoted to Red Bull in 2016. In April, Red Bull confirmed he would leave the team in 2028 to join ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 68.52
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "维斯塔潘将首次出战戴通纳24小时耐力赛",
+      "facts": [
+        "四届F1世界冠军维斯塔潘将于明年1月首次出战戴通纳24小时耐力赛，代表Verstappen Racing参加GT3赛事。",
+        "维斯塔潘称主要挑战是适应无线电中观察员呼叫。",
+        "此前他尝试纽博格林24小时因机械故障未果。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称维斯塔潘谈戴通纳主要挑战是适应观察员无线电呼叫。",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道维斯塔潘将在F1休赛期尝试赢美国大型赛事。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称维斯塔潘将参加GT3耐力赛，纽博格林尝试因故障未果。",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称维斯塔潘将在2027 F1赛季前出战戴通纳。",
+          "url": "https://www.the-race.com/gt/max-verstappen-daytona-24-hours-before-2027-f1-season/"
+        }
+      ],
+      "framing": "角度接近，均报道维斯塔潘戴通纳首秀；Motorsport.com补充其谈挑战，BBC与《卫报》强调赛事背景。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
+          "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio. Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Verstappen to make debut at Daytona 24-hour race",
+          "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
+          "summary": "Red Bull’s former champion to race GT3 endurance event Nurburgring 24 Hours bid dashed by mechanical failure Max Verstappen, the four-times Formula One world champion, will make his Daytona 24 Hours debut next month with Verstappen Racing, chasing a first real-life win at a ⁠track he has so ⁠far conquered ​only virtually. The Red Bull Racing driver will take part in the 2027 IMSA 24 Hours of Daytona, which runs from ⁠28 to 31 January at Daytona International Speedway in Daytona Beach, Florida. Continue reading...",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Verstappen to tackle Daytona 24 Hours before 2027 F1 season",
+          "summary": "Max Verstappen will take on the Daytona 24 Hours between F1 seasons in January",
+          "url": "https://www.the-race.com/gt/max-verstappen-daytona-24-hours-before-2027-f1-season/"
+        }
+      ],
+      "_score": 68.13
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "安东内利承诺请F1车手晚宴并着眼纽博格林",
+      "facts": [
+        "F1世界冠军安东内利承诺在阿布扎比大奖赛前年度车手晚宴上买单，维斯塔潘要求整份菜单。",
+        "安东内利计划明年开始在纽博格林北环测试，可能于2028年与维斯塔潘组队。",
+        "此前维斯塔潘今年参加纽博格林24小时后，将于1月出战戴通纳。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道安东内利承诺请车手晚宴，维斯塔潘要求整份菜单。",
+          "url": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称安东内利在沃尔夫放行后着眼2028纽博格林与维斯塔潘合作。",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "解释安东内利纽博格林24小时计划及维斯塔潘看法。",
+          "url": "https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/"
+        }
+      ],
+      "framing": "角度接近但侧重不同：Sky Sports聚焦晚宴买单趣闻，Motorsport.com与The Race聚焦安东内利纽博格林计划及与维斯塔潘潜在合作。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Antonelli vows to pay for F1 drivers' dinner as Verstappen demands whole menu",
+          "summary": "Formula 1 world champion Kimi Antonelli vowed to pick up the bill when the sport’s drivers came together for their annual end-of-season dinner ahead of this weekend’s Abu Dhabi Grand Prix.",
+          "url": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
+          "summary": "Following the example of Max Verstappen, who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several Formula 1 drivers have expressed their ambition to broaden their horizons by competing in endurance racing as well. One of them is F1's newly crowned world champion Kimi Antonelli. The young Italian would love to line up ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Antonelli's Nurburgring 24 plan explained (and Verstappen's view)",
+          "summary": "Kimi Antonelli says he's going to start testing on the Nurburgring Nordschleife next year ahead of a potential team-up with Max Verstappen in 2028",
+          "url": "https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/"
+        }
+      ],
+      "_score": 52.39
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "黄仁勋参议院听证 credibility 遭两党质疑",
+      "facts": [
+        "两党参议员在听证中质疑黄仁勋的可信度，追问芯片走私中国、与特朗普关系及与Megaspeed前高管婚外情。",
+        "伊丽莎白·沃伦称黄仁勋“向国会撒谎”，并称“那是重罪”。",
+        "舒默承诺进一步调查，两党参议员就安全风险、婚外情及与特朗普关系追问黄仁勋。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称两党参议员质疑黄仁勋可信度，追问芯片走私与婚外情。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出沃伦称黄仁勋“向国会撒谎”是重罪。",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "称黄仁勋告诉参议院听证他婚外情时未爱上Alice Huang。",
+          "url": "https://www.jpost.com/international/article-917073"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "总结黄仁勋参议院听证的五点要点。",
+          "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
+        }
+      ],
+      "framing": "角度接近，均聚焦黄仁勋听证受挫；TechCrunch与CNA总结 credibility 受损，沃伦言论被《卫报》突出，《耶路撒冷邮报》聚焦婚外情细节。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+          "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstated as Nvidia CEO, has begun. Huang will be questioned about his relationship with a suspected Ch",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Nvidia CEO tells US Senate hearing he was not in love with Alice Huang during affair",
+          "summary": "US senators from both parties grilled the Nvidia CEO at a Senate Banking Committee hearing whether Nvidia and its customers have done enough to keep Nvidia's AI chips out of China.",
+          "url": "https://www.jpost.com/international/article-917073"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
+          "summary": "From smuggled Nvidia chips and suspected Chinese espionage to Donald Trump and an admission of a geopolitical blind spot, here are five takeaways from Jensen Huang’s bruising Senate hearing.",
+          "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
+        }
+      ],
+      "_score": 69.99
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "黄仁勋华盛顿之行最大 revelations 被梳理",
+      "facts": [
+        "BBC称黄仁勋在华盛顿公开和闭门听证中接受数小时质询。",
+        "《卫报》称黄仁勋在参议院银行委员会三小时公开听证中遭两党严厉质询。",
+        "《南华早报》称黄仁勋周二在众议院外交事务委员会与中国问题特别委员会闭门联席会议上面对议员。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "梳理黄仁勋华盛顿一周最大 revelations。",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "列出黄仁勋国会三小时听证六大时刻。",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "刊出黄仁勋向国会所作开场陈述。",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376501/jensen-huangs-opening-statement-congress"
+        }
+      ],
+      "framing": "角度接近，均回顾黄仁勋国会听证关键时刻；BBC与《卫报》强调公开听证时长与严厉程度，《南华早报》聚焦闭门会议开场陈述。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
+          "summary": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing US politics blog – follow live Jensen Huang faced tough questioning during a three-hour public hearing on Thursday, as members of the Senate banking committee pressed the chip mogul on the details of his affair with an alleged Chinese spy. The Nvidia CEO was also prodded over his company’s knowledge of its clients’ alleged chip smuggling to China and over the Trump administration’s efforts to reinstate Huang ",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Jensen Huang’s opening statement to Congress",
+          "summary": "Nvidia CEO Jensen Huang faced US House of Representatives lawmakers on Tuesday in a closed-door joint session of the House Foreign Affairs Committee and the House Select Committee on China following his controversial reinstatement as head of the chipmaker. During the hearing, Huang faced bipartisan scrutiny of his personal conduct, potential national security risks linked to an alleged Chinese spy, and whether Nvidia’s advanced chips had bypassed US export controls to enter China. Below is the...",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376501/jensen-huangs-opening-statement-congress"
+        }
+      ],
+      "_score": 53.7
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "科技巨头呼吁升级加密，中国专家反对放缓AI",
+      "facts": [
+        "Anthropic、OpenAI、微软等美国科技公司联盟呼吁组织迅速采用先进加密标准，支持政府指南。",
+        "《卫报》称联盟呼吁转向后量子密码学，以应对最新AI发现。",
+        "中国AI专家在会议上反对OpenAI和Anthropic负责人呼吁“放缓”前沿AI研究，警告不应不必要地减慢中国AI产业。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称科技巨头联盟推动紧急升级先进加密标准。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称中国AI专家拒绝Anthropic与OpenAI放缓研究呼吁。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称OpenAI、Anthropic与微软呼吁紧急转向先进加密。",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        }
+      ],
+      "framing": "角度差异明显：The Verge与《卫报》报道美国科技公司呼吁加密升级，《南华早报》则报道中国专家拒绝放缓前沿研究。",
+      "items": [
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
+          "summary": "Several prominent Chinese figures in artificial intelligence have cautioned against China slowing down its AI industry unnecessarily, in a rebuke to calls from the heads of OpenAI and Anthropic to “pace” frontier AI development. The comments – made at the International AI Cooperation and Governance Forum in Hong Kong on Wednesday – came days after OpenAI’s Sam Altman and Anthropic’s Dario Amodei again called for AI development to be slowed amid rising concerns over humans losing control of the...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+          "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: “Do not ignore this.” The statement followed a notice from the US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed “a significant threat to cryptographic systems p",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        }
+      ],
+      "_score": 53.32
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "沃伦抨击黄仁勋对华芯片销售与特朗普关系",
+      "facts": [
+        "参议员伊丽莎白·沃伦抨击黄仁勋对华芯片销售、涉嫌欺骗及与特朗普政府关系，将其框定为国家安全与政治腐败丑闻。",
+        "CNBC称美国新规限制中国企业远程访问Nvidia先进算力。",
+        "《南华早报》称黄仁勋在近12小时作证中否认分享芯片机密，议员对其回答表示怀疑。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称沃伦抨击黄仁勋对华芯片销售与特朗普关系。",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "分析美国对华打压如何重塑Nvidia芯片市场。",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称黄仁勋马拉松作证否认分享芯片机密。",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony"
+        }
+      ],
+      "framing": "角度分散：TechCrunch聚焦沃伦抨击，CNBC分析美国对华限制重塑Nvidia芯片市场，《南华早报》突出黄仁勋马拉松作证与否认。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+          "summary": "New U.S. rules restrict remote access to advanced Nvidia computing power by Chinese companies.",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia’s Huang denies sharing chip secrets in marathon testimony",
+          "summary": "US lawmakers expressed scepticism about Jensen Huang’s answers to questions regarding an affair with an alleged Chinese spy after grilling the reinstalled Nvidia chief executive for almost 12 hours on Tuesday. Huang showed a “wilful blindness” to national security concerns about Nvidia chips, Representative Brian Mast, the chairman of the House Foreign Affairs Committee, told reporters following the closed-door hearing. “The most frequent phrase that we heard over and over and over again was...",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony"
+        }
+      ],
+      "_score": 46.52
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 368,
+    "clusters": 244,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 2.8
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Express",
+      "feed": "express-f1",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线均围绕规则与信任展开：美国政坛对Nvidia首席执行官黄仁勋的听证追问贯穿政治与AI两条线，最高法院同时审理疫苗与攻击性步枪禁令；经济线聚焦巴菲特遗产、英国油价与AI网络风险；F1则进入阿布扎比收官周，车手关系与跨赛季安排成为焦点。",
+  "takeaways": [
+    "黄仁勋听证已从芯片出口延伸至个人关系与政治关联，两党罕见共同施压，后续调查可能持续。",
+    "最高法院同时处理疫苗豁免与攻击性步枪禁令，反映司法分支在公共卫生与枪支议题上的关键角色。",
+    "巴菲特去世后，其投资记录与90/10配置建议被多家媒体重新梳理，个人遗产与投资理念并行传播。",
+    "F1阿布扎比收官周叠加汉密尔顿与勒克莱尔关系、维斯塔潘耐力赛计划，赛场外叙事同样密集。"
+  ]
+}
