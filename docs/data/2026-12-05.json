@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:59:56+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美军F-16在霍尔木兹海峡附近坠毁，飞行员获救",
+      "facts": [
+        "美军称一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员弹射后获救，状况良好。",
+        "一名美国官员表示，五角大楼怀疑伊朗部队击落该战机，但原因尚未确认。",
+        "特朗普在里根国防论坛上为对伊战争辩护，并警告伊朗若无持久协议将面临进一步打击。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "突出飞行员获救及救援由无人机艇完成。",
+          "url": "https://www.channelnewsasia.com/world/f16-pilot-rescued-drone-boat-iran-war-6606256"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦特朗普在中期选举受挫后仍强力捍卫对伊战争。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调特朗普称飞行员状态良好并警告伊朗。",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-917149"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以直播形式报道F-16坠毁及原因调查中。",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+        }
+      ],
+      "framing": "各来源角度差异明显：美方媒体侧重飞行员获救与特朗普表态，半岛电视台突出事件本身与原因调查，卫报则聚焦特朗普在国内政治压力下仍捍卫战争。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+          "summary": "The pilot was reportedly rescued by a Saronic Corsair drone boat following his emergency ejection near the coast of Oman.",
+          "url": "https://www.channelnewsasia.com/world/f16-pilot-rescued-drone-boat-iran-war-6606256"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump strongly defends war with Iran even after midterms drubbing",
+          "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave Donald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbing shone a light into voters’ deep frustration over the conflict. “While other presidents have ignored dangerous threats, I have confronted them,” Trump said while speaking at the Ronald Reagan presidential library in Simi Valley, California. Continue reading...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Trump: Rescued F-16 pilot is in ‘great shape,’ warns Iran of further strikes without lasting deal",
+          "summary": "The US fighter jet went down near the Strait of Hormuz on Friday. A US official told reporters that the Pentagon suspects Iranian forces brought it down, but the cause has not been confirmed.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-917149"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+        }
+      ],
+      "_score": 69.96
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普任命联合国大使沃尔兹为白宫新闻秘书",
+      "facts": [
+        "特朗普宣布任命美国驻联合国大使迈克·沃尔兹为下一任白宫新闻秘书，于1月1日上任。",
+        "沃尔兹曾任国家安全顾问，特朗普称其“在各个层面都表现出色”。",
+        "法国24台提到，沃尔兹曾因安全丑闻被迫离开原职，此次重返政府核心圈。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出任命时间与前任新闻秘书更替背景。",
+          "url": "https://www.jpost.com/american-politics/article-917162"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "引述特朗普称该职位“世界上最负盛名之一”。",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调特朗普称赞沃尔兹“表现出色”并公布新角色。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "提及沃尔兹曾因安全丑闻被迫离职后重返核心圈。",
+          "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
+        }
+      ],
+      "framing": "多数来源角度接近，均报道任命事实与特朗普评价；法国24台额外提及沃尔兹此前因安全丑闻离职的背景。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Trump names US Ambassador to the UN, Mike Waltz, as next White House press secretary",
+          "summary": "The former national security adviser will take over on January 1, after a seven-week search for a successor to Katie Zacharia, whose five-day stint followed Karoline Leavitt’s departure in August.",
+          "url": "https://www.jpost.com/american-politics/article-917162"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+          "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.”",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” Trump wrote in a Truth Social post on Friday night. Continue readin",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+          "summary": "US President Donald Trump has named UN Ambassador Mike Waltz as his next press secretary, returning the former national security adviser to the administration’s inner circle despite the security scandal that forced him from the role. Waltz, will take office on Jan 01, fills a post that has largely been vacant since Karoline Leavitt left in August 2026, except for a five-day stint filled by Katie Zacharia in October 2026.",
+          "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
+        }
+      ],
+      "_score": 69.93
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "黄仁勋国会作证引发两党质疑，听证会细节披露",
+      "facts": [
+        "纽约邮报报道，黄仁勋在国会听证中被问及是否有“记忆障碍”，他回答“我不知道”或“我不记得”达260次。",
+        "TechCrunch称两党参议员质疑黄仁勋的可信度，追问芯片走私中国、与特朗普关系及与一名前Megaspeed高管的外遇。",
+        "CNBC指出，商务部长卢特尼克将于12月17日在参议院银行委员会宣誓作证，压力将持续。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出黄仁勋被问“记忆障碍”及260次回避回答。",
+          "url": "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "认为听证只是开始，预告商务部长后续作证。",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "聚焦沃伦在听证后拒绝与黄仁勋握手。",
+          "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "强调两党质疑黄仁勋可信度及芯片走私问题。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        }
+      ],
+      "framing": "右翼媒体侧重戏剧性细节与政治人物互动，科技与财经媒体聚焦可信度与后续监管压力，角度差异较大。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Nvidia CEO Jensen Huang was asked if he had a ‘memory disorder’ during congressional hearing where he responded ‘I don’t know’ or ‘I do not recall’ 260 times",
+          "summary": "The question about the Silicon Valley tech mogul’s possible cognitive impairment was revealed in the transcript, released Friday, of Huang’s testimony before the heads of the House Foreign Affairs Committee and select committee on the Chinese Communist Party.",
+          "url": "https://nypost.com/2026/12/05/us-news/nvidia-ceo-jensen-huang-was-asked-if-he-had-a-memory-disorder-during-congressional-hearing-where-he-responded-i-dont-know-or-i-do-not-recall-260-times/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+          "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+          "summary": "Video captured Sen. Elizabeth Warren waving off a handshake from Nvidia CEO Jensen Huang after his Senate Banking Committee testimony on AI chips.",
+          "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        }
+      ],
+      "_score": 63.75
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "黄仁勋参议院作证：芯片走私与对华业务风险成焦点",
+      "facts": [
+        "BBC报道，黄仁勋在参议院听证中承认AI芯片被走私进入中国，并面临两党议员严厉质询。",
+        "TechCrunch称黄仁勋将芯片走私归咎于供应链“泄漏”，表示无法可靠追踪客户转售的芯片。",
+        "耶路撒冷邮报称新公布的闭门听证记录描述了一种潜在安全暴露，但并非已确认的入侵。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调闭门记录描述潜在安全暴露而非确认入侵。",
+          "url": "https://www.jpost.com/international/article-917158"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "引述参议员克拉默称黄仁勋对华“过于亲密”。",
+          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出黄仁勋承认芯片走私并遭严厉质询。",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦黄仁勋将走私归咎于供应链泄漏。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        }
+      ],
+      "framing": "各来源均聚焦听证会内容，但侧重点不同：BBC突出走私承认，TechCrunch强调供应链责任，耶路撒冷邮报则谨慎区分“潜在暴露”与“确认入侵”。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Nvidia CEO says Alice Huang had an opportunity to reach his devices unobserved on China trip",
+          "summary": "The newly released transcript of Jensen Huang’s closed-door House interview describes a potential security exposure, not a confirmed breach.",
+          "url": "https://www.jpost.com/international/article-917158"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+          "summary": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        }
+      ],
+      "_score": 63.71
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "卫报与TechCrunch聚焦黄仁勋与特朗普关系及对华芯片销售",
+      "facts": [
+        "卫报评论称特朗普似乎乐于将控制权交给“黄仁勋帮”，并提及特朗普要求恢复黄仁勋CEO职务。",
+        "TechCrunch报道参议员沃伦抨击黄仁勋对华芯片销售、涉嫌欺骗及与特朗普政府的关系。",
+        "两篇报道均将争议置于国家安全与政治腐败的框架下。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "评论特朗普乐于将控制权交给“黄仁勋帮”。",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道沃伦抨击黄仁勋对华销售与特朗普关系。",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        }
+      ],
+      "framing": "两家来源角度接近，均从批评立场审视黄仁勋与特朗普的政治关联及对华业务。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump seems more than willing to hand control to the Huang gang",
+          "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset. The simplest might be that Trump owns a bunch of Nvidia stock . But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligence in the United S",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        }
+      ],
+      "_score": 40.0
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "Nvidia股价下跌，因10-Q文件延迟披露“重大缺陷”",
+      "facts": [
+        "MarketWatch报道，Nvidia的10-Q文件因 protocols 存在“重大缺陷”而延迟提交，股价进一步下跌。",
+        "公司称高级领导层“未能设定适当的基调”。",
+        "BBC报道，Nvidia股价大跌，美国市场因持续的AI担忧下滑，关键AI股与大盘走低。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "聚焦10-Q延迟与公司所称“重大缺陷”。",
+          "url": "WP-MKTW-0005383482"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "强调Nvidia股价大跌及AI担忧拖累大盘。",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均将Nvidia股价下跌与公司治理及AI市场担忧联系起来。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+          "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+          "url": "WP-MKTW-0005383482"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 36.69
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美国11月就业意外减少6000人，美联储决策前景蒙阴",
+      "facts": [
+        "CNBC报道，11月非农就业人数意外减少6000人，与早前劳动力市场稳定的迹象相悖，失业率小幅下降。",
+        "BBC称经济学家此前预期该月新增9万个就业岗位。",
+        "数据公布正值美联储利率决策前夕，使前景更加不明朗。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称就业市场“急刹车”，使美联储前景蒙阴。",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出意外减少6000人及经济学家预期9万新增。",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均强调就业数据意外疲弱及其对美联储决策的影响。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 35.48
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "OECD警告AI抛售可能拖累全球增长，英国前景获上调",
+      "facts": [
+        "CNBC报道，OECD上调全球增长预测，但警告通胀、高债务与金融市场风险可能考验日益薄弱的经济缓冲。",
+        "OECD称世界经济“缓冲正在变薄”，AI抛售可能阻碍全球增长。",
+        "BBC报道，OECD上调英国增长展望，但称能源成本上升与天气波动可能削弱明年增长。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "强调OECD警告AI抛售可能拖累全球增长。",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦OECD上调英国增长但通胀风险犹存。",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道OECD上调预测但强调风险；CNBC侧重全球与AI风险，BBC侧重英国具体风险。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 35.16
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "F1阿布扎比收官周末：车手晚宴与维斯塔潘话题引关注",
+      "facts": [
+        "卫报报道，维斯塔潘经历起伏赛季后以高昂状态进入阿布扎比大奖赛，几个月前曾考虑退出F1。",
+        "Motorsport.com称维斯塔潘开玩笑说要在车手晚宴上“点整本菜单”，最终拉塞尔买单。",
+        "Sky Sports报道，安东内利承诺支付车手晚宴账单，维斯塔潘则要求点整本菜单。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦维斯塔潘起伏赛季后状态回升。",
+          "url": "https://www.theguardian.com/sport/2026/dec/04/verstappens-rollercoaster-ride-ends-on-a-high-with-more-to-come-in-2027"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道拉塞尔为车手晚宴买单的玩笑。",
+          "url": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称安东内利承诺买单，维斯塔潘要求点整本菜单。",
+          "url": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "解释安东内利纽博格林24小时计划及维斯塔潘看法。",
+          "url": "https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/"
+        }
+      ],
+      "framing": "各来源角度差异明显：卫报侧重维斯塔潘的赛季心路，Motorsport.com与Sky Sports聚焦晚宴玩笑与买单趣事，The Race则关注安东内利纽博格林24小时计划。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Verstappen’s rollercoaster ride ends on a high with more to come in 2027",
+          "summary": "The Red Bull driver considered quitting F1 a few months ago but goes into the Abu Dhabi GP with a renewed swagger As the Formula One season draws to a close in Abu Dhabi this weekend, Max Verstappen might once more consider what a remarkable rollercoaster he has ridden. The title was long out of reach but he is finishing up with a run of performances delivering a salutary reminder that, given the right machinery, he will very much expect to be mixing it at the sharp end next season. It has been a testing contest th",
+          "url": "https://www.theguardian.com/sport/2026/dec/04/verstappens-rollercoaster-ride-ends-on-a-high-with-more-to-come-in-2027"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "George Russell picks up F1 drivers' dinner bill after Max Verstappen's \"order the whole menu\" joke",
+          "summary": "Four-time Formula 1 champion Max Verstappen joked he would \"order the whole menu\" at the annual drivers' dinner ahead of the Abu Dhabi Grand Prix when Kimi Antonelli shared that he expected to pick up the bill. The question of who would pay the bill came up in Thursday's FIA press conference. Antonelli, who secured his first championship at this year's Mexican Grand Prix, did not try to dodge ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Antonelli vows to pay for F1 drivers' dinner as Verstappen demands whole menu",
+          "summary": "Formula 1 world champion Kimi Antonelli vowed to pick up the bill when the sport’s drivers came together for their annual end-of-season dinner ahead of this weekend’s Abu Dhabi Grand Prix.",
+          "url": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Antonelli's Nurburgring 24 plan explained (and Verstappen's view)",
+          "summary": "Kimi Antonelli says he's going to start testing on the Nurburgring Nordschleife next year ahead of a potential team-up with Max Verstappen in 2028",
+          "url": "https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/"
+        }
+      ],
+      "_score": 67.84
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "F1阿布扎比二练：诺里斯领先维斯塔潘",
+      "facts": [
+        "BBC报道，迈凯伦车手诺里斯在阿布扎比大奖赛周五二练中跑出最快圈速，领先红牛车手维斯塔潘。",
+        "Motorsport.com称诺里斯在二练中领先维斯塔潘，迈凯伦与红牛正在争夺车队第三名。",
+        "The Race提到二练中出现几次惊险的阻挡险情。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "总结二练赢家与输家，提及阻挡险情。",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "简洁报道诺里斯领先维斯塔潘。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "汇总各车队周五赛后表态。",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "强调诺里斯二练最快及两队争夺第三。",
+          "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦诺里斯领先维斯塔潘及迈凯伦与红牛的车队第三争夺；The Race额外提及阻挡险情。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
+          "summary": "Our winners and losers from the final Friday of F1 2026 in Abu Dhabi",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Norris heads Verstappen in Abu Dhabi practice",
+          "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "What the teams said – Friday in Abu Dhabi",
+          "summary": "The drivers and teams report back on all the action from the final Friday of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
+          "summary": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix. The two teams fighting for third in the constructors’ championship – McLaren and Red Bull – are leading the way so far. After an opening session that had been anything but representative – something that also largely applies to the third practice session at Yas Marina ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 67.6
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "F1阿布扎比练习赛：迈凯伦速度令红牛车手惊讶",
+      "facts": [
+        "Formula1.com报道，红牛车手哈贾尔承认迈凯伦在阿布扎比周五练习赛中的速度“令我惊讶”。",
+        "The Race称诺里斯在二练中居首，期间出现几次惊险的阻挡险情。",
+        "BBC提供阿布扎比大奖赛的观看指南，比赛于12月4日至6日举行。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "提供阿布扎比大奖赛BBC观看指南。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "总结二练全部事件，包括阻挡险情。",
+          "url": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "突出哈贾尔称迈凯伦速度“令我惊讶”。",
+          "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "发布周五练习赛集锦。",
+          "url": "https://www.skysports.com/watch/video/13619966/abu-dhabi-grand-prix-practice-highlights"
+        }
+      ],
+      "framing": "各来源角度不同：Formula1.com聚焦哈贾尔对迈凯伦速度的反应，The Race总结二练事件，BBC提供观赛信息，Sky Sports发布练习赛集锦。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+          "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Everything that happened in 2026 F1 Abu Dhabi GP FP2",
+          "summary": "Lando Norris topped second practice at F1 2026's season-ending Abu Dhabi GP weekend amid a frightening couple of impeding close calls",
+          "url": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "McLaren's pace 'surprised me' in Abu Dhabi practice – Hadjar",
+          "summary": "Isack Hadjar admits that McLaren's pace during Friday practice ahead of the Abu Dhabi Grand Prix \"surprised me\", as Red Bull look to beat their rivals to third in the Constructors' Championship.",
+          "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Abu Dhabi Grand Prix: Practice highlights",
+          "summary": "Highlights from Friday's practice sessions at the Abu Dhabi Grand Prix.",
+          "url": "https://www.skysports.com/watch/video/13619966/abu-dhabi-grand-prix-practice-highlights"
+        }
+      ],
+      "_score": 67.3
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "汉密尔顿希望法拉利采纳其“交战规则”计划",
+      "facts": [
+        "卫报报道，汉密尔顿认为法拉利在卡塔尔下达车队指令是必要的，但希望自己的计划能避免2027年与勒克莱尔再次碰撞。",
+        "BBC称汉密尔顿表示在与勒克莱尔竞争时“我可以做得更好”。",
+        "The Race报道，勒克莱尔收回了卡塔尔赛后暗示汉密尔顿违反法拉利秘密规则的说法。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "解释法拉利可能不实施汉密尔顿“交战规则”计划。",
+          "url": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称汉密尔顿希望法拉利采纳其计划避免2027年冲突。",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "引述汉密尔顿称与勒克莱尔竞争时能做得更好。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "报道勒克莱尔收回对汉密尔顿规则批评。",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
+        }
+      ],
+      "framing": "各来源角度接近，均围绕汉密尔顿与勒克莱尔的赛道冲突及车队指令展开；The Race额外关注勒克莱尔收回批评后的后续。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
+          "summary": "In last weekend's Formula 1 Qatar Grand Prix, Ferrari openly ordered its drivers to stop racing one another and hold position. It was a highly unusual intervention from the pitwall, triggered for the purpose of securing second place in the constructors' championship, which is worth millions of dollars to Ferrari. Important as the bottom line is, neither driver was happy – either with their ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Hamilton wants Ferrari to engage with his plan to avoid clashes with Leclerc in 2027",
+          "summary": "Orders working but they can ‘do better’, says Hamilton Ferrari drivers have collided repeatedly on track in 2026 Lewis Hamilton has insisted Ferrari’s issue of team orders in Qatar was necessary, but wants his own plan to prevent further on-track clashes with his teammate, Charles Leclerc, to be discussed in the close season. Their relationship has been under intense scrutiny in recent races after a series of fractious encounters on track. At Monza earlier in the season Leclerc squeezed Hamilton wide into the grave",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "I can do better when racing Leclerc, says Hamilton",
+          "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Leclerc walks back Hamilton rules criticism - but what's next?",
+          "summary": "Charles Leclerc has walked back his post-Qatar hints that Lewis Hamilton broke Ferrari’s secretive Formula 1 racing rules",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
+        }
+      ],
+      "_score": 67.29
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "黄仁勋华盛顿之行：特朗普表态与听证会余波",
+      "facts": [
+        "BBC总结黄仁勋在华盛顿一周的听证会中，在公开与闭门场合被议员质询数小时。",
+        "The Verge报道，特朗普在黄仁勋两天参议院听证后对记者表示，他认为听证中“没有什么犯罪性”的内容。",
+        "TechCrunch称黄仁勋本欲平息芯片走私争议，结果适得其反，使Nvidia的麻烦更大。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "总结黄仁勋华盛顿周最大 revelations。",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "分析特朗普对黄仁勋态度是否反复。",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "报道特朗普辩护黄仁勋时与记者冲突。",
+          "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "认为听证会使Nvidia的麻烦更大。",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ],
+      "framing": "各来源角度差异明显：BBC做总结性回顾，The Verge聚焦特朗普表态的反复，Fox News突出特朗普与记者冲突，TechCrunch则批评听证会效果适得其反。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump gets in dig at reporter while defending Jensen Huang",
+          "summary": "President Donald Trump clashed with a reporter on Friday while defending Nvidia CEO Jensen Huang's testimony to the Senate Banking Committee.",
+          "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ],
+      "_score": 69.19
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "OpenAI年化收入约500亿美元，面临人权投诉与收入担忧",
+      "facts": [
+        "TechCrunch报道，OpenAI年化收入据报徘徊在500亿美元左右，该季度收入据称停滞，但广告收入可能改善。",
+        "The Verge报道，OpenAI因气候污染在联合国人权理事会面临人权投诉，被指未能防止AI数据中心对气候的“人权伤害”。",
+        "CNBC与卫报报道，对OpenAI未达收入目标的担忧引发科技股抛售，纳斯达克期货承压。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道OpenAI年化收入约500亿美元且季度停滞。",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称OpenAI因气候污染面临联合国人权投诉。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦OpenAI收入目标担忧拖累纳斯达克期货。",
+          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称OpenAI未达收入目标引发科技股抛售。",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        }
+      ],
+      "framing": "各来源角度不同：TechCrunch聚焦收入数据，The Verge关注人权投诉，CNBC与卫报则强调收入担忧引发的市场抛售。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+          "summary": "Chips and neocloud stocks in the red as tech comes back under pressure.",
+          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2, according the Wall Street Journal.",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        }
+      ],
+      "_score": 62.87
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "比特币跌破5万美元，AI加密威胁警告引发抛售",
+      "facts": [
+        "CNBC报道，比特币两年来首次跌破5万美元，因担心AI将破解其加密，Glassnode称周四为“最大 capitulation 日”，持有者实现40亿美元亏损。",
+        "Fox Business称比特币下跌因NSA警告运营商转向后量子加密标准。",
+        "BBC报道，比特币因AI加密担忧跌至两年低点，一些全球最大科技公司敦促组织更新加密系统。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称比特币因AI破解加密担忧跌破5万美元。",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+        },
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "强调NSA量子计算警告引发加密市场动荡。",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道比特币因AI加密担忧跌至两年低点。",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称美国警告AI威胁加密引发“恐慌”抛售。",
+          "url": "https://www.scmp.com/business/cryptocurrency/article/3376790/bitcoin-plunges-2-year-low-ai-encryption-warnings-spark-panic"
+        }
+      ],
+      "framing": "各来源角度接近，均将比特币下跌与AI对加密的威胁及美国警告联系起来；Fox Business特别提及NSA警告。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+          "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+        },
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+          "summary": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
+          "summary": "Escalating US warnings about artificial intelligence’s threat to encryption have fuelled a cryptocurrency sell-off, pushing bitcoin to a new two-year low amid a broader market rout. The world’s largest cryptocurrency token fell more than 11 per cent on Thursday afternoon after the US National Security Agency (NSA) and several leading technology firms urged organisations to adopt more advanced forms of encryption amid undisclosed AI advancements. Frontier AI companies have told the US government...",
+          "url": "https://www.scmp.com/business/cryptocurrency/article/3376790/bitcoin-plunges-2-year-low-ai-encryption-warnings-spark-panic"
+        }
+      ],
+      "_score": 62.31
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "黄仁勋参议院听证后续：两党团结施压，更多行动或将来临",
+      "facts": [
+        "卫报评论称，黄仁勋的丑闻带来罕见的两党团结与愤怒，这可能只是国会行动的开始。",
+        "CNBC总结听证会六大要点，称黄仁勋受到两党参议员严厉对待，特朗普在Truth Social上称赞黄仁勋并反驳民主党。",
+        "两篇报道均指出听证会加剧了Nvidia面临的政治压力。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "认为听证会只是国会行动的开始。",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "总结听证会六大要点，称黄仁勋遭两党严厉对待。",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        }
+      ],
+      "framing": "两家来源角度接近，均认为听证会显示两党对黄仁勋的严厉态度，并预示后续压力；卫报更强调国会行动可能升级。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+          "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-smuggling operation in China. By the end of the hearing, the se",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+          "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        }
+      ],
+      "_score": 42.54
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 377,
+    "clusters": 246,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 3.3
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——政治、经济、F1与AI——均呈现同一特征：关键人物在压力下作出回应，而不同来源对同一事件的措辞与侧重存在明显差异，事实与判断的边界需要仔细分辨。",
+  "takeaways": [
+    "黄仁勋在国会作证后，Nvidia面临的政治与市场压力并未消退，后续听证与监管动作值得关注。",
+    "美国就业数据意外走弱与OECD警告叠加，使美联储决策与全球增长前景更添不确定性。",
+    "F1阿布扎比收官周末，赛道内外的车手关系与车队策略成为报道焦点，竞技与人事交织。"
+  ]
+}
