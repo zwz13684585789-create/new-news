@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:51:22+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "黄仁勋国会作证后Nvidia延迟提交季报",
+      "facts": [
+        "美国众议院公布黄仁勋近12小时闭门作证记录，共253页，他在其中138次说“我不记得”。",
+        "Nvidia延迟提交10-Q季报，称在财务报告内部控制中发现“重大弱点”，董事会调查其行为。",
+        "CNBC报道投资者焦虑黄仁勋证词是否与官方会计相符；纽约邮报称其参议院表现灾难性。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "称黄仁勋参议院表现灾难性，预计其再次被罢免。",
+          "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦10-Q延迟加剧投资者对证词与会计是否一致的焦虑。",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "突出黄仁勋在众议院作证时138次说“我不记得”。",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "统计黄仁勋说“我不记得”138次、“我不知道”122次。",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        }
+      ],
+      "framing": "右翼纽约邮报聚焦黄仁勋应下台，CNBC强调投资者焦虑，NPR与TechCrunch突出“不记得”次数，角度差异明显。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster",
+          "summary": "Despite Jensen Huang’s roasting on Capitol Hill this past week, his tech bro backers are wagering that Nvidia’s embattled boss may need to get bailed out again, The Post has learned.",
+          "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+          "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+          "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        }
+      ],
+      "_score": 69.36
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普任命沃尔兹为白宫新闻秘书",
+      "facts": [
+        "特朗普任命美国驻联合国大使迈克·沃尔兹为下一任白宫新闻秘书。",
+        "BBC称沃尔兹将于明年1月接任，此前该职位在凯蒂·扎卡里亚10月任职五天后空缺。",
+        "NPR称沃尔兹去年因“Signalgate”丑闻离开国家安全顾问职位。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "介绍沃尔兹背景，提及“Signalgate”后离开国安顾问职位。",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "从“Signalgate”到新闻秘书，提及职位空缺与1月接任。",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出特朗普任命联合国大使沃尔兹为新闻秘书，2027年初就职。",
+          "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦沃尔兹作为特朗普政府新公众面孔的角色。",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+        }
+      ],
+      "framing": "各来源均报道任命，但BBC与NPR提及职位空缺背景与“Signalgate”，Fox News强调任命本身与2027年时间点。",
+      "items": [
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+          "summary": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
+          "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+        }
+      ],
+      "_score": 68.53
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "美军以枪决方式处决胡德堡枪手哈桑",
+      "facts": [
+        "美军以 firing squad 处决胡德堡枪手尼达尔·哈桑，系1961年以来首次军事处决。",
+        "哈桑因2009年枪击事件被定罪，该事件造成13人死亡、32人受伤。",
+        "美国防部长赫格塞斯称此次处决为“正义”；此前多年法律战与暂缓执行申请被驳回。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出赫格塞斯称枪决处决哈桑为“正义”。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "强调这是1961年以来美军首次执行处决，历经多年法律战。",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "详述哈桑2009年枪击致13死32伤，处决前暂缓申请被驳回。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出美军以枪决处决胡德堡枪手，为1961年以来首次。",
+          "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+        }
+      ],
+      "framing": "各来源均报道处决事实，Al Jazeera突出赫格塞斯“正义”表态，BBC强调1961年以来首次，Guardian详述伤亡数字。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+          "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "US executes Fort Hood shooter by military firing squad",
+          "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years. Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried out his attack. The condemned man, wearing a burgundy jumpsuit, was strapped tight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+          "summary": "",
+          "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
+        }
+      ],
+      "_score": 63.33
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "霍尔木兹海峡油轮起火与美军战机坠毁",
+      "facts": [
+        "伊朗称五艘油轮在霍尔木兹海峡起火，IRGC称其非法运输原油并使用“未经授权路线”。",
+        "美军一架F-16在霍尔木兹海峡附近坠毁，飞行员获救，特朗普称其“状态很好”。",
+        "France 24称坠机疑似友军误击，伊朗先称击落后称系另一架美军F-16误击；联合国秘书长称伊朗若重开海峡可换美国接受其核权利。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "报道伊朗称五艘油轮在霍尔木兹海峡起火，涉非法运输原油。",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦美军战机坠毁后飞行员获救，特朗普称其状态很好。",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "质疑F-16坠毁是否友军误击，提及伊朗说法反复。",
+          "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出联合国秘书长称伊朗重开海峡可换美国接受其核权利。",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+        }
+      ],
+      "framing": "各来源聚焦不同事件：Al Jazeera报道油轮起火，BBC与France 24关注战机坠毁原因，Guardian突出联合国秘书长表态，角度分散。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "summary": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+          "summary": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed this account and officials say an investigation into the causes of the crash is underway. Details and analysis by FRANCE 24 international affairs editor Kethevane Gorjestani.",
+          "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+          "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% ",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+        }
+      ],
+      "_score": 62.79
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "巴菲特去世后伯克希尔与投资智慧引热议",
+      "facts": [
+        "MarketWatch报道巴菲特去世后伯克希尔·哈撒韦的前景，并提及Nvidia、网络安全等话题。",
+        "Guardian评论称巴菲特与当今亿万富翁的区别在于他有羞耻感，并提及他支持生殖权利与公平税收。",
+        "BBC称专家认为普通人可从巴菲特的理财方法中学习，即使不是专业投资者。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "探讨巴菲特去世后伯克希尔·哈撒韦的未来走向。",
+          "url": "WP-MKTW-0005384027"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "评论称巴菲特有羞耻感，与当今亿万富翁形成对比。",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称普通人可从巴菲特的理财方法中学习。",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "MarketWatch聚焦伯克希尔前景，Guardian以评论反思巴菲特与当代富豪差异，BBC提供普通人理财启示，角度各异。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+          "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+          "url": "WP-MKTW-0005384027"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
+          "summary": "Contradictions marked the ‘good billionaire’ who fought for reproductive rights and fairer taxation. But he understood his tenuous position It is one of several absurdities of American life that until Tuesday, large swaths of our public health infrastructure were reliant on the continued health and goodwill of one 96-year-old man in Omaha. Warren Buffett, the billionaire investor who died this week , was one of the primary funders of abortion and birth control access in the US – with his foundation paying for resea",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.09
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "适度饮酒研究争议与英国能源账单建议",
+      "facts": [
+        "MarketWatch报道新研究显示适度饮酒者寿命更长，但可能更多与财富而非饮酒有关。",
+        "Guardian报道英国财政大臣敦促民众解决能源账单问题，1月价格上限将上涨26%。",
+        "Guardian称专家甚至政府都建议民众更换能源供应商。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "报道适度饮酒者寿命更长的新研究，但质疑财富因素。",
+          "url": "WP-MKTW-0005378175"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道财政大臣敦促民众解决能源账单，价格上限将涨26%。",
+          "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you"
+        }
+      ],
+      "framing": "两条故事分属不同话题，MarketWatch聚焦饮酒研究争议，Guardian聚焦英国能源账单与换供应商建议，角度接近各自领域。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+          "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+          "url": "WP-MKTW-0005378175"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
+          "summary": "With the price cap for households in Great Britain jumping 26% in January, experts and even the government are urging people to switch It is the type of advice usually doled out by personal finance guru Martin Lewis, but now the chancellor is urging people to consider a fixed-rate energy tariff. With bills set to soar in January, John Healey is due to write to the 20 million households in council tax bands A to D who are getting the £100 energy payment he announced in October’s budget. Continue reading...",
+          "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you"
+        }
+      ],
+      "_score": 41.11
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美国11月就业意外减少6000个岗位",
+      "facts": [
+        "CNBC报道11月就业市场意外减少6000个岗位，称“令人震惊”，使美联储前景蒙阴。",
+        "BBC称经济学家此前预期当月增加9万个岗位，失业率略有下降。",
+        "新数据与早前劳动力市场稳定迹象相悖。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称就业市场“令人震惊”减少6000岗位，使美联储前景蒙阴。",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称11月美国就业意外减少6000，经济学家原预期增加9万。",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "CNBC与BBC均突出“意外”减少6000岗位，CNBC强调美联储决策复杂化，BBC强调与预期9万增长的落差，角度接近。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 31.5
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "OECD警告AI抛售可能拖累全球增长",
+      "facts": [
+        "CNBC报道OECD上调全球增长预测，但警告通胀、高债务与金融市场风险可能考验日益薄弱的经济缓冲。",
+        "BBC报道OECD上调英国增长展望，但称能源成本上升与天气波动可能削弱明年增长。",
+        "OECD警告AI抛售可能阻碍全球增长。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称OECD上调全球增长预测，但警告AI抛售可能拖累增长。",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称OECD上调英国增长展望，但通胀与能源风险仍存。",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "CNBC聚焦全球增长预测与AI抛售风险，BBC聚焦英国展望与通胀风险，角度互补但侧重不同。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 31.18
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "哈贾尔阿布扎比夺F1生涯首个杆位",
+      "facts": [
+        "红牛车手伊萨克·哈贾尔在阿布扎比大奖赛排位赛中夺得生涯首个F1杆位。",
+        "哈贾尔击败队友维斯塔潘，后者自2023年初以来首次被队友夺杆；安东内利与拉塞尔分列二三位。",
+        "汉密尔顿称对哈贾尔夺杆感到“欣喜若狂”；哈贾尔称最后一刻夺杆非常高兴。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出汉密尔顿对哈贾尔夺杆感到“欣喜若狂”。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "分析哈贾尔击败维斯塔潘夺杆的关键细节。",
+          "url": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称哈贾尔“统治”排位赛，夺得首个F1杆位。",
+          "url": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "称F1对手纷纷祝贺哈贾尔在阿布扎比夺首个杆位。",
+          "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0"
+        }
+      ],
+      "framing": "各来源均聚焦哈贾尔首杆，BBC突出汉密尔顿反应，The Race分析关键细节，Guardian称其“统治”排位赛，Formula1.com强调对手祝贺。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+          "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap",
+          "summary": "Max Verstappen has been beaten to pole position by his Red Bull team-mate for the first time since early 2023 - so how exactly did Isack Hadjar manage it?",
+          "url": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Isack Hadjar dominates to claim maiden F1 pole position at Abu Dhabi GP",
+          "summary": "Red Bull driver outpaces Antonelli and Russell ‘To clinch pole on final attempt, I’m very happy’ The broad grin said it all for Isack Hadjar as the young Frenchman relished his maiden Formula One pole position, secured at the Abu Dhabi Grand Prix. The result enlivens this dead rubber in the desert, as the 22-year-old sets out on Sunday to secure his first win in his second season in the sport. Hadjar’s pole, after dominating qualifying under the floodlights of the Yas Marina circuit, was welcomed by his rivals. Had",
+          "url": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
+          "summary": "Isack Hadjar’s charge to his maiden pole position ahead of the Abu Dhabi Grand Prix was received with enthusiasm across the Formula 1 paddock, not least by his fellow drivers.",
+          "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0"
+        }
+      ],
+      "_score": 73.88
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "Abu Dhabi Grand Prix - Qualifying Highlights",
+      "facts": [
+        "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship. Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ... Keep reading"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/"
+        }
+      ],
+      "framing": "5 家来源 · 一手 / 专业 / 中",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
+          "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship. Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+          "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "What the teams said – Qualifying in Abu Dhabi",
+          "summary": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Winners and losers from F1 2026 Abu Dhabi Grand Prix qualifying",
+          "summary": "F1's newest first-time polesitter is unsurprisingly in our pick of Abu Dhabi GP qualifying winners and losers. But who else has joined him?",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/"
+        }
+      ],
+      "_score": 67.85
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
+      "facts": [
+        "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP."
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "5 家来源 · 专业 / 中 / 左",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
+          "summary": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP.",
+          "url": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole",
+          "summary": "Max Verstappen will launch from the second row for Sunday’s 2026 Abu Dhabi Grand Prix, yet the four-time world champion left Yas Marina qualifying searching for answers. While Red Bull team-mate Isack Hadjar topped every segment to seal his maiden Formula 1 pole on 1m23.956s, Verstappen had to settle for fourth - 0.208 seconds off pole and just 0.004s shy of third-placed George Russell. It ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "F1 season finale: Isack Hadjar claims maiden pole for Abu Dhabi Grand Prix – as it happened",
+          "summary": "Red Bull youngster alongside Kimi Antonelli Russell third, Verstappen fourth, McLarens disappoint Sky’s buildup has been focused on the midfield and below, a reflection of the relatively low stakes. But now we turn to the main business. He talks about Arvid Lindblad and Liam Lawson learning from each other. Again a sound approach but not easy to do in such a competitive sport. Continue reading...",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+          "summary": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 67.57
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "Audi Flying Lap: Abu Dhabi",
+      "facts": [
+        "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performance."
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results/"
+        }
+      ],
+      "framing": "4 家来源 · 一手 / 专业 / 中",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
+          "summary": "Read Also: Formula 1F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole Formula 1F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP 1 Isack Hadjar(Red Bull) 2 Kimi ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Audi Flying Lap: Abu Dhabi",
+          "summary": "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performance.",
+          "url": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
+          "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
+          "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "F1 Abu Dhabi Grand Prix qualifying results",
+          "summary": "Isack Hadjar took his first-ever pole position in Formula 1 in the Abu Dhabi season finale after dominating qualifying",
+          "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results/"
+        }
+      ],
+      "_score": 67.43
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "facts": [
+        "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+        }
+      ],
+      "framing": "5 家来源 · 中 / 中左 / 左",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+          "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+        }
+      ],
+      "_score": 62.35
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "facts": [
+        "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ],
+      "framing": "5 家来源 · 中 / 中左",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+          "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ],
+      "_score": 60.86
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "facts": [
+        "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        },
+        {
+          "name": "Fox Business",
+          "lean": "右",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "3 家来源 · 中 / 右",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        },
+        {
+          "outlet": "Fox Business",
+          "lean": "右",
+          "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+          "summary": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
+          "url": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.42
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+      "facts": [
+        "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The artificial intelligence (AI) chip giant also disclosed that it was reassessing certain shipments of controlled products in Taiwan for compliance with US regulations and their potential impact on accounting and..."
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "标题与摘要来自该媒体的 RSS。",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      ],
+      "framing": "3 家来源 · 中",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+          "summary": "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The artificial intelligence (AI) chip giant also disclosed that it was reassessing certain shipments of controlled products in Taiwan for compliance with US regulations and their potential impact on accounting and...",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+          "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      ],
+      "_score": 44.58
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 346,
+    "clusters": 218,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 3.0
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线——政治、经济、F1与AI——都围绕关键人物的处境展开：黄仁勋在国会作证后，Nvidia面临财务报告延迟与内部调查；特朗普任命新白宫新闻秘书；美军执行罕见枪决；F1阿布扎比站哈贾尔夺杆位；AI加密弱点引发市场与监管连锁反应。",
+  "takeaways": [
+    "黄仁勋的国会作证已从个人危机演变为Nvidia的财务与治理问题，投资者焦虑加剧。",
+    "特朗普的人事任命继续塑造白宫传播团队，沃尔兹的任命时机与背景值得关注。",
+    "F1赛季收官战哈贾尔夺杆位，红牛内部竞争与车队积分争夺成为焦点。",
+    "AI加密弱点披露触发从加密货币到国家安全的多层反应，但各方对紧迫性判断不一。"
+  ]
+}
