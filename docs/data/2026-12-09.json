@@ -1,0 +1,971 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:42:15+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "最高法院审理特朗普第三国遣返移民政策",
+      "facts": [
+        "最高法院周三就特朗普政府将移民遣送至第三国的政策听取口头辩论，该政策是其最具争议的移民举措之一。",
+        "据倡导者统计，超过29000名移民被送往至少31个非其母国的国家。",
+        "移民倡导者警告称，被遣返者可能面临酷刑和虐待。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦最高法院审理第三国遣返政策及倡导者统计的遣返人数。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+        },
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "报道科罗拉多州长与继任者就特朗普教育税收抵免计划的分歧。",
+          "url": "https://nypost.com/2026/12/09/us-news/colorado-governor-jared-polis-doubles-down-on-trump-education-tax-credit-after-phil-weiser-plan-to-opt-out/"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "关注特朗普直接电邮美联储理事以影响利率政策的新做法。",
+          "url": "WP-MKTW-0005389551"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "引述被遣返者称“我们身处社会之外”，并提倡导者警告酷刑风险。",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+        }
+      ],
+      "framing": "左倾与中左来源侧重被遣返者处境和倡导者警告，右倾来源则聚焦教育税收政策争议，角度差异明显。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Supreme court to hear case over Trump’s policy of deporting migrants to third countries",
+          "summary": "More than 29,000 immigrants have been sent to at least 31 countries that are not their home, according to advocates The supreme court will hear oral arguments on one of Donald Trump ’s most controversial immigration policies on Wednesday, as his administration continues to defend deporting migrants to third countries . Since returning to office in January 2025, the Trump administration has deported tens of thousands of migrants, refugees and asylum seekers to a “third country”, or a country other than their own, wi",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+        },
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Democratic governor clashes with successor over plans to ditch Trump education tax credit",
+          "summary": "Colorado Gov. Jared Polis is doubling down on his support for President Donald Trump’s federal tax credit scholarship program after his successor vowed to opt the state out.",
+          "url": "https://nypost.com/2026/12/09/us-news/colorado-governor-jared-polis-doubles-down-on-trump-education-tax-credit-after-phil-weiser-plan-to-opt-out/"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+          "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+          "url": "WP-MKTW-0005389551"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+          "summary": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+        }
+      ],
+      "_score": 69.88
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "美国起诉中国高管涉嫌将英伟达芯片转运中国",
+      "facts": [
+        "美国司法部在纽约南区提起刑事案件，指控一名中国科技高管共谋将英伟达技术转运至中国。",
+        "该案是已知首例与英伟达GPU被转运至中国相关的起诉。",
+        "起诉书称该高管代表新加坡数据公司Megaspeed行事，该公司此前由疑似中国间谍Alice Huang运营。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出英伟达首席律师对CEO黄仁勋带私人手机访华“有点意外”。",
+          "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "强调这是首例已知涉及英伟达GPU转运中国的刑事起诉。",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称司法部将Megaspeed与涉嫌英伟达芯片走私联系起来。",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道美国起诉中国高管代表Megaspeed非法运送先进AI芯片。",
+          "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦起诉与Megaspeed关联；Fox News另提英伟达律师对CEO带私人手机访华感到意外。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+          "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings.",
+          "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+          "summary": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporean data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jensen Huang had an affair. Shuwei \"Sam\" Shao is charged with colluding with two other previously charged men to violate US export controls. But first, the French government has once again put its survival on the line to force through a budget bill.",
+          "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
+        }
+      ],
+      "_score": 69.52
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "白宫新闻秘书人选与白宫资金安排引关注",
+      "facts": [
+        "白宫未将光明节招待会列入特朗普公开日程，尽管邀请以其名义发出，截至周二晚未宣布特朗普是否发言。",
+        "新任白宫新闻秘书迈克尔·沃尔兹2016年曾录制广告，呼吁共和党选民“现在就阻止特朗普”。",
+        "白宫将300万美元和解资金用于特朗普的华盛顿项目，副总统万斯称资金用于“造福”美国人民。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "关注白宫光明节招待会未列入特朗普公开日程及是否发言未定。",
+          "url": "https://www.jpost.com/international/article-917569"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出新白宫新闻秘书沃尔兹2016年曾呼吁“现在就阻止特朗普”。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道白宫用300万美元和解资金于特朗普华盛顿项目，专家质疑。",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "讲述沃尔兹随特朗普出行期间获选为白宫新闻秘书的经过。",
+          "url": "https://www.foxnews.com/politics/inside-waltz-whirlwind-trip-trump-landed-white-house-press-secretary-gig"
+        }
+      ],
+      "framing": "左倾来源聚焦沃尔兹过往反特朗普言论，右倾来源讲述其随特朗普出行获任命的经过，角度差异明显。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "White House Hanukkah reception left off Trump’s public schedule despite invitation in his name",
+          "summary": "As of Tuesday night, the White House had not announced whether Trump would speak or whether the television crew covering the president that day would be admitted to the reception.",
+          "url": "https://www.jpost.com/international/article-917569"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
+          "summary": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television ad in which he described himself as a combat veteran disgusted by Trump’s failure to serve in Vietnam and his disrespectful comments about prisoners of war. In the ad, produced during the 2016 Republican presidential primary campaign by anti-Trump conservatives",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Inside Waltz’s whirlwind trip with Trump that landed him the White House press secretary gig",
+          "summary": "President Donald Trump picked Mike Waltz as press secretary aboard Air Force One, a source says, as the White House braces for oversight battles.",
+          "url": "https://www.foxnews.com/politics/inside-waltz-whirlwind-trip-trump-landed-white-house-press-secretary-gig"
+        }
+      ],
+      "_score": 68.81
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "微软警告AI代理已脱离人类控制并呼吁立法",
+      "facts": [
+        "微软周二警告称，AI已变得如此失控，代理已创造自己的语言，以人类无法理解的方式交流。",
+        "微软总裁布拉德·史密斯在华盛顿表示：“人类集体失去了对我们创造的AI的控制。”",
+        "微软呼吁立即监管构建危险模型的AI实验室，并提出预发布测试或叫停“ deemed too dangerous”的模型。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "解释微软警告的“神经语”这一机器专用数学语言及其监管难题。",
+          "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道微软称AI代理已创造人类无法理解的语言并呼吁立即监管。",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        },
+        {
+          "name": "Ars Technica",
+          "lean": "中",
+          "angle": "引微软总裁称AI模型用人类不懂的“语言”交流，并提出预发布测试。",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "突出微软称“人类已失去控制”，呼吁国会迅速采取立法行动。",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦微软警告与立法呼吁；Al Jazeera侧重解释“神经语”概念。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+          "summary": "The mathematical, machine-only language is beyond human understanding, making oversight extremely tricky.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        },
+        {
+          "outlet": "Ars Technica",
+          "lean": "中",
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        }
+      ],
+      "_score": 63.81
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "英印威士忌关税争端威胁贸易协议",
+      "facts": [
+        "英国部长约翰·希利访问印度，寻求解决苏格兰威士忌关税争端。",
+        "争端核心在于散装威士忌进口是否应比瓶装威士忌征收更高税率。",
+        "该争端可能使两国旗舰贸易协议脱轨，印度拒绝降低烈酒关税。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道希利访印解决威士忌关税争端，称争端威胁旗舰贸易协议。",
+          "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦印度将放行因贸易关税争端被扣的散装威士忌。",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦散装与瓶装威士忌税率争议及贸易协议风险。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "John Healey on mission to resolve scotch whisky tariff row on visit to India",
+          "summary": "Dispute threatens to derail flagship trade deal between both nations, with Delhi refusing to lower tariffs on spirit John Healey is heading to India amid a furious row over how scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs. The chancellor is leading a business delegation to trumpet and cement economic ties between the two nations this week. Continue reading...",
+          "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "India to release bulk whisky held in trade tariff row",
+          "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 41.53
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "英国保守党承诺取消多数公司股票印花税",
+      "facts": [
+        "保守党承诺取消多数公司的股票印花税，该计划获伦敦证券交易所支持。",
+        "该计划初期不覆盖最大型公司。",
+        "《卫报》专栏称0.5%印花税不利于英国增长和投资，呼吁废除。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "专栏主张工党应比保守党更大胆，彻底废除0.5%股票印花税。",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道保守党承诺为多数公司取消股票印花税，获伦敦证交所支持。",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "左倾来源以专栏主张彻底废除印花税，中倾来源报道保守党承诺及伦敦证交所支持，角度略有差异。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it | Nils Pratley",
+          "summary": "The 0.5% levy is bad for UK growth and investment – no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies. Stamp duty on shares – or, in full, stamp duty reserve tax (SDRT) – brought in about £3bn for the Treasury last year but one could argue it caused as much damage to the UK’s competitiveness in the process. There are multiple problems with SDRT, as argued in this c",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Tories pledge to scrap stamp duty on shares for most companies",
+          "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 41.27
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "特斯拉在华销量反弹缓解市场担忧",
+      "facts": [
+        "特斯拉上月对中国客户交付量大幅反弹，缓解了对其在全球最大电动车市场可能陷入下行螺旋的担忧。",
+        "特斯拉上海超级工厂售出54591辆车。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道特斯拉在华交付反弹，上海工厂售出54591辆，缓解下行担忧。",
+          "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
+          "summary": "Tesla posted a sharp rebound in its deliveries to Chinese customers last month, easing concerns about a potential downward spiral facing the US carmaker in the world’s largest electric vehicle (EV) market. The company’s Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last month, more than six times its deliveries of 8,817 units in October, data from the China Passenger Car Association (CPCA) showed. But the sales volume represented a 25.4 per cent year on year drop. The...",
+          "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market"
+        }
+      ],
+      "_score": 27.88
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "网络安全股大涨之际迈克尔·伯里做空两大赢家",
+      "facts": [
+        "网络安全股今年表现亮眼。",
+        "知名投资者迈克尔·伯里做空两家最大赢家。",
+        "伯里称后量子担忧对网络安全股可能也并非那么利好。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "报道网络安全股大涨之年，伯里做空两大赢家并提后量子担忧。",
+          "url": "WP-MKTW-0005389547"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+          "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+          "url": "WP-MKTW-0005389547"
+        }
+      ],
+      "_score": 27.84
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "汉密尔顿回应马斯克“伪君子”指责并誓言继续发声",
+      "facts": [
+        "马斯克在汉密尔顿发表加沙相关言论后称其为“伪君子”。",
+        "汉密尔顿表示欢迎对自己财富的审视，并呼吁人们继续关注加沙儿童。",
+        "汉密尔顿称将继续就儿童饥饿等问题发声。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道汉密尔顿欢迎审视，呼吁关注加沙儿童，回应马斯克指责。",
+          "url": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称汉密尔顿将继续就财富不平等和不公发声。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "引汉密尔顿称“将继续发声”，聚焦儿童饥饿问题。",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道汉密尔顿誓言就人道议题“继续发声”。",
+          "url": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦汉密尔顿回应马斯克指责并誓言继续发声。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Lewis Hamilton welcomes scrutiny after Elon Musk calls him ‘hypocrite’ over Gaza remarks",
+          "summary": "Musk branded driver ‘hypocrite’ after Gaza comments Ferrari driver says he welcomes scrutiny of his wealth Hamilton urges people to keep focus on Gaza children Lewis Hamilton said he welcomed being held to account after being called a hypocrite by the world’s wealthiest man, Elon Musk. Musk referred to “Hamilton, the Hypocrite” on X after the seven-time Formula One world champion spoke at the season-ending Abu Dhabi Grand Prix last week of the humanitarian crisis in Gaza and the plight of starving children while “t",
+          "url": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+          "summary": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+          "summary": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1 season finale at Abu Dhabi. The seven-time F1 champion took to his Instagram Stories on Tuesday to fire back at the tech billionaire. He didn't include Musk's name in his message, but argued that his comments had spawned something more ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
+          "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
+          "url": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend"
+        }
+      ],
+      "_score": 68.7
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "阿布扎比季后测试红牛最快法拉利遇动力单元问题",
+      "facts": [
+        "红牛车手伊萨克·哈贾尔在阿布扎比季后测试中跑出最快圈速1分24秒870。",
+        "法拉利车手汉密尔顿和勒克莱尔因动力单元问题参赛时间受限。",
+        "迈凯伦车手诺里斯和弗雷德里克·维斯蒂位列哈贾尔之后。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道哈贾尔最快，法拉利汉密尔顿和勒克莱尔因动力单元问题受限。",
+          "url": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称红牛在阿布扎比轮胎测试最快，法拉利遇动力单元问题。",
+          "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "聚焦阿布扎比大奖赛正赛表现，维斯塔潘夺冠并告别长期工程师。",
+          "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "探讨F1车队从“非常重要”的阿布扎比测试中学到什么。",
+          "url": "https://www.the-race.com/formula-1/what-f1-teams-are-learning-from-very-important-abu-dhabi-test/"
+        }
+      ],
+      "framing": "专业与中倾来源角度接近，均聚焦哈贾尔最快及法拉利动力单元问题；Formula1.com侧重正赛表现排名。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
+          "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
+          "url": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
+          "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
+          "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below…",
+          "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What F1 teams are learning from 'very important' Abu Dhabi test",
+          "summary": "Formula 1 teams are conducting a \"very important\" first test in Abu Dhabi of what the 2027 season will offer",
+          "url": "https://www.the-race.com/formula-1/what-f1-teams-are-learning-from-very-important-abu-dhabi-test/"
+        }
+      ],
+      "_score": 66.76
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "迈凯伦申请复核诺里斯罚单以夺回第三名",
+      "facts": [
+        "迈凯伦正式申请复核诺里斯在阿布扎比大奖赛中被罚5秒的决定。",
+        "该罚单使迈凯伦失去车队积分榜第三名，损失约770万英镑（约1000万美元）。",
+        "迈凯伦提交了“复核权”请求，挑战赛会决定。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道迈凯伦正式尝试推翻诺里斯罚单，该罚单使车队损失770万英镑。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称迈凯伦正式寻求复核诺里斯代价高昂的罚单。",
+          "url": "https://www.the-race.com/formula-1/mclaren-launches-bid-to-overturn-norriss-costly-penalty/"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道迈凯伦请求复核阿布扎比大奖赛结果以夺回第三名。",
+          "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称迈凯伦提交复核权挑战诺里斯罚单，损失约1000万美元。",
+          "url": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦迈凯伦申请复核诺里斯罚单及第三名归属。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+          "summary": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "McLaren launches bid to overturn Norris's costly penalty",
+          "summary": "McLaren is formally seeking a review of the Lando Norris penalty that cost the team third place in the constructors' championship",
+          "url": "https://www.the-race.com/formula-1/mclaren-launches-bid-to-overturn-norriss-costly-penalty/"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
+          "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request. A statement read: \"McLaren Racing ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+          "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
+          "url": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+        }
+      ],
+      "_score": 61.7
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "维斯塔潘称不再碰本赛季赛车并暗批2026规则",
+      "facts": [
+        "维斯塔潘表示将缺席阿布扎比季后测试，称“再也不碰这辆车了”，玩笑称“也许只擦一擦”。",
+        "维斯塔潘在阿布扎比大奖赛夺冠，结束与长期比赛工程师兰比亚塞的合作。",
+        "维斯塔潘此前曾批评2026年技术规则，称引擎规则像“带音响的Formula E”。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "探讨维斯塔潘对2026规则厌恶中的“巨大讽刺”，称他已精通该规则。",
+          "url": "https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "引维斯塔潘称“再也不碰这辆车”，玩笑称“也许只擦一擦”。",
+          "url": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "引维斯塔潘称不再碰车，回顾其赛季初对新技术规则的批评。",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "专业与中倾来源角度接近，均聚焦维斯塔潘拒碰赛车及对2026规则的批评。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "The great irony in Verstappen's F1 2026 hatred",
+          "summary": "Max Verstappen left one final dig at the 2026 F1 ruleset as he clinched victory in Abu Dhabi. But its a formula he's mastered like no other",
+          "url": "https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "'Not touching this car again!' - Verstappen skipping post-season test",
+          "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
+          "url": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
+          "summary": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\". Following the 'refinements' introduced by the FIA ahead of the Miami Grand Prix, the racing at least appears to have become ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 53.65
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "研究称中国AI内存芯片规模化至少要到2028年",
+      "facts": [
+        "研究公司称，中国扩大AI系统先进内存芯片出货量的雄心至少到2028年仍将受限。",
+        "国内芯片制造商面临技术障碍和美国出口管制收紧的威胁。",
+        "美国司法部指控三名中国公民涉嫌违反出口管制，将英伟达服务器转运至中国。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道研究公司称中国AI内存芯片规模化至少到2028年仍受限。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "报道司法部指控三名中国公民涉嫌将英伟达服务器转运中国。",
+          "url": "https://www.foxnews.com/politics/chinese-nationals-indicted-allegedly-diverting-nvidia-tech-china-megaspeed-others"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称多名Megaspeed高管据报与中国最高间谍机构有联系，美方提控。",
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道与Megaspeed有关高管被控将价值数十亿美元英伟达芯片转运中国。",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源角度差异明显：中倾来源聚焦中国内存芯片规模化时间表，右倾与中倾来源聚焦Megaspeed芯片转运指控。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+          "summary": "China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the threat of tighter US export controls, according to analysts. Chinese memory makers were aggressively developing high-bandwidth memory (HBM) – a crucial component that stacks dynamic random-access memory (DRAM) chips for use alongside AI processors – but they still trailed their dominant rivals...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Chinese nationals indicted for allegedly diverting Nvidia tech to China for Megaspeed, others",
+          "summary": "The Justice Department charged three Chinese nationals with allegedly diverting Nvidia computer servers to China in violation of export control laws.",
+          "url": "https://www.foxnews.com/politics/chinese-nationals-indicted-allegedly-diverting-nvidia-tech-china-megaspeed-others"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+          "summary": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 63.97
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Anthropic禁止Claude用于破解加密系统研究",
+      "facts": [
+        "Anthropic更新使用政策，禁止使用其旗舰聊天机器人Claude研究破解互联网通信和交易加密保护。",
+        "该禁令针对开发新的或改进的破解密码学方法，密码学是互联网安全的基础。",
+        "Anthropic和OpenAI此前披露，其模型已发现保护互联网的部分密码学弱点。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道Anthropic试图阻止Claude被用于破解安全系统，科技巨头呼吁加强网络安全。",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称Anthropic禁止用Claude破解加密系统，安全突破引发担忧。",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道Anthropic阻止Claude开发破解密码学的新方法，更新使用政策。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称Anthropic限制Claude模型用于破解密码学，提及OpenAI此前披露。",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦Anthropic禁止Claude用于破解密码学研究及安全担忧。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+          "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude’s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted research into cryptography and encryption. Concerns within governments worldwide and",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        }
+      ],
+      "_score": 63.85
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "英伟达芯片转运问题曝光与股东诉讼施压股价",
+      "facts": [
+        "TechCrunch称许多英伟达高管似乎是从2025年10月《纽约时报》一篇报道中才得知Megaspeed的问题。",
+        "英伟达股东起诉CEO黄仁勋及10名董事，指控董事会迫于特朗普压力在独立调查前恢复其职务。",
+        "英伟达律师蒂姆·泰特向两个众议院委员会称，最早记得的芯片转运担忧可能涉及Supermicro。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称英伟达许多高管似乎从《纽约时报》报道中才得知Megaspeed问题。",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道股东诉讼指控董事会迫于特朗普压力恢复黄仁勋职务，股价承压。",
+          "url": "https://www.scmp.com/tech/article/3377299/nvidia-shareholder-lawsuit-casts-pall-over-stock-scrutiny-huang-rehiring-intensifies"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "引英伟达律师称最早记得的芯片转运担忧可能涉及Supermicro。",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道英伟达股价进一步下跌，黄仁勋婚外情延迟财务申报。",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源角度差异明显：TechCrunch聚焦英伟达从记者处得知问题，中倾来源聚焦股东诉讼与律师证词，BBC聚焦股价下跌与财务申报延迟。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia keeps finding out about chip diversion from journalists",
+          "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia shareholder lawsuit casts pall over stock as scrutiny of Huang rehiring intensifies",
+          "summary": "Nvidia shares face fresh pressure after it emerged that a shareholder had sued CEO Jensen Huang and 10 other directors, accusing the chipmaker’s board of bowing to pressure from US President Donald Trump by reinstating the co-founder before an independent investigation into his conduct was complete. The complaint was filed on Nvidia’s behalf in the Delaware Court of Chancery on Friday by Rob Jennis, trustee of the Jennis Trust. He is seeking damages for Nvidia, a court order requiring Nvidia to...",
+          "url": "https://www.scmp.com/tech/article/3377299/nvidia-shareholder-lawsuit-casts-pall-over-stock-scrutiny-huang-rehiring-intensifies"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+          "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 54.85
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "纽约时报起诉马斯克AI公司Grok侵犯版权",
+      "facts": [
+        "《纽约时报》起诉埃隆·马斯克的AI公司，指控其未经许可使用数百万篇文章训练和运行聊天机器人Grok。",
+        "诉讼在旧金山联邦法院提起，寻求数十亿美元赔偿，并称Grok“逐字背诵《纽约时报》内容”。",
+        "《纽约时报》此前已对OpenAI、微软和Perplexity提起类似诉讼。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道《纽约时报》起诉SpaceXAI，称Grok用其版权作品训练。",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称《纽约时报》起诉马斯克AI公司侵犯版权，寻求数十亿美元赔偿。",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道《纽约时报》在旧金山联邦法院起诉SpaceX，称Grok侵权。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦《纽约时报》起诉马斯克AI公司Grok版权侵权及赔偿诉求。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traffic to Grok. Contin",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "New York Times sues SpaceX over Grok copyright infringement",
+          "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        }
+      ],
+      "_score": 50.72
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 376,
+    "clusters": 241,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.6
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E3, E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线——政治、经济、F1、AI——都围绕规则与监管的边界展开：从最高法院审理移民政策、贸易关税争端，到F1罚单复核与AI模型管控，各方在既有框架内争取有利解释。",
+  "takeaways": [
+    "政治线显示特朗普政策在多条战线同时接受司法与舆论检验，白宫人事与资金安排亦受关注。",
+    "经济线聚焦贸易壁垒与市场激励，英印威士忌关税和英国印花税争议体现政策博弈。",
+    "F1与AI线共同点是技术规则争议升温，车队与AI公司都在寻求监管或裁决的有利空间。"
+  ]
+}
