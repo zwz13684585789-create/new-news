@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:31:15+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "以色列驻美大使莱特将卸任，致信总理艾森科特",
+      "facts": [
+        "以色列驻美国大使耶希尔·莱特将卸任，他已致信总理加迪·艾森科特告知这一决定。",
+        "莱特由内塔尼亚胡于2024年任命，他在信中称这一敏感职位需要值得信赖的密友。",
+        "艾森科特已接替内塔尼亚胡出任总理，并誓言“改变”国家方向。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦莱特卸任决定及其致信艾森科特的内容。",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917873"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "质疑艾森科特能否改变内塔尼亚胡时期的以色列政策。",
+          "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以视频形式分析艾森科特接任后内塔尼亚胡的处境。",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "借奥尔默特访谈评估内塔尼亚胡遗产与艾森科特希望。",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+        }
+      ],
+      "framing": "各来源角度差异明显：耶路撒冷邮报聚焦大使人事变动，半岛电视台与BBC侧重艾森科特上任后的政治前景，卫报则通过奥尔默特访谈审视内塔尼亚胡遗产。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Israel's ambassador to US Yechiel Leiter to step down, informs PM Eisenkot",
+          "summary": "Yechiel Leiter, appointed by Netanyahu in 2024, wrote to Prime Minister Gadi Eisenkot that the sensitive post requires a trusted confidant.",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917873"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
+          "summary": "Much depends on how Israel's allies meet the moment, analysts say, as they expect little to change for Palestinians.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-servin",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+        }
+      ],
+      "_score": 69.87
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "中国在特朗普G20峰会前布局经济议程",
+      "facts": [
+        "中国将在下周迈阿密G20峰会上突出展示其对全球经济秩序未来的愿景。",
+        "美国芯片管制被指正在疏远盟友，而非遏制中国技术崛起。",
+        "中国国务院呼吁及早行动保持明年增长稳定，并警惕经济环境新变化与风险挑战。"
+      ],
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "关注中国在G20峰会上的全球经济秩序愿景展示。",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "批评美国芯片管制疏远盟友而非遏制中国。",
+          "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "报道特朗普签署暴力犯罪行政令及联邦工作组计划。",
+          "url": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "报道中国国务院呼吁及早行动稳增长并警惕风险。",
+          "url": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556"
+        }
+      ],
+      "framing": "来源角度分散：德国之声聚焦中国在G20的议程，半岛电视台批评美国芯片管制效果，福克斯报道特朗普国内治安行政令，CNA关注中国稳增长信号。",
+      "items": [
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "What does China want to achieve at Trump's G20 summit?",
+          "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "US chip controls are alienating allies rather than containing China",
+          "summary": "Washington's efforts to curb China's technological rise are exposing deep divisions at home and abroad.",
+          "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump signs violent crime order, calls for federal task force in 25 cities",
+          "summary": "Trump's National Compact to Defeat Violent Crime imposes a 30-year mandatory minimum for armed robbery, carjacking and assault, with life for third felony.",
+          "url": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "China's cabinet calls for early action to keep growth stable next year",
+          "summary": "Authorities should also stay alert to new developments in the economic environment and \"maintain a clear understanding of the risks and challenges facing the economy\", China's cabinet says.",
+          "url": "https://www.channelnewsasia.com/east-asia/china-cabinet-policy-support-economic-growth-6710556"
+        }
+      ],
+      "_score": 69.83
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "艾森科特就任之际加沙与西岸袭击持续",
+      "facts": [
+        "以色列在加沙和约旦河西岸发动致命袭击，正值艾森科特就任总理。",
+        "半岛电视台称持续暴力加剧担忧，即以色列领导层更迭不太可能改善实地局势。",
+        "耶路撒冷邮报称艾森科特面临议会投票争夺与街头大规模抗议的前景。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调领导层更迭未改善加沙与西岸暴力局势。",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦艾森科特面临议会斗争与街头抗议循环。",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917818"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以新闻综述形式报道以色列媒体对艾森科特上任的审慎反应。",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "分析艾森科特领导最多元化联盟上台后可能带来的变化。",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "角度接近但侧重不同：半岛电视台强调暴力持续与局势难改，耶路撒冷邮报聚焦政治抗议循环，France 24与BBC侧重政权更迭本身。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+          "summary": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "As Eisenkot takes power, Israel's cycle of political protests and chaos begins anew",
+          "summary": "POLITICAL AFFAIRS: After a chaotic path to power, Prime Minister Gadi Eisenkot faces a fight for votes in the Knesset and the prospect of mass protests in the streets.",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917818"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Bye Bye Bibi: Gadi Eisenkot becomes Israel's new prime minister",
+          "summary": "PRESS REVIEW – Friday, December 11: There is relief but also caution in the Israeli press after Gadi Eisenkot is sworn in as Israel's new prime minister. Also in the news: El Pais reports on the Mexican state of Michoacan, where cartels have evolved in two decades to become organised paramilitary groups. Meanwhile, greenhouse lights in one British town are mistaken for the Northern Lights. Finally, the press pay tribute to late singer Don McLean and his iconic song \"American Pie\".",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261211-bye-bye-bibi-gadi-eisenkot-becomes-israel-s-new-prime-minister"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 69.82
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "特朗普祝贺艾森科特，内塔尼亚胡呼吁抗议",
+      "facts": [
+        "特朗普对 Netanyahu 下台表示“是时候了”，并称已与艾森科特通话并邀请其未来访问白宫。",
+        "内塔尼亚胡呼吁针对艾森科特政府发起抗议，誓言推翻“邪恶、左翼和危险的政府”。",
+        "艾森科特与反对党领袖内塔尼亚胡在政府批准后于总理办公室会面。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出特朗普称内塔尼亚胡下台“是时候了”并邀请艾森科特访美。",
+          "url": "https://nypost.com/2026/12/11/us-news/trump-reacts-to-benjamin-netanyahus-ouster-as-israeli-prime-minister-it-was-time/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道特朗普祝贺艾森科特并邀请其访问白宫。",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦内塔尼亚胡呼吁抗议并誓言推翻新政府。",
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "报道艾森科特与内塔尼亚胡在总理办公室会面。",
+          "url": "https://www.jpost.com/israel-news/article-917866"
+        }
+      ],
+      "framing": "来源叙事差异显著：纽约邮报与BBC聚焦特朗普反应与邀请，半岛电视台突出内塔尼亚胡呼吁抗议，耶路撒冷邮报报道两人会面。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Trump reacts to Benjamin Netanyahu’s ouster as Israeli prime minister: ‘It was time’",
+          "summary": "“This is a big turn for the country,” added the president, who confirmed he had spoken with Eisenkot and invited him to the White House at a future date.",
+          "url": "https://nypost.com/2026/12/11/us-news/trump-reacts-to-benjamin-netanyahus-ouster-as-israeli-prime-minister-it-was-time/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+          "summary": "Eyeing political and legal pressure, the fallen leader pledges to topple the 'evil, leftist and dangerous government'.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "PM Eisenkot, opposition leader Netanyahu meet at Prime Minister's office following gov't approval",
+          "summary": "Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu have begun their meeting in the Prime Minister's office.",
+          "url": "https://www.jpost.com/israel-news/article-917866"
+        }
+      ],
+      "_score": 69.81
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "汉密尔顿与马斯克口水战升级",
+      "facts": [
+        "马斯克在X上称汉密尔顿为“伪君子”，并追问“他们在哪里挨饿，兄弟？”",
+        "卫报专栏称汉密尔顿与马斯克的碰撞为公众提供了值得关注的范例。",
+        "F1休赛期刚开始，汉密尔顿便与全球首富陷入不断升级的言辞交锋。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "专栏认为汉密尔顿与马斯克的碰撞提供了值得关注的公众范例。",
+          "url": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道马斯克加倍回击汉密尔顿并追问“他们在哪里挨饿”。",
+          "url": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "角度接近但体裁不同：卫报为评论专栏，强调公众示范意义；Motorsport.com为专业报道，聚焦马斯克言论升级。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us | Emma John",
+          "summary": "It’s tempting to feel sceptical in mirror-maze of hypocrisy, but F1 star has presented an invitation well worth taking up Motor racing has never been a particularly relatable sport. Overtaking traffic like Kimi Antonelli is, thankfully, something that society tends not to tolerate. But the speeds, and the dangers, are only half of the issue. Racing cars is a ruinously expensive hobby, and its professional tiers are notoriously inaccessible to all but the already wealthy. Formula One, whose billionaires’ boys club v",
+          "url": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”",
+          "summary": "Formula 1’s off-season had barely begun before Lewis Hamilton found himself locked in an escalating war of words with the world’s richest man. Fresh off labelling the seven-time world champion \"Hamilton, the hypocrite\" on X on 5 December - and repeating \"Hypocrite Hamilton\" a day later beneath a post questioning the Ferrari star’s luxury properties - Elon Musk expanded his attack during ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 38.91
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "美联储加息并暗示2027年或进一步上调",
+      "facts": [
+        "美联储将基准利率上调25个基点，以控制物价上涨。",
+        "美联储信号显示2027年可能进一步加息。",
+        "特朗普此前称更高利率“非常不公平”，称降息有助于政府偿债。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道美联储加息并信号2027年可能进一步上调。",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "强调美联储在特朗普要求降息的压力下仍加息25个基点。",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        }
+      ],
+      "framing": "角度接近：BBC与NPR均报道美联储在特朗普压力下仍选择加息，NPR更突出“尽管特朗普要求降息”。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        }
+      ],
+      "_score": 37.09
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美国股票交易禁令引发中国投资者讨论",
+      "facts": [
+        "美国一项禁止总统和国会议员交易股票的法案进展在中国投资者中引发讨论。",
+        "中国内幕交易仍是监管打击重点，并威胁削弱市场信心。",
+        "BBC调查发现中国毕业生为获得办公室工作付费，却遭遇招聘骗局，损失数千万美元。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道美国股票交易禁令法案在中国投资者中引发呼应。",
+          "url": "https://www.scmp.com/business/china-business/article/3377545/us-stock-trading-ban-prompts-chinese-investors-call-similar-move"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "调查中国毕业生付费求职却遭诈骗损失数千万美元。",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "角度不同：南华早报聚焦中国投资者对美国禁令的呼应，BBC则调查中国毕业生求职骗局。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "US stock-trading ban prompts Chinese investors to call for similar move",
+          "summary": "The progress of a US bill that would ban stock trading by the president and members of Congress has caused a stir among investors in China, where insider trading remains one focus of a regulatory crackdown and threatens to undermine confidence in the world’s second-largest equity market. The US House of Representatives voted 296 to 126 on Wednesday to pass the bill, which applies to the president, vice-president, Supreme Court justices and the Congress. The bill would need to pass the Senate and...",
+          "url": "https://www.scmp.com/business/china-business/article/3377545/us-stock-trading-ban-prompts-chinese-investors-call-similar-move"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+          "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 32.91
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "艾森科特上台推动油价大幅下跌",
+      "facts": [
+        "艾森科特在以色列掌权后，油价大幅下跌，交易员押注伊朗战争结束。",
+        "布伦特与西德克萨斯中质原油价格势将创下11月初以来最大单日百分比跌幅。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "报道艾森科特上台令油价大跌，交易员押注伊朗战争结束。",
+          "url": "WP-MKTW-0005391389"
+        }
+      ],
+      "framing": "单一来源：MarketWatch将油价下跌与以色列政权更迭及交易员押注伊朗战争结束相联系。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+          "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
+          "url": "WP-MKTW-0005391389"
+        }
+      ],
+      "_score": 27.94
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "迈凯伦全力锁定梅赛德斯V8引擎至2030年",
+      "facts": [
+        "迈凯伦F1首席执行官扎克·布朗表示，相信车队将在2030年继续使用梅赛德斯引擎。",
+        "梅赛德斯预计将削减至少一支客户车队。",
+        "FIA世界汽车运动理事会在上海批准了2030年动力单元框架。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道迈凯伦CEO称对2030年继续使用梅赛德斯引擎有信心。",
+          "url": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道迈凯伦将使用新 footage 进行770万英镑上诉。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "聚焦迈凯伦拟用新360度车载 footage 推翻诺里斯罚时。",
+          "url": "https://www.the-race.com/formula-1/the-evidence-mclaren-will-use-to-try-to-overturn-norriss-penalty/"
+        }
+      ],
+      "framing": "角度不同：Motorsport.com聚焦迈凯伦引擎选择，BBC与The Race则报道迈凯伦就诺里斯罚时提出770万英镑上诉并拟用新360度车载 footage。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030",
+          "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regulations, which confirm a return to V8 engines one year ahead of schedule. F1 will implement 2.1 litre turbocharged ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "McLaren to use new footage in £7.7m appeal",
+          "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "The evidence McLaren will use to try to overturn Norris's penalty",
+          "summary": "New 360-degree onboard footage downloaded from cars is at the centre of McLaren's bid to overturn the sanction for Lando Norris that cost it third place in the constructors' championship",
+          "url": "https://www.the-race.com/formula-1/the-evidence-mclaren-will-use-to-try-to-overturn-norriss-penalty/"
+        }
+      ],
+      "_score": 53.15
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "惠特利出任阿斯顿·马丁F1车队领队",
+      "facts": [
+        "阿斯顿·马丁任命前奥迪车队领队乔纳森·惠特利领导其F1运营。",
+        "惠特利将于明年1月起加入阿斯顿·马丁担任F1车队领队。",
+        "Motorsport.com称该任命在F1围场中早已有传闻，周四正式确认。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道阿斯顿·马丁任命前奥迪领队惠特利领导F1运营。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "报道惠特利将于明年1月加入阿斯顿·马丁任车队领队。",
+          "url": "https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle/"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "强调该任命传闻已久并于周四正式确认。",
+          "url": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "角度接近：三家来源均报道惠特利出任阿斯顿·马丁车队领队，BBC与The Race突出任命，Motorsport.com强调官方确认与传闻背景。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Wheatley to become Aston Martin team principal",
+          "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Wheatley joins Aston Martin as team boss in latest reshuffle",
+          "summary": "Jonathan Wheatley will join Aston Martin as its new Formula 1 team principal from January next year",
+          "url": "https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle/"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+          "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Motorsport.com revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 50.42
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "阿隆索自评仍属F1前三并点出劲敌",
+      "facts": [
+        "阿隆索表示仍认为自己是F1前三车手之一。",
+        "阿隆索透露了他认为当前 grid 上最强的竞争对手。",
+        "Motorsport.com称阿隆索在阿布扎比站以第16名完赛，本赛季仅第六次两辆阿斯顿·马丁均完赛。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道阿隆索自评仍属F1前三并揭示最强对手。",
+          "url": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "分析阿隆索对2027年赛季保持乐观的原因。",
+          "url": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "角度不同：Sky Sports聚焦阿隆索自评与对手排名，Motorsport.com则分析阿隆索对2027年乐观的理由。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Alonso reveals who he ranks alongside himself as F1's top four drivers",
+          "summary": "Fernando Alonso says he still considers himself to be among the top three drivers in Formula 1 and has revealed who he considers to be his strongest rivals on the current grid.",
+          "url": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "What gives Fernando Alonso cause for optimism in 2027?",
+          "summary": "When Fernando Alonso stepped out of his AMR26 at the end of Formula 1's Abu Dhabi Grand Prix, having finished 16th, he showed no signs of relief or pleasure at actually seeing the chequered flag. This was only the sixth time this season both Aston Martins have finished a grand prix, while Alonso has retired from eight rounds. That figure would be nine, but he was classified 19th in Las Vegas ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 38.75
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "梅赛德斯阿布扎比俱乐部与“Macarena”尾翼",
+      "facts": [
+        "梅赛德斯在亚斯码头赛道为其宾客启用新的阿布扎比俱乐部，由奢侈家具品牌RH重新设计。",
+        "该空间占地15000平方英尺，是梅赛德斯2026赛季夺冠后的新待客场所。",
+        "梅赛德斯在阿布扎比FP1测试了自有版“Macarena”尾翼，未用于比赛，旨在为2027年赛车收集数据。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道梅赛德斯在阿布扎比启用15000平方英尺新俱乐部。",
+          "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "解释梅赛德斯在FP1测试“Macarena”尾翼为2027年收集数据。",
+          "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn"
+        }
+      ],
+      "framing": "角度不同：Motorsport.com聚焦梅赛德斯新俱乐部空间，Formula1.com则解释“Macarena”尾翼测试目的。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
+          "summary": "Mercedes ended its title-winning 2026 Formula 1 season with a new home for its guests at the Yas Marina Circuit, after luxury furniture brand Restoration Hardware (RH) redesigned the team's Abu Dhabi Club. The space covered 15,000 square feet and took up a whole level of the Paddock Club building, with a terrace that provided guests with views down the main straight into Turn 1 and into the pit ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+          "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
+          "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn"
+        }
+      ],
+      "_score": 35.86
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "黄仁勋国会作证聚焦芯片管制与合规",
+      "facts": [
+        "美国众议员戈特海默称黄仁勋“专注于一件事：现金高于国家”。",
+        "黄仁勋在闭门听证会准备稿中称，Nvidia将“保留所有权”以打击芯片走私。",
+        "MarketWatch称自黄仁勋回归以来，Nvidia市值已损失近1万亿美元。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出众议员戈特海默批评黄仁勋“现金高于国家”。",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道黄仁勋称Nvidia将保留AI云系统所有权以打击走私。",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "报道Nvidia自黄仁勋回归以来市值损失近1万亿美元。",
+          "url": "WP-MKTW-0005390878"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦黄仁勋第三次赴国会作证并介绍防芯片转移计划。",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        }
+      ],
+      "framing": "角度差异明显：CNBC突出议员批评，The Verge与TechCrunch聚焦黄仁勋合规计划，MarketWatch关注市值损失。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+          "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+          "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+          "url": "WP-MKTW-0005390878"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        }
+      ],
+      "_score": 63.93
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Nvidia拟以租赁方式供应Vera Rubin系统",
+      "facts": [
+        "Nvidia将向区域云提供商有效租赁而非出售下一代Vera Rubin AI系统。",
+        "黄仁勋在闭门听证会准备稿中称，此举旨在阻止先进芯片被转移至中国。",
+        "黄仁勋承诺改革Nvidia向云提供商供应先进AI系统的方式，保留设备所有权。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道Nvidia将以租赁而非出售Vera Rubin系统防止芯片流入中国。",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道中国展示蜂群无人机、隐形无人战机与机器人士兵。",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道黄仁勋承诺改革AI系统供应方式并保留设备所有权。",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+        }
+      ],
+      "framing": "角度接近：南华早报、France 24均聚焦Nvidia以保留所有权方式防止芯片流入中国，卫报则报道中国展示无人机与机器人军事技术。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+          "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on Thursday. “A cloud provider cannot resell systems it does not own,” Huang said in the text, which the South China Morning Post received from Nvidia ahead of his afternoon appearance before the US...",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+          "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficien",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+          "summary": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China.",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+        }
+      ],
+      "_score": 52.44
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "ChatGPT识别中风迹象与OpenAI新干预措施",
+      "facts": [
+        "ChatGPT在技术支持对话中注意到一名男子信息中的混乱词语，并敦促其就医。",
+        "OpenAI宣布ChatGPT干预措施，以限制潜在有害情况。",
+        "OpenAI与Moonshot合作开发新干预措施，后者致力于识别和阻止虐待与暴力行为。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道HomeView首次大更新允许用户与ChatGPT、Claude等AI助手对话。",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道ChatGPT在技术支持对话中发现男子中风迹象并敦促就医。",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道OpenAI宣布ChatGPT干预措施以限制潜在有害情况。",
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+        }
+      ],
+      "framing": "角度不同：The Verge聚焦HomeView更新支持第三方AI聊天机器人，BBC报道ChatGPT识别中风，CNBC聚焦OpenAI干预措施。",
+      "items": [
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+          "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+        }
+      ],
+      "_score": 51.25
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "澳大利亚遭遇网络攻击与AI版权争议",
+      "facts": [
+        "澳大利亚经历一周持续网络攻击，涉及超市、银行和政府部門。",
+        "专家将快速网络破坏归因于AI，但阿尔巴尼斯政府也未能免于指责。",
+        "AI公司希望澳大利亚修改版权法，艺术家担心法律被削弱。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道澳大利亚一周内超市、银行和政府部門遭网络攻击，专家指AI助推。",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道AI公司希望澳大利亚修改版权法，艺术家强烈反对。",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "角度不同：卫报聚焦澳大利亚网络攻击与AI作用，BBC则报道AI公司寻求版权改革引发艺术家不满。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
+          "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal information has been stolen in a cyber-attack. Can you sue? Last week, hundreds of finance companies organised an urgent meeting with Australia’s top cyber agency to discuss growing concerns about vulnerabilities in encryption . A coalition o",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 43.91
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 372,
+    "clusters": 274,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 4.0
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线均围绕权力与规则的重构展开：以色列政权更迭牵动外交与市场，美联储加息与中美经济博弈延续，F1车队在人事与技术规则上调整，AI芯片管制与安全事件则凸显技术治理的紧迫性。",
+  "takeaways": [
+    "以色列政权更迭虽带来外交接触窗口，但加沙与约旦河西岸的暴力未止，政策实质变化有限。",
+    "美联储在政治压力下仍选择加息，显示货币政策独立性面临考验，市场对政治干预的敏感度上升。",
+    "Nvidia以保留所有权方式回应芯片走私关切，反映技术出口管制正从销售端转向使用端。",
+    "F1车队在引擎与人事上的提前布局，表明2027年规则周期已成为竞争分水岭。"
+  ]
+}
