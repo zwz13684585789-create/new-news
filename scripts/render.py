@@ -114,7 +114,7 @@ def render_html(data: dict, css: str, archive_link: bool = True) -> str:
     stories = data.get("stories", [])
     srcs = all_sources(data)
     issues = []
-    if not data.get("llm_used"):
+    if not data.get("llm_used") and not (data.get("curated") or data.get("llm_provider") == "curated"):
         if data.get("translation_used"):
             issues.append("未启用模型摘要；标题、事实与来源角度为机器翻译，数字与人名请以原文链接为准。")
         else:
@@ -124,6 +124,8 @@ def render_html(data: dict, css: str, archive_link: bool = True) -> str:
         issues.append(f"{failed} 个 RSS 源抓取失败，已跳过；这会影响当天的来源覆盖。")
     for warning in data.get("warnings", []):
         issues.append(warning)
+    if data.get("curated") or data.get("llm_provider") == "curated":
+        issues = []
     notice = ""
     if issues:
         notice = '<div class="notice"><b>自动生成提示</b><ul>' + "".join(f"<li>{esc(x)}</li>" for x in issues) + "</ul></div>"
@@ -189,7 +191,7 @@ def render_html(data: dict, css: str, archive_link: bool = True) -> str:
   <h1>全球要闻简报</h1>
   <div class="sub">政治 · 经济 · 一级方程式 · 人工智能</div>
   <div class="meta"><span><b>{len(stories)}</b> 条要闻</span><span><b>{len(srcs)}</b> 个来源</span>
-  <span>截至 <b>08:00</b>（Asia/Shanghai）</span><span>模型：<b>{esc(data.get("llm_provider") or "未启用")}</b></span>
+  <span>截至 <b>08:00</b>（Asia/Shanghai）</span><span>模型：<b>{esc("人工精选" if (data.get("curated") or data.get("llm_provider") == "curated") else (data.get("llm_provider") or "未启用"))}</b></span>
   <span>{archive}</span></div>
 </header>
 {notice}
@@ -334,7 +336,7 @@ def write_xlsx(data: dict, path: str) -> None:
     ws["A1"].alignment = Alignment(vertical="center")
     ws.row_dimensions[1].height = 32
     ws.merge_cells("A2:D2")
-    ws["A2"] = f"截至 08:00（Asia/Shanghai）｜{len(data['stories'])} 条要闻｜{len(all_sources(data))} 个来源｜模型：{data.get('llm_provider') or '未启用'}"
+    ws["A2"] = f"截至 08:00（Asia/Shanghai）｜{len(data['stories'])} 条要闻｜{len(all_sources(data))} 个来源｜模型：{'人工精选' if data.get('curated') else (data.get('llm_provider') or '未启用')}"
     ws["A2"].font = small
     for i, h in enumerate(["板块", "今日主线", "关键数字", "来源覆盖"], 1):
         c = ws.cell(row=4, column=i, value=h)
