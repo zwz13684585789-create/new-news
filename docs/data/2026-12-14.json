@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:25:52+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "以色列新政府批准对10月7日安全失败展开国家调查",
+      "facts": [
+        "以色列新政府一致批准就10月7日安全失败设立国家调查，此前内塔尼亚胡多年拒绝此类调查。",
+        "调查预计聚焦2023年袭击前数年的决策过程，涉及约1200人死亡、251人被劫持。",
+        "新总理加迪·艾森科特宣布推动独立调查，利库德集团批评该计划。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "强调一致批准及内塔尼亚胡此前多年拒绝调查。",
+          "url": "https://www.channelnewsasia.com/world/new-israel-government-approves-state-inquiry-oct-7-failures-6715096"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出调查将聚焦2023年袭击前数年的决策。",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        },
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出利库德集团批评该调查计划。",
+          "url": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出艾森科特推动独立调查及袭击伤亡数字。",
+          "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures"
+        }
+      ],
+      "framing": "各来源均聚焦新政府批准调查，但纽约邮报突出利库德批评，半岛电视台强调调查聚焦袭击前决策，法国24突出艾森科特推动独立调查。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "New Israel government approves state inquiry into Oct 7 failures",
+          "summary": "The unanimous approval comes after years of refusal to set up such a probe by former leader Benjamin Netanyahu.",
+          "url": "https://www.channelnewsasia.com/world/new-israel-government-approves-state-inquiry-oct-7-failures-6715096"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+          "summary": "The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        },
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Israel’s new government approves Oct. 7 state inquiry; Likud blasts plan",
+          "summary": "PM Gadi Eisenkot's new Israeli government has approved an official inquiry into the Oct. 7 security failures that killed about 1,200 people.",
+          "url": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
+          "summary": "More than three years after the Hamas-led attacks of October 7th, Israel's new prime minister Gadi Eisenkot wants an independent inquiry into how the country was caught so badly off guard. More than twelve hundred people were killed in the attacks and 251 others taken hostage.",
+          "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures"
+        }
+      ],
+      "_score": 69.85
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普在佛罗里达主持G20峰会并会见以色列新总理",
+      "facts": [
+        "特朗普在佛罗里达高尔夫俱乐部主持为期两天的G20峰会，预计聚焦贸易与关系建设。",
+        "泽连斯基未受邀；特朗普将在峰会期间会见习近平，贸易休战临近到期。",
+        "白宫就丽莎·库克举行听证会，此前特朗普试图以抵押贷款欺诈指控将其解职。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "并列G20峰会与白宫对丽莎·库克的听证会。",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出泽连斯基未受邀及贸易与关系建设议题。",
+          "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "强调贸易战与旧怨未解，特朗普主场办会。",
+          "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦特朗普下周在佛罗里达会见以色列新总理。",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源均聚焦特朗普主场外交，但NPR并列库克听证会，法国24突出泽连斯基未受邀，福克斯强调贸易战与旧怨，BBC聚焦会见以色列新总理。",
+      "items": [
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Trump gathers world leaders in Florida for G20 summit, Zelensky not invited",
+          "summary": "US President Donald Trump will be at center stage ​on Monday when he hosts leaders from the Group of 20 nations at his south Florida golf club for two days of talks expected to focus on trade and relationship-building. Trump is trying to foster a feeling of goodwill at the summit, which will include a ​visit from Chinese President Xi Jinping ‌and possibly an appearance by Russian President Vladimir Putin via video call. European leaders remain deeply troubled by Trump's decision not to invite Ukrainian President Vo",
+          "url": "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
+          "summary": "President Donald Trump hosts Xi Jinping at his Miami G20 summit as their trade truce nears expiration, with tariffs and energy dominance on the table.",
+          "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 69.77
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "英国指控俄罗斯发动能源领域网络攻击并实施制裁",
+      "facts": [
+        "英国首相伯纳姆称几乎确定俄罗斯是6月网络攻击幕后黑手，称其为首次针对英国能源基础设施的国家支持攻击。",
+        "伦敦制裁俄罗斯情报部门下属负责网络行动的单位作为回应。",
+        "克里姆林宫否认所有指控，称相关说法毫无根据。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出伯纳姆称几乎确定俄罗斯幕后及克宫否认。",
+          "url": "https://www.jpost.com/international/article-918129"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调伦敦制裁俄情报部门网络行动单位作为回应。",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "标题仅称英国指控俄罗斯网络攻击能源部门。",
+          "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "引述伯纳姆称俄侵略不止于乌克兰边界及克宫否认。",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+        }
+      ],
+      "framing": "各来源均报道英国指控与俄方否认，但耶路撒冷邮报突出伯纳姆措辞，半岛电视台强调制裁回应，法国24引述伯纳姆称俄侵略不止于乌克兰边界。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "UK 'almost certain' Russia behind June cyberattack, Burnham says, Kremlin denies allegations",
+          "summary": "UK prime minister described the June cyberattacks on the country as the first Russian state-inspired attack on British energy infrastructure, while the Kremlin denied all allegations.",
+          "url": "https://www.jpost.com/international/article-918129"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "UK accuses Russia of cyberattack on energy sector this summer",
+          "summary": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "UK accuses Russia of cyberattack on energy sector",
+          "summary": "",
+          "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+          "summary": "British Prime Minister Andy Burnham on Monday accused Russia of staging a cyberattack targeting the UK’s energy sector back in June. \"Russian aggression doesn’t stop at Ukraine’s borders,\" he said.",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+        }
+      ],
+      "_score": 69.57
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "阿斯顿马丁F1车队终止与无人机公司Ondas合作",
+      "facts": [
+        "阿斯顿马丁F1车队终止与Ondas的商业与工程合作，此前有报道称多名员工辞职抗议。",
+        "Ondas于8月签署协议收购以色列工程制造公司Aran Defense，后者服务以色列政府及国际防务公司。",
+        "卫报称合作在相关分歧公开后于周日晚终止。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出员工因被要求推广Ondas而辞职抗议。",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调Ondas收购向以军供应无人机的Aran Defense。",
+          "url": "https://www.jpost.com/international/article-918094"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "聚焦员工抵制报道后车队与赞助商分道扬镳。",
+          "url": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出分歧公开后于周日晚终止合作。",
+          "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one"
+        }
+      ],
+      "framing": "各来源均报道终止合作与员工抗议，但卫报突出 backlash 与分歧公开，耶路撒冷邮报强调Ondas收购以方公司，The Race聚焦员工抵制报道。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+          "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Aston Martin F1 team ends sponsorship contract with defense company supplying drones to IDF",
+          "summary": "Ondas signed a deal in August to acquire Aran Defense, an Israeli engineering and manufacturing company serving the Israeli government and leading international defense companies.",
+          "url": "https://www.jpost.com/international/article-918094"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Aston Martin splits with F1 sponsor after staff boycott report",
+          "summary": "The Aston Martin Formula 1 team has split with sponsor Ondas after a report that staff had left the team to boycott the commercial partnership",
+          "url": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
+          "summary": "Several staff members had quit F1 team in protest Partnership ended after divisions made public Aston Martin terminated a commercial and engineering deal with the Israeli drone maker Ondas on Sunday night following the Guardian’s revelations that a number of staff have quit the Formula One team in protest at the partnership. The Guardian revealed on Sunday morning that several staff members left Aston Martin after being asked to produce marketing material for Ondas, a Florida-based technology company that also has ",
+          "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one"
+        }
+      ],
+      "_score": 65.28
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "BP同意以36亿美元出售北海业务退出60年经营",
+      "facts": [
+        "BP宣布以36亿美元将剩余北海业务出售给英国公司Serica Energy。",
+        "交易预计在明年年底前完成。",
+        "此举可能引发英国能源战略及油气行业未来的新辩论。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出交易可能引发英国能源战略与油气业未来辩论。",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出交易金额、买方Serica Energy及预计明年底完成。",
+          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道交易金额、买方与退出60年经营，BBC补充可能引发能源战略辩论。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+          "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued at up to $3.6bn (£2.7bn), ending six decades of work in UK waters. It said the deal was initially worth $2.45bn, along with up to $1.15bn in further payments based on future production and project milestones. Continue reading...",
+          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+        }
+      ],
+      "_score": 43.85
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "白金汉宫就安德鲁银行家朝鲜关联向外国政府示警",
+      "facts": [
+        "白金汉宫在得知安德鲁的银行家戴维·罗兰2011年与金正恩有往来后，向卢森堡首相转达警告。",
+        "罗兰被描述为安德鲁的“钱人”，相关往来被披露。",
+        "安德鲁还因与卡扎菲上校的关联面临审查。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出罗兰2011年与金正恩往来及安德鲁卡扎菲关联审查。",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出白金汉宫向外国政府转达安德鲁商业伙伴信息。",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道白金汉宫转达警告，卫报补充罗兰与金正恩往来及卡扎菲关联细节。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
+          "summary": "Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham Palace passed on a warning to Luxembourg’s prime minister after it emerged that a banker described by Andrew Mountbatten-Windsor as his “trusted money man” allegedly went to North Korea to discuss a financial deal. David Rowland, a one-time Conservative party donor, travelled to the secretive communist state in 2011 with his son, Jonathan, in an effort to handle",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Palace warning over Andrew bankers' North Korea links",
+          "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 40.55
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "印度11月零售通胀升至6.17%并低于预期",
+      "facts": [
+        "印度11月零售通胀升至6.17%，低于市场预期。",
+        "通胀预计将连续三个季度高于央行6%阈值，可能导致两次加息。",
+        "BBC报道全球攻击加剧银行客户担忧，尽管贷款机构加强保障。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出11月零售通胀6.17%低于预期及可能两次加息。",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦全球攻击下印度银行客户是否应担忧资金安全。",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度不同，CNBC聚焦通胀数据与加息预期，BBC聚焦银行客户资金安全担忧。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+          "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Should India's bank customers be worried about their money?",
+          "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 37.62
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "中国信号将强化“国家队”买入以支持股市",
+      "facts": [
+        "中国承诺加强对股市的支持，呼吁所谓“国家队”国有背景买家发挥更大作用。",
+        "此举是北京稳定资本市场更广泛战略的一部分。",
+        "信息来自中国最高经济政策机构。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "突出中国承诺强化“国家队”买入以稳定资本市场。",
+          "url": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers"
+        }
+      ],
+      "framing": "单一来源，南华早报报道中国信号强化“国家队”买入以支持股市。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China signals stronger support for stock market through ‘national team’ of buyers",
+          "summary": "China has pledged to strengthen its support for the stock market, calling for a larger role for the so-called “national team” of state-backed buyers as Beijing pursues a broader strategy to stabilise capital markets, according to the country’s top economic policy office. “We should step up the role of the ‘national team’ in stabilising the stock market, make full use of the two structural monetary policy tools and fully leverage Central Huijin Investment’s role as a quasi-stabilisation fund,”...",
+          "url": "https://www.scmp.com/business/china-business/article/3378041/china-signals-stronger-support-stock-market-through-national-team-buyers"
+        }
+      ],
+      "_score": 27.98
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利车队领队瓦塞尔在车手冲突赛季后辞职",
+      "facts": [
+        "法拉利车队领队弗雷德·瓦塞尔在车手冲突频发的赛季后辞职，立即生效。",
+        "瓦塞尔称辞职出于“个人原因”，他现年58岁。",
+        "汉密尔顿与勒克莱尔本赛季发生一系列事件；每日邮报称其被解职并提及霍纳可能回归。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出车手冲突赛季及瓦塞尔以个人原因辞职。",
+          "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+        },
+        {
+          "name": "Daily Mail",
+          "lean": "右",
+          "angle": "质疑个人原因说法，称其被解职并提霍纳回归。",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367945/Fred-Vasseur-Ferrari-Christian-Horner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "回顾瓦塞尔近四年任期并追问其是否让法拉利更好。",
+          "url": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称瓦塞尔在艰难赛季后立即辞去法拉利领队。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "各来源均报道瓦塞尔辞职，但每日邮报质疑“个人原因”并称被解职，卫报突出车手冲突，Motorsport.com回顾其四年任期，BBC称艰难赛季后辞职。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+          "summary": "General manager cites ‘personal reasons’ for his exit Hamilton and Leclerc involved in series of incidents Fred Vasseur has quit as Ferrari’s team principal after a season marred by clashes between his two drivers . In a statement the 58-year-old Frenchman, who had served as team principal since the start of 2023, said he had taken the decision for personal reasons, but it comes at the end of an often turbulent campaign. Ferrari finished second to Mercedes in the constructors’ championship but several incidents bet",
+          "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down"
+        },
+        {
+          "outlet": "Daily Mail",
+          "lean": "右",
+          "title": "Fred Vasseur is talking poppycock on 'personal reasons' being behind his Ferrari SACKING. Here's the truth, with a knife in the back - and why the door is now wide open to Christian Horner's return: JONATHAN McEVOY",
+          "summary": "Just last week the 58-year-old Frenchman was working away in his office, little aware of the knife being sharpened ready for incision in his vertebrae at some shady corner of some dark corridor.",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367945/Fred-Vasseur-Ferrari-Christian-Horner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Did Fred Vasseur really make Ferrari better than his predecessors?",
+          "summary": "For almost exactly four years, Fred Vasseur was Ferrari’s Formula 1 team principal at Ferrari. On 13 December 2022, the Scuderia named Vasseur as its new team principal, taking over from Mattia Binotto; on 14 December 2026, it announced the Frenchman's departure. Read Also: Formula 1Fred Vasseur resigns from Ferrari F1 team principal role But what remains of the ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Vasseur resigns as Ferrari team boss after difficult season",
+          "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 81.94
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "安东内利在上海领取F1世界冠军奖杯",
+      "facts": [
+        "基米·安东内利在上海FIA颁奖礼正式加冕2026年F1世界冠军并领取车手奖杯。",
+        "安东内利以19岁6个月18天成为中国大奖赛最年轻杆位得主，打破维特尔2008年意大利站纪录。",
+        "梅赛德斯与安东内利一同正式加冕2026年F1世界冠军。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以数字盘点安东内利破纪录赛季及最年轻杆位。",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "报道安东内利在上海FIA颁奖礼正式加冕并领奖。",
+          "url": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "引述安东内利称“这只是开始”并报道梅赛德斯加冕。",
+          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg"
+        }
+      ],
+      "framing": "各来源角度接近，均报道安东内利领取冠军奖杯，Motorsport.com补充年龄纪录数据，Formula1.com引述其称“这只是开始”。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
+          "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Antonelli collects F1 championship trophy",
+          "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
+          "url": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+          "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
+          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg"
+        }
+      ],
+      "_score": 59.13
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "瓦塞尔辞职前一周仍谈2027赛季与汉密尔顿",
+      "facts": [
+        "瓦塞尔在辞职前八天仍谈论为2027年F1赛季建设及刘易斯·汉密尔顿。",
+        "法拉利周一宣布接受瓦塞尔辞去车队领队职务。",
+        "每日邮报称瓦塞尔在汉密尔顿与勒克莱尔争执后辞职，并称其“告发”每日邮报。"
+      ],
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "lean": "右",
+          "angle": "称瓦塞尔在汉密尔顿与勒克莱尔争执后辞职并“告发”该报。",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367671/Ferrari-F1-boss-Fred-Vasseur-RESIGNS-Lewis-Hamilton-Charles-Leclerc-row-personal-reasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "聚焦瓦塞尔辞职前一周谈2027赛季与汉密尔顿。",
+          "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "两家来源角度不同，Motorsport.com聚焦辞职前言论与2027规划，每日邮报突出车手争执及“告发”说法。",
+      "items": [
+        {
+          "outlet": "Daily Mail",
+          "lean": "右",
+          "title": "Ferrari F1 boss Fred Vasseur RESIGNS after he 'grassed' on the Daily Mail in Lewis Hamilton-Charles Leclerc row",
+          "summary": "Ferrari boss Fred Vasseur has resigned from his position as team principal in the wake of the row between drivers Lewis Hamilton and Charles Leclerc.",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367671/Ferrari-F1-boss-Fred-Vasseur-RESIGNS-Lewis-Hamilton-Charles-Leclerc-row-personal-reasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
+          "summary": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation. The Maranello outfit announced on Monday that it had accepted Vasseur's resignation with immediate effect, with the Frenchman citing personal reasons and chief executive Benedetto Vigna taking interim charge of the ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 39.84
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "金·卡戴珊回应摩纳哥与布伦德尔尴尬相遇及毛巾争议",
+      "facts": [
+        "金·卡戴珊回应其首个F1周末的两大话题：与前F1车手、天空体育评论员马丁·布伦德尔的尴尬首次相遇。",
+        "她还回应使用基米·安东内利毛巾的争议。",
+        "卡戴珊是真人秀明星及SKIMS联合创始人。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道卡戴珊回应与布伦德尔尴尬相遇及使用安东内利毛巾。",
+          "url": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源，Motorsport.com报道卡戴珊回应摩纳哥F1周末两大话题。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
+          "summary": "Reality television star and SKIMS co-founder Kim Kardashian has addressed the two talking points of her first Formula 1 weekend: her awkward first encounter with former F1 driver and Sky Sports pundit Martin Brundle and using Kimi Antonelli's towel. Kardashian attended the Monaco Grand Prix in June to support her partner, Lewis Hamilton, who finished second behind Antonelli around the streets ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 23.53
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "绿党呼吁紧急控制AI，阿尔巴尼斯将会见OpenAI与Anthropic高管",
+      "facts": [
+        "绿党议员戴维·舒布里奇呼吁对先进AI实施严格紧急控制，称在“拿生存赌博”。",
+        "舒布里奇拒绝工党拟议的版权改革，可能危及AI计划。",
+        "前OpenAI与Anthropic安全员工推动立法放缓前沿AI开发，称竞争压力削弱安全努力。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出绿党呼吁紧急控制AI及拒绝工党版权改革。",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦前OpenAI与Anthropic安全员工推动立法放缓前沿AI。",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "批评OpenAI新水耗电耗数据未反映数据中心实际影响。",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ],
+      "framing": "各来源角度不同，卫报聚焦绿党呼吁与版权改革争议，TechCrunch聚焦前安全员工推动立法，The Verge批评OpenAI环境数据未反映数据中心实际影响。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+          "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami,",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ],
+      "_score": 52.62
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "研究人员发现电子游戏可干扰AI网络攻击",
+      "facts": [
+        "安全公司Tracebit演示在部分情况下电子游戏可分散执行网络攻击的AI代理注意力。",
+        "实验要求多个代理对易受攻击的AWS环境进行安全评估。",
+        "研究人员称这一不寻常工具可能帮助应对日益增长的AI网络攻击威胁。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称研究人员发现电子游戏可帮助对抗AI网络攻击威胁。",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "补充Tracebit实验细节，称游戏可分散AI代理注意力。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ],
+      "framing": "两家来源角度接近，均报道电子游戏可干扰AI网络攻击，The Verge补充Tracebit实验细节。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ],
+      "_score": 40.26
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "Anthropic负责人称“我们不知道”AI模型如何运作",
+      "facts": [
+        "Anthropic负责人阿莫代伊对BBC美国新闻伙伴CBS称，AI模型运作“有点像种植物而非设计桥梁”。",
+        "CNBC报道Oracle与Anthropic分化科技交易，AI交易成为焦点。",
+        "G20会议讨论技术安全。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦Oracle与Anthropic分化科技交易及G20技术安全。",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出阿莫代伊称不知AI模型如何运作并引述种植物比喻。",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度不同，BBC聚焦阿莫代伊称不知AI模型如何运作，CNBC聚焦Oracle与Anthropic分化科技交易及G20技术安全讨论。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Oracle and Anthropic divide the tech trade",
+          "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 37.73
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "医生每小时获500美元制作自身AI克隆用于市场研究",
+      "facts": [
+        "制药公司每年向医生支付数十亿美元用于市场研究，以了解其处方行为。",
+        "一批初创公司押注医生会尝试更便宜快捷的方式：付费采访医生的AI克隆。",
+        "报道称医生每小时获500美元制作自身AI克隆。"
+      ],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "突出医生每小时500美元制作AI克隆，药企市场研究转向更便宜方式。",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ],
+      "framing": "单一来源，MIT Technology Review报道医生每小时获500美元制作AI克隆用于市场研究。",
+      "items": [
+        {
+          "outlet": "MIT Technology Review",
+          "lean": "中",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ],
+      "_score": 27.43
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 270,
+    "clusters": 192,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.0
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E4",
+    "F1 单一来源条目：F4",
+    "AI 单一来源条目：A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线——以色列启动10月7日调查、特朗普在佛罗里达主持G20、英国指控俄罗斯网络攻击、阿斯顿马丁终止与Ondas合作——共同显示：政治与商业决策正被问责压力、安全担忧和公众舆论重新校准，各方在事实与叙事之间争夺解释权。",
+  "takeaways": [
+    "以色列新政府批准调查，标志对旧政府拒绝立场的修正，但调查范围与政治后果仍待观察。",
+    "特朗普将G20主场化，贸易与双边关系议题可能压过多边协调，峰会成果存在不确定性。",
+    "英国对俄网络攻击指控伴随制裁，但克里姆林宫否认，事件可能加剧能源基础设施安全博弈。",
+    "阿斯顿马丁终止赞助显示商业合作易受员工抗议与公众舆论影响，企业声誉风险上升。"
+  ]
+}
