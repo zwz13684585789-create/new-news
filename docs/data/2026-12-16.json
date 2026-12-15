@@ -1,0 +1,957 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T19:08:27+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "特朗普将就BBC诽谤诉讼接受宣誓问询",
+      "facts": [
+        "法院文件显示，特朗普将在1月就针对BBC的100亿美元诽谤诉讼接受宣誓问询。",
+        "BBC报道称，双方律师周二达成协议，特朗普预计从1月19日开始接受问询。",
+        "《纽约邮报》称特朗普将就诉讼接受问询，但未提及具体日期。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出特朗普将就100亿美元诉讼接受问询。",
+          "url": "https://nypost.com/2026/12/15/us-news/trump-will-sit-for-deposition-in-10b-defamation-suit-against-bbc/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦G20第二日能源与AI议题及特朗普表态。",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "强调双方律师达成协议及1月19日问询日期。",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "关注特朗普在迈阿密G20峰会中的中心角色。",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ],
+      "framing": "各来源均聚焦诉讼问询安排，角度接近；《卫报》与NPR另关注G20，未涉及诉讼细节。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Trump will sit for deposition in $10B defamation suit against BBC",
+          "summary": "President Trump will be deposed in January as part of his $10 billion defamation lawsuit against the BBC, court papers show.",
+          "url": "https://nypost.com/2026/12/15/us-news/trump-will-sit-for-deposition-in-10b-defamation-suit-against-bbc/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+          "summary": "US president and world leaders meet in Florida after tense first day saw European leaders rebuke Vladimir Putin over Ukraine war Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelensky",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Trump puts himself at the center of G20 in Miami",
+          "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ],
+      "_score": 69.97
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "俄乌启动战争以来最大规模换俘",
+      "facts": [
+        "俄乌周二在白俄罗斯进行换俘第一部分，此前上月已在阿布扎比会谈中达成协议。",
+        "半岛电视台称双方各交换500名囚犯，由美国和阿联酋斡旋。",
+        "福克斯新闻称换俘规模为3400人，并提及圣诞停火正在成形。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦英国首相府反驳特朗普涉乌言论及军方立场。",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道换俘第一部分已在白俄罗斯进行。",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出俄方称特朗普团队和平计划更现实及换俘规模。",
+          "url": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调换俘由美国和阿联酋斡旋及各500人。",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
+        }
+      ],
+      "framing": "各来源均报道换俘，但规模数字不一致：半岛电视台称各500人，福克斯称3400人；《卫报》另关注英国对特朗普言论的回应。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+          "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry. President Xi noted that historical experience shows that to advance mutually beneficial cooperation on the basis of mutual respect best serves the common interests of both China and the U.K. Next year marks the 55th annive",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
+          "summary": "Kirill Dmitriev says Trump's team is driving a \"much more realistic\" peace plan, as a Christmas ceasefire and a prisoner exchange of 3,400 take shape.",
+          "url": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
+        }
+      ],
+      "_score": 69.84
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "欧盟与以色列寻求重置关系",
+      "facts": [
+        "欧盟外交政策负责人卡拉斯周二访问以色列，会见新政府，系内塔尼亚胡下台后首位到访的欧盟高级外交官。",
+        "半岛电视台称卡拉斯表示新政府“想要改变”，以外长称艾森科特政府将调整对约旦河西岸政策。",
+        "《耶路撒冷邮报》援引消息称，欧盟将在拉皮德与卡拉斯会晤后取消对以色列的高科技制裁。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出卡拉斯称新政府“想要改变”及以方政策调整。",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "援引消息称欧盟将取消对以高科技制裁。",
+          "url": "https://www.jpost.com/international/article-918302"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "强调卡拉斯欢迎以方偏离“极端政策”但谴责西岸暴力。",
+          "url": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道卡拉斯访问旨在修复关系并提及西岸行程。",
+          "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
+        }
+      ],
+      "framing": "各来源均关注欧盟与以色列关系重置，角度接近；《耶路撒冷邮报》侧重制裁取消，半岛电视台与Politico侧重政策转变表述。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+          "summary": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "EU to cancel high-tech sanctions on Israel after Lapid-Kallas meeting, source tells 'Post'",
+          "summary": "Kallas’s announcement that she would review the sanctions could pave the way for the lifting of additional EU sanctions against Israel.",
+          "url": "https://www.jpost.com/international/article-918302"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
+          "summary": "The EU's top diplomat is the first senior foreign official to visit Israel since Gadi Eisenkot's government took office.",
+          "url": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+          "summary": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under Benjamin Netanyahu. The visit, which includes a stop in the occupied West Bank, comes as Israel continues to bomb Gaza and rights groups urge the EU to keep up pressure.",
+          "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
+        }
+      ],
+      "_score": 69.51
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "摩洛哥任命首位驻以色列大使",
+      "facts": [
+        "摩洛哥国王穆罕默德六世周一任命津内卜·本塔希拉为该国首位驻以色列大使，王室宫殿宣布。",
+        "《卫报》称此举标志着在以色列新政府宣誓就职数日后，两国关系进一步走近。",
+        "《耶路撒冷邮报》称哈马斯谴责此举为“危险发展”，以外长拉皮德称其提供深化关系的机会。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出哈马斯谴责及以外长称深化关系机会。",
+          "url": "https://www.jpost.com/middle-east/article-918281"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调任命首位大使是两国关系走近的一步。",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "标题报道摩洛哥任命首位驻以大使，摘要为空。",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+        }
+      ],
+      "framing": "各来源均报道任命，角度接近；《耶路撒冷邮报》额外纳入哈马斯谴责与以方回应，France 24摘要为空。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Hamas condemns Morocco's appointment of first ambassador to Israel as 'dangerous development'",
+          "summary": "The terror group said the move came amid what it called genocide in Gaza, while Foreign Minister Yair Lapid said it offered a real opportunity to deepen relations between the two countries.",
+          "url": "https://www.jpost.com/middle-east/article-918281"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on T",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+          "summary": "",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
+        }
+      ],
+      "_score": 59.06
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "AI支出与监管争议升温，博通获分析师看好",
+      "facts": [
+        "MarketWatch称一位分析师将博通列为芯片首选，认为Anthropic和OpenAI的巨额支出将支撑其业绩。",
+        "《卫报》报道绿党呼吁紧急控制AI，并称Shoebridge拒绝工党版权改革可能危及AI计划。",
+        "CNBC称与OpenAI、Anthropic相关的AI测试初创公司Irregular在安全推动下融资2亿美元。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "突出博通因两大客户巨额支出获分析师青睐。",
+          "url": "WP-MKTW-0005393246"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道绿党呼吁紧急AI控制及版权改革争议。",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦AI测试初创公司融资2亿美元及安全市场。",
+          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        }
+      ],
+      "framing": "各来源角度不同：MarketWatch聚焦投资，卫报聚焦监管，CNBC聚焦融资；均涉及AI支出与安全议题。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+          "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
+          "url": "WP-MKTW-0005393246"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+          "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with our very survival on the planet”. As the prime minister, Anthony Albanese, met the bosses of OpenAI and Anthropic in Miami,",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+          "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        }
+      ],
+      "_score": 53.39
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "中美石油换成品油方案浮现，中国11月经济数据疲弱",
+      "facts": [
+        "南华早报称分析人士认为特朗普与中国的石油换成品油方案将是双赢，提及深圳APEC与迈阿密G20。",
+        "福克斯新闻称特朗普与习近平在迈阿密会晤，1月10日中国稀土出口管制期限临近。",
+        "CNBC称中国11月关键经济指标不及预期，投资低迷持续。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称石油换成品油方案或成中美外交新桥梁。",
+          "url": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出特习会晤面临科技丑闻与贸易期限考验。",
+          "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道中国11月经济指标持续疲弱不及预期。",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        }
+      ],
+      "framing": "各来源角度不同：南华早报聚焦石油换成品油方案，福克斯聚焦会晤与稀土期限，CNBC聚焦经济数据疲弱。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say",
+          "summary": "From a symbolic agreement at Shenzhen’s recent Apec summit to a refining proposal at the G20 summit in Miami on Monday, oil has emerged as a new potential diplomatic bridge between Chinese and US leaders. An emerging plan to swap crude oil from the US for refined fuels from China would be a win-win for the world’s two top powers given their complementary industrial strengths, analysts said. US President Donald Trump said on Monday that he was working on a deal with Beijing, under which the US...",
+          "url": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+          "summary": "Donald Trump and Xi Jinping meet in Miami weeks after Shenzhen, with a Jan. 10 deadline looming over China's rare earth export controls and supply chains.",
+          "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        }
+      ],
+      "_score": 52.98
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "Sainsbury's遭网络攻击，客户个人数据被访问",
+      "facts": [
+        "《卫报》称英国第二大超市连锁Sainsbury's遭网络攻击，数千客户个人数据被访问，包括姓名等。",
+        "BBC称姓名、电话、邮箱和家庭地址疑被犯罪分子通过其Food to Order网站渗透。",
+        "《卫报》称此次泄露与用于预订圣诞食品的专门网站有关。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调攻击与圣诞食品预订网站相关及数千客户数据被访问。",
+          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道姓名电话邮箱地址疑被渗透及系列网络事件。",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦数据泄露范围与受影响网站；《卫报》提及圣诞食品预订网站，BBC提及具体数据类别。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+          "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food Sainsbury’s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers’ personal data accessed including names and addresses. The UK’s second biggest supermarket chain said the hack was linked to its Christmas food pre-ordering site, where shoppers can order turkey, cheeses and desserts for pick-up in store. Continue reading...",
+          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+          "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 43.5
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "美国在G20与越南印度签署贸易协议",
+      "facts": [
+        "BBC称特朗普表示协议将降低美国出口关税，并提振美国农业、国防和航空航天。",
+        "CNBC称印度11月零售通胀升至6.17%，低于预期，预计将连续三个季度高于央行6%阈值。",
+        "CNBC称通胀可能引发两次以上加息。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道特朗普称协议将降低关税并提振多个行业。",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦印度11月零售通胀6.17%及可能加息。",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        }
+      ],
+      "framing": "两家来源角度不同：BBC聚焦美国与越南、印度签署贸易协议，CNBC聚焦印度通胀数据及加息预期。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+          "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        }
+      ],
+      "_score": 35.49
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利车队领队瓦塞尔辞职，汉密尔顿与勒克莱尔回应",
+      "facts": [
+        "Motorsport.com称汉密尔顿发表声明，对瓦塞尔辞职表示感激，称瓦塞尔在吸引其加盟法拉利中起关键作用。",
+        "Sky Sports称汉密尔顿表示没有瓦塞尔，他的F1故事“将不一样”。",
+        "《卫报》称法拉利在瓦塞尔离职后需要新方向，但前路不明，霍纳是潜在目标。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出汉密尔顿声明感激瓦塞尔并提及其引援作用。",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "强调汉密尔顿称没有瓦塞尔故事将不同。",
+          "url": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "分析法拉利需新方向但前路不明并提霍纳。",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1"
+        },
+        {
+          "name": "Daily Mail",
+          "lean": "右",
+          "angle": "称瓦塞尔在汉密尔顿与勒克莱尔争执后辞职。",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367671/Ferrari-F1-boss-Fred-Vasseur-RESIGNS-Lewis-Hamilton-Charles-Leclerc-row-personal-reasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        }
+      ],
+      "framing": "各来源角度差异明显：Motorsport与Sky聚焦汉密尔顿声明，《卫报》聚焦法拉利方向，《每日邮报》称瓦塞尔因车手争执辞职。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
+          "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his rise through the ranks of junior formulae. Then backed by McLaren, Hamilton won the F3 Euro Series and GP2 titles ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Hamilton releases statement after Vasseur exit at Ferrari",
+          "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal.",
+          "url": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+          "summary": "Christian Horner is a likely target for the team principal post, but whoever lands the role has a fearsome task Had the 2026 Formula One season not already been testing enough for Ferrari, the Scuderia proved once more that even after it was done, and the victors had already taken the plaudits, there was time for a dramatic finale to maintain the team’s position centre stage. On Monday, when Ferrari announced Fred Vasseur had resigned as team principal after four years in charge, the sport was caught napping. In Se",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1"
+        },
+        {
+          "outlet": "Daily Mail",
+          "lean": "右",
+          "title": "Ferrari F1 boss Fred Vasseur RESIGNS after he 'grassed' on the Daily Mail in Lewis Hamilton-Charles Leclerc row",
+          "summary": "Ferrari boss Fred Vasseur has resigned from his position as team principal in the wake of the row between drivers Lewis Hamilton and Charles Leclerc.",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367671/Ferrari-F1-boss-Fred-Vasseur-RESIGNS-Lewis-Hamilton-Charles-Leclerc-row-personal-reasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        }
+      ],
+      "_score": 75.64
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "迈凯伦确认兰比亚塞2027年7月入职，红牛公布新架构",
+      "facts": [
+        "Sky Sports称迈凯伦确认兰比亚塞将于2027年7月出任首席赛车官，此前从红牛签约。",
+        "Motorsport.com称兰比亚塞在红牛园艺假结束后于2027年7月1日入职，其红牛最后一场为2026年阿布扎比收官战。",
+        "Formula1.com称红牛确认兰比亚塞离职并公布2027年及以后新赛车架构。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "确认兰比亚塞2027年7月入职并提红牛新架构。",
+          "url": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "明确2027年7月1日入职及红牛最后一场比赛。",
+          "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "报道红牛确认离职并公布2027年后新架构。",
+          "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称红牛最终披露兰比亚塞离职计划及迈凯伦入职日期。",
+          "url": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦兰比亚塞入职日期与红牛新架构；The Race标题称红牛最终披露离职计划。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
+          "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
+          "url": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren reveals Gianpiero Lambiase’s start date",
+          "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016. After serving a six-month spell of ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Red Bull confirm departure of Lambiase as new structure announced",
+          "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
+          "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Red Bull finally reveals Lambiase exit plans",
+          "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
+          "url": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/"
+        }
+      ],
+      "_score": 69.59
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "瓦塞尔辞去法拉利领队职务，继任者待定",
+      "facts": [
+        "Motorsport.com称法拉利已接受瓦塞尔辞去车队领队和总经理职务，立即生效，公告在阿布扎比收官战一周后发布。",
+        "The Race称瓦塞尔以“个人原因”为由立即辞去法拉利F1领队职务。",
+        "《每日邮报》称瓦塞尔“个人原因”说法不实，并称霍纳回归大门已敞开。"
+      ],
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "lean": "右",
+          "angle": "质疑“个人原因”说法并称霍纳回归大门敞开。",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367945/Fred-Vasseur-Ferrari-Christian-Horner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道法拉利接受辞职并称继任者将在2027赛季前确定。",
+          "url": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称瓦塞尔以“个人原因”立即辞去领队职务。",
+          "url": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/"
+        }
+      ],
+      "framing": "各来源角度差异大：Motorsport与The Race聚焦辞职事实与原因表述，《每日邮报》质疑“个人原因”并提霍纳。",
+      "items": [
+        {
+          "outlet": "Daily Mail",
+          "lean": "右",
+          "title": "Fred Vasseur is talking poppycock on 'personal reasons' being behind his Ferrari SACKING. Here's the truth, with a knife in the back - and why the door is now wide open to Christian Horner's return: JONATHAN McEVOY",
+          "summary": "Just last week the 58-year-old Frenchman was working away in his office, little aware of the knife being sharpened ready for incision in his vertebrae at some shady corner of some dark corridor.",
+          "url": "https://www.dailymail.com/sport/formulaone/article-16367945/Fred-Vasseur-Ferrari-Christian-Horner.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
+          "summary": "Ferrari has accepted Fred Vasseur's resignation as team principal and general manager of Scuderia Ferrari HP, with immediate effect. The announcement came on Monday, a week after the season finale in Abu Dhabi, and leaves Ferrari without a permanent team boss heading into the second year of the current regulations. Ferrari CEO Benedetto Vigna has taken interim responsibility for the team and ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Vasseur resigns as Ferrari team principal",
+          "summary": "Fred Vasseur has resigned as Ferrari’s Formula 1 team boss with immediate effect, citing \"personal reasons\"",
+          "url": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/"
+        }
+      ],
+      "_score": 45.54
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "阿斯顿马丁终止与以色列无人机公司Ondas合作",
+      "facts": [
+        "《卫报》称阿斯顿马丁周日晚终止与以色列无人机公司Ondas的商业与工程合作，此前有员工辞职抗议。",
+        "The Race称阿斯顿马丁在员工抵制报道后与赞助商Ondas分道扬镳。",
+        "Motorsport.com称阿斯顿马丁终止与向以色列供应军用无人机的美国军事承包商Ondas的合作。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调员工辞职抗议及《卫报》此前披露。",
+          "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称员工抵制报道后阿斯顿马丁与赞助商分手。",
+          "url": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出Ondas为向以色列供应军用无人机的军事承包商。",
+          "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦终止合作与员工抵制；《卫报》强调其此前披露，Motorsport.com强调军事承包商背景。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
+          "summary": "Several staff members had quit F1 team in protest Partnership ended after divisions made public Aston Martin terminated a commercial and engineering deal with the Israeli drone maker Ondas on Sunday night following the Guardian’s revelations that a number of staff have quit the Formula One team in protest at the partnership. The Guardian revealed on Sunday morning that several staff members left Aston Martin after being asked to produce marketing material for Ondas, a Florida-based technology company that also has ",
+          "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Aston Martin splits with F1 sponsor after staff boycott report",
+          "summary": "The Aston Martin Formula 1 team has split with sponsor Ondas after a report that staff had left the team to boycott the commercial partnership",
+          "url": "https://www.the-race.com/formula-1/aston-martin-splits-with-f1-sponsor-after-staff-boycott-report/"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+          "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 driven by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 42.39
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "英伟达股价回吐黄仁勋回归以来全部涨幅",
+      "facts": [
+        "CNBC称英伟达股价下跌3.1%至123.62美元，为2025年5月以来最低收盘，回吐黄仁勋回归CEO以来全部涨幅。",
+        "福克斯新闻称特朗普在Mar-a-Lago举办晚宴，马斯克、奥尔特曼和库克出席。",
+        "南华早报称黄仁勋缺席特朗普G20晚宴，留在加州，因国会对其对华出口管制审查加剧。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道英伟达股价跌至2025年5月以来最低并回吐涨幅。",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出特朗普晚宴科技巨头云集但一位巨头缺席。",
+          "url": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称黄仁勋因对华出口审查缺席G20晚宴。",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny"
+        }
+      ],
+      "framing": "各来源角度不同：CNBC聚焦股价，福克斯聚焦晚宴出席者，南华早报聚焦黄仁勋缺席及出口审查。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+          "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
+          "summary": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef.",
+          "url": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
+          "summary": "Nvidia CEO Jensen Huang is skipping a Group of 20 (G20) dinner hosted by US President Donald Trump in Florida, opting to remain in California as the chipmaker faces intensifying congressional scrutiny over export controls to China. Huang was invited but “regretfully could not attend”, a source familiar with the matter told the South China Morning Post. The Nvidia chief was working at the company’s office in California, “focused on the business”, the source added. The Monday evening gathering at...",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny"
+        }
+      ],
+      "_score": 52.34
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "OpenAI推出Skydive语音控制电脑界面",
+      "facts": [
+        "CNBC称OpenAI推出名为Skydive的新界面，用户可通过语音控制电脑。",
+        "The Verge称OpenAI升级ChatGPT macOS桌面应用，称其控制电脑速度“比人类快得多”，使用新GP。",
+        "TechCrunch称Skydive允许用户直接对OpenAI模型说话以控制电脑。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道OpenAI推出Skydive语音控制电脑界面。",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称ChatGPT可控制电脑且速度远超人类。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "强调Skydive提供高速语音控制电脑使用。",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦Skydive语音控制功能；The Verge强调速度对比，TechCrunch强调直接对话。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ],
+      "_score": 50.18
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "谷歌 overhaul Gemini AI代理以对标Muse和Dots",
+      "facts": [
+        "CNBC称谷歌重新设计Gemini代理，可购物、致电企业并主动管理用户日程和收件箱。",
+        "Wired称谷歌以Gemini代理对标Meta的Muse。",
+        "TechCrunch称新Gemini代理面向美国、加拿大、澳大利亚和韩国用户，对标Muse和Instinct。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道Gemini代理可购物致电并主动管理日程收件箱。",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "称谷歌以Gemini代理对标Meta的Muse。",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "强调新代理面向四国并对标Muse和Instinct。",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        }
+      ],
+      "framing": "各来源角度接近，均聚焦Gemini代理升级与竞争对标；TechCrunch额外提及可用地区。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+          "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "outlet": "Wired",
+          "lean": "中左",
+          "title": "Google Takes on Meta’s Muse With Gemini Agent",
+          "summary": "",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        }
+      ],
+      "_score": 50.09
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "英伟达据报暂停对华AI芯片出货",
+      "facts": [
+        "TechCrunch称英伟达暂停向中国出货多款AI芯片，尽管现行美国出口管制法律技术上允许销售。",
+        "南华早报援引消息称英伟达已停止向中国客户出货至少四款AI芯片型号，标志其中国业务重大退缩。",
+        "CNBC称分析师建议英伟达下调指引，将2027年营收增长预期从75%降至55%—60%或助芯片股筑底。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称英伟达暂停对华AI芯片出货尽管法律允许。",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "援引消息称停止出货至少四款AI芯片型号。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称分析师建议英伟达下调指引以助芯片股筑底。",
+          "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+        }
+      ],
+      "framing": "各来源角度不同：TechCrunch与南华早报聚焦暂停出货，CNBC聚焦分析师建议下调指引；南华早报给出具体型号数量。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+          "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company’s export control compliance. The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D processors, the sources said. It is unclear how long the halt might last or whether all buyers in China are affected. Nvidia did not immediately...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+          "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+          "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+        }
+      ],
+      "_score": 47.34
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 337,
+    "clusters": 222,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 5.5
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——政治、经济、F1与AI——共同指向一个特征：多方在峰会、诉讼、人事与出口管制等节点上密集调整姿态，既有合作推进也有摩擦升温，信息多来自单一或少数来源，细节有限，需谨慎看待。",
+  "takeaways": [
+    "特朗普在G20与诉讼两条线上同时占据中心，外交与法律动作并行，但具体成果仍待观察。",
+    "AI领域竞争与监管压力同步上升，芯片出口与产品迭代成为焦点，企业面临政策与市场双重考验。",
+    "F1人事变动密集，法拉利与红牛的结构调整可能影响新赛季格局，但继任者尚未明确。",
+    "经济新闻中贸易协议与数据疲弱并存，短期利好与结构性压力交织，市场预期分化。"
+  ]
+}
