@@ -1,0 +1,867 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:21:44+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "以军炮击致四名联合国维和人员死亡，各方表述不一",
+      "facts": [
+        "以色列军方称，炮火“无意中”击中戈兰高地一处联合国阵地，造成四名尼泊尔维和人员死亡。",
+        "《卫报》称，另有10名联合国工作人员受伤，以色列新任总理下令调查，叙利亚政府谴责“公然袭击”。",
+        "《耶路撒冷邮报》称，以军派出医疗队，将10至15名伤者送往以色列医院，并称袭击发生在以叙美安全区谈判敏感期。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以联合国机构说法为主，突出四名尼泊尔维和人员死亡。",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦袭击对联合国叙利亚任务未来的质疑。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调以军“误击”、医疗撤离及谈判敏感时机。",
+          "url": "https://www.jpost.com/middle-east/article-918425"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出“无意”定性、调查令与叙政府谴责。",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        }
+      ],
+      "framing": "以军与《耶路撒冷邮报》强调“误击”与救援，半岛电视台和《卫报》突出对维和任务前景的质疑及叙方谴责，角度差异明显。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "IDF shell mistakenly strikes UN outpost on Mount Hermon in Syria, killing four",
+          "summary": "IDF dispatches medical teams, evacuating between 10-15 wounded to Israeli hospital • Mistaken artillery attack comes at extra sensitive time in Israel-Syria-US negotiations over security zone",
+          "url": "https://www.jpost.com/middle-east/article-918425"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        }
+      ],
+      "_score": 69.89
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "欧盟同意推进乌克兰入盟谈判，同时收紧动员标准",
+      "facts": [
+        "欧盟领导人同意与乌克兰开启入盟谈判剩余领域，以在泽连斯基被排除出G20峰会后展示支持。",
+        "马克龙在特朗普暗示乌方不愿谈判后表示，“如果任何国家想要和平，那就是乌克兰”。",
+        "德国之声称，乌克兰政府正收紧军事延期标准，数万名有工作的男性可能受影响。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "突出欧盟开启剩余入盟谈判领域及对泽连斯基的支持。",
+          "url": "https://www.channelnewsasia.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-6721606"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以马克龙反驳特朗普的引语为标题重点。",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "关注欧盟峰会签署印度贸易协议并转向支持基辅。",
+          "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "聚焦乌克兰收紧动员标准及战争疲劳。",
+          "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "framing": "欧盟与马克龙相关报道侧重对乌政治支持，德国之声则聚焦乌国内动员压力，角度互补但重点不同。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "EU leaders agree Ukraine can take further step in membership bid",
+          "summary": "EU leaders agreed to open the remaining areas of membership negotiations with Ukraine, in a show of support for President Volodymyr Zelenskyy following his exclusion from the G20 summit.",
+          "url": "https://www.channelnewsasia.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-6721606"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+          "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+          "summary": "Shortened summit kicks off with India trade deal signing before leaders turn to support for Kyiv.",
+          "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "Ukraine wants to boost mobilization despite war fatigue",
+          "summary": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
+          "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "_score": 63.51
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "美国移民执法人员因Pretti死亡被控谋杀，仍未归案",
+      "facts": [
+        "BBC称，美国移民执法人员Jesus Ochoa因美国公民Alex Pretti死亡被控谋杀，全国逮捕令已发出，但他继续躲避逮捕。",
+        "NPR称，这是联邦执法人员首次因Pretti死亡面临刑事指控。",
+        "《纽约邮报》专栏称，民主党对ICE和边境巡逻队的妖魔化“点燃了导火索”。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "专栏将Pretti之死归因于民主党对ICE的妖魔化。",
+          "url": "https://nypost.com/2026/12/16/opinion/miranda-devine-dems-lit-the-fuse-that-led-to-alex-prettis-fatal-shooting-at-minnesota-anti-ice-protest/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出谋杀指控、全国逮捕令及嫌疑人未归案。",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "强调联邦执法人员首次因该死亡事件面临刑事指控。",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+        }
+      ],
+      "framing": "BBC与NPR聚焦指控与逮捕进展，《纽约邮报》专栏则将事件归因于民主党言论，叙事差异显著。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Miranda Devine: Dems lit the fuse that led to Alex Pretti’s fatal shooting at Minnesota anti-ICE protest",
+          "summary": "Demonizing ICE and the Border Patrol worked well to flip the law-and-order tables for Democrats this year.",
+          "url": "https://nypost.com/2026/12/16/opinion/miranda-devine-dems-lit-the-fuse-that-led-to-alex-prettis-fatal-shooting-at-minnesota-anti-ice-protest/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+        }
+      ],
+      "_score": 59.92
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "特朗普与习近平G20会晤，芯片与AI安全成焦点",
+      "facts": [
+        "福克斯新闻称，中国表示特朗普在G20峰会晚宴上告诉习近平，美国“愿意出口更多芯片”，白宫尚未确认。",
+        "《卫报》称，特朗普表示美国对AI护栏的态度取决于中国，并与习近平共进晚餐。",
+        "南华早报称，特朗普关税只是改变了美国对华依赖的路径，10月美国进口增长5.8%至创纪录的4516亿美元。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出中方称特朗普愿出口更多芯片，白宫未确认。",
+          "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦特朗普称AI安全取决于北京及与习近平会晤。",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以10月进口数据说明关税仅改变对华依赖路径。",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+        }
+      ],
+      "framing": "福克斯新闻突出中方单方面说法，卫报聚焦AI安全表态，南华早报以贸易数据质疑关税效果，角度各异。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "China says Trump told Xi US is 'willing to export more chips'",
+          "summary": "China claims Donald Trump offered to export more U.S. chips to Beijing during their G20 summit dinner, an assertion the White House has yet to confirm.",
+          "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.” Continue re",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Trump tariffs merely rerouted US dependence on China",
+          "summary": "US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US imports rose 5.8 per cent to a record US$451.6 billion, while the goods and services deficit widened 15 per cent to US$120.3 billion. Capital goods imports also reached a record US$172.5 billion as demand for artificial intelligence (AI) infrastructure surged. This does not mean tariffs have...",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+        }
+      ],
+      "_score": 57.67
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "AI热潮仅局部支撑中国科技中心写字楼需求",
+      "facts": [
+        "南华早报称，中国AI热潮支撑部分最大科技中心的写字楼需求，但仅限于特定区域。",
+        "报道称，合适高端空间短缺尚未转化为受空置建筑拖累的市场的更广泛复苏。",
+        "《经济学人》称，对娱乐活动的打压正在损害中国消费支出。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "强调AI仅带动特定区域高端写字楼需求。",
+          "url": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts"
+        },
+        {
+          "name": "The Economist",
+          "lean": "中右",
+          "angle": "以“打压娱乐”解释中国消费支出受挫。",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending"
+        }
+      ],
+      "framing": "南华早报从写字楼需求局部回暖切入，《经济学人》则聚焦消费受抑，两者均指向经济复苏不均衡但角度不同。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "AI drives office demand in China’s tech hubs – but only in certain districts",
+          "summary": "China’s artificial intelligence boom is supporting office demand in some of its biggest technology hubs, but a shortage of suitable premium space in selected districts has yet to translate into a broader recovery in a market weighed down by vacant buildings and new supply. Mainland China had 620,000 AI-skilled professionals in 2026, the third-largest pool globally after India and the United States, according to CBRE’s 2026 Global Tech Talent Guidebook published on Wednesday. But it led in...",
+          "url": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts"
+        },
+        {
+          "outlet": "The Economist",
+          "lean": "中右",
+          "title": "How the Grinch stole China’s consumer spending",
+          "summary": "A crackdown on fun is hurting the economy",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending"
+        }
+      ],
+      "_score": 43.94
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "亚洲超高净值家庭面临代际财富交接",
+      "facts": [
+        "南华早报称，亚洲超高净值和高净值家庭正准备前所未有的代际财富转移。",
+        "报道援引估计称，到2030年将有5.8万亿美元在这些代际之间转移。",
+        "报道以一家银行如何桥接财富交接为例展开。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦亚洲家庭代际财富转移及银行桥接角色。",
+          "url": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation"
+        }
+      ],
+      "framing": "单一来源，南华早报从银行服务角度报道亚洲财富代际转移。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Passing the baton: how one bank is bridging the wealth handover to the next generation",
+          "summary": "Wealth is on the move in Asia. The region’s ultra-high-net-worth (UHNW) and high-net-worth (HNW) families are preparing for an unprecedented intergenerational transfer of wealth, with estimates that US$5.8 trillion will pass between these generations by 2030, according to analysis by McKinsey. But it is not wealth alone that has become the focus of the global financial industry. Attention has turned to how a rising generation of leaders – or the “next gen” – go about their business as they look...",
+          "url": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation"
+        }
+      ],
+      "_score": 27.77
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "新加坡11月非石油出口增长大幅放缓，远低于预期",
+      "facts": [
+        "CNBC称，新加坡11月非石油出口增长远低于路透调查经济学家预期的51.1%中值。",
+        "报道称，该增速较10月79.8%的数十年纪录水平下降。",
+        "报道未提供11月具体增速数字。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出11月增速远低于预期且较10月纪录回落。",
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+        }
+      ],
+      "framing": "单一来源，CNBC以预期差和10月纪录对比突出增速骤降。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+        }
+      ],
+      "_score": 27.75
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "中国推进邮轮批量生产，上海建制造基地",
+      "facts": [
+        "南华早报称，中国已完成两艘国产大型邮轮，正推进批量生产。",
+        "报道称，中国在上海建设投资数十亿元人民币的制造基地。",
+        "报道称，这是中国发展具有全球竞争力邮轮造船业的关键一步。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "突出两艘国产邮轮完成及上海数十亿元基地建设。",
+          "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
+        }
+      ],
+      "framing": "单一来源，南华早报从产业升级角度报道中国邮轮批量生产计划。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base",
+          "summary": "With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (CSSC) is advancing pre-construction preparations for a new green, intelligent final-assembly complex for cruise vessels in the city, a move analysts said marked a major push towards giving China...",
+          "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
+        }
+      ],
+      "_score": 27.27
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利公布2027年赛车名称与发布日期",
+      "facts": [
+        "Motorsport.com称，法拉利2027年F1赛车命名为SF-27，将于2月17日在马拉内罗发布。",
+        "报道称，法拉利CEO Benedetto Vigna在年度圣诞午餐上公布名称和日期。",
+        "The Race称，这是瓦塞尔辞职后法拉利首次媒体活动，具有额外意义。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "仅确认法拉利2027年赛车发布日期和名称。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "从瓦塞尔辞职后首次活动角度解读信息。",
+          "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "一手确认2027年挑战者发布日期与名称。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "详述SF-27命名、2月17日马拉内罗发布及CEO公布。",
+          "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "专业媒体聚焦名称、日期与瓦塞尔辞职背景，Sky Sports与Formula1.com仅确认发布信息，角度接近但深度不同。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Ferrari announce 2027 car launch date and name",
+          "summary": "",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What we learned from Ferrari's first post-Vasseur event",
+          "summary": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
+          "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Ferrari reveal launch date and name of 2027 challenger",
+          "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Ferrari reveals name and launch date for 2027 F1 car",
+          "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Motorsport.com, at the Scuderia's headquarters in Maranello. F1 is holding its second ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 68.05
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "瓦塞尔辞职后汉密尔顿仍握有2028年法拉利选项",
+      "facts": [
+        "Motorsport.com称，马丁·布伦德尔表示，尽管瓦塞尔12月14日辞职，汉密尔顿仍单方面控制2028年法拉利选项。",
+        "报道称，瓦塞尔以“个人原因”辞职。",
+        "《卫报》称，法拉利需要新方向，霍纳是车队领队职位可能目标，但前路不明。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出汉密尔顿单方面2028年选项不受瓦塞尔辞职影响。",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "分析法拉利需新方向及霍纳可能接任但前路不明。",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "主张法拉利应让汉密尔顿参与新领队任命。",
+          "url": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok"
+        }
+      ],
+      "framing": "Motorsport.com聚焦汉密尔顿合同选项，卫报关注车队方向与继任者，Sky Sports则主张让汉密尔顿参与选帅，角度各有侧重。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+          "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs. Speaking on Sky Sports News hours after Vasseur stepped down citing \"personal reasons\", former Formula 1 driver and Sky pundit Martin Brundle reiterated that the 41-year-old’s Ferrari deal - currently running through 2027 - includes a unilateral driver ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+          "summary": "Christian Horner is a likely target for the team principal post, but whoever lands the role has a fearsome task Had the 2026 Formula One season not already been testing enough for Ferrari, the Scuderia proved once more that even after it was done, and the victors had already taken the plaudits, there was time for a dramatic finale to maintain the team’s position centre stage. On Monday, when Ferrari announced Fred Vasseur had resigned as team principal after four years in charge, the sport was caught napping. In Se",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Ferrari must involve Hamilton in decision over Vasseur replacement",
+          "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok.",
+          "url": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok"
+        }
+      ],
+      "_score": 55.19
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "迈凯伦确认兰比亚塞2027年7月到岗",
+      "facts": [
+        "Sky Sports称，迈凯伦确认Gianpiero Lambiase将于2027年7月出任首席赛车官。",
+        "Motorsport.com称，其从红牛离职的园艺假于2027年7月1日结束，届时到岗。",
+        "报道称，兰比亚塞在2026年阿布扎比收官战完成红牛最后一场比赛并以胜利收尾。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "确认兰比亚塞2027年7月可到迈凯伦任职。",
+          "url": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "详述7月1日园艺假结束及红牛最后一场胜利。",
+          "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "突出红牛最终公布兰比亚塞离职计划。",
+          "url": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/"
+        }
+      ],
+      "framing": "三家来源均确认到岗日期，Sky Sports与Motorsport.com补充红牛背景，The Race强调红牛公布离职计划，角度接近。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
+          "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull.",
+          "url": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren reveals Gianpiero Lambiase’s start date",
+          "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016. After serving a six-month spell of ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Red Bull finally reveals Lambiase exit plans",
+          "summary": "McLaren has a start date for its big signing from Red Bull, Gianpiero Lambiase",
+          "url": "https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/"
+        }
+      ],
+      "_score": 47.88
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "沃尔夫称不喜欢车队指令，安东内利谈首胜",
+      "facts": [
+        "Motorsport.com称，梅赛德斯领队托托·沃尔夫表示不喜欢车队指令，称其“给冠军蒙上阴影”。",
+        "报道称，在卡塔尔大奖赛开局圈，拉塞尔与安东内利展开竞争，沃尔夫以“够了，比赛吧”处理。",
+        "Formula1.com称，安东内利在播客中回顾首场大奖赛胜利如何开启其2026年夺冠赛季。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出沃尔夫反对车队指令及卡塔尔开局圈处理。",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "聚焦安东内利谈首胜如何解锁新水平。",
+          "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2"
+        }
+      ],
+      "framing": "Motorsport.com聚焦沃尔夫对车队指令的态度，Formula1.com聚焦安东内利首胜体验，角度不同但均围绕梅赛德斯车手竞争。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
+          "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate hard until Wolff intervened – as early as lap four – to secure the 1-2, though Russell did end up second ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Why Antonelli felt his first win unlocked a new level",
+          "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
+          "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2"
+        }
+      ],
+      "_score": 36.95
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "谷歌以10亿美元和解，允许美国学校关闭AI模式",
+      "facts": [
+        "BBC称，谷歌将支付创纪录的10亿美元，因其被指“向儿童和学校推送”AI工具。",
+        "报道称，谷歌还表示学校即使禁用AI也可使用其搜索引擎，较11月宣布重大逆转。",
+        "南华早报称，Alphabet旗下谷歌同意支付10亿美元并允许家长和学校使用不含AI模式的搜索，以和解FTC指控。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出创纪录10亿美元罚款及向儿童学校推送AI。",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "聚焦谷歌放弃强制学校允许AI摘要的政策。",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "强调10亿美元和解及学校可退出AI模式。",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出FTC和解及学校可关闭Gemini版搜索。",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+        }
+      ],
+      "framing": "BBC突出“创纪录”与儿童学校，The Verge聚焦政策逆转，南华早报与卫报强调FTC和解及学校选择权，角度接近但措辞重点不同。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+          "summary": "Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement responds to a wave ‌of criticism from parents and schools...",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+          "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Cont",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+        }
+      ],
+      "_score": 62.65
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Meta的Muse可生成图像视频，并登陆智能眼镜",
+      "facts": [
+        "TechCrunch称，Meta的Muse代理用户现在可以生成图像和视频，并在Meta各应用分享。",
+        "The Verge称，Meta开始在美国以测试版将Muse推向AI智能眼镜，用户可用“Muse”唤醒。",
+        "《卫报》称，文件显示Meta曾计划剥离数百万印刷书书脊并扫描以训练AI系统。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "突出Muse可生成图像视频并跨应用分享。",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "揭露Meta计划销毁书籍扫描以训练AI。",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "聚焦Muse以测试版登陆美国AI智能眼镜。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "framing": "TechCrunch与The Verge聚焦Muse新功能，卫报则揭露书籍扫描训练计划，叙事重点差异明显。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+          "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructiv",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ],
+      "_score": 53.3
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "英伟达CEO黄仁勋向国会承认更多外国关系",
+      "facts": [
+        "BBC称，英伟达老板黄仁勋向美国国会议员承认与外国人发生更多性关系，可能加剧对其审查。",
+        "福克斯新闻称，黄仁勋据报告诉国会他与外国女性有更多婚外情，议员正调查可能的勒索风险。",
+        "CNBC援引消息人士称，黄仁勋披露与至少两名更多女性有性关系，一人来自斯洛文尼亚，至少一人来自台湾。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出黄仁勋承认更多外国性关系及国会审查加剧。",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "强调议员调查可能的勒索风险。",
+          "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "援引消息人士披露至少两名女性及国籍细节。",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        }
+      ],
+      "framing": "BBC与福克斯新闻突出国会审查与勒索风险，CNBC补充具体国籍细节，角度接近但细节披露程度不同。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+          "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+          "summary": "Nvidia CEO Jensen Huang reportedly told Congress he had sex with more foreign nationals than first disclosed, as lawmakers probe possible blackmail risks.",
+          "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+          "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        }
+      ],
+      "_score": 53.16
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "美国多州起诉OpenAI等，前研究员指安全标准让步",
+      "facts": [
+        "BBC称，美国多州起诉OpenAI、Anthropic和谷歌，要求强制多项安全措施，包括AI公司对模型造成的伤害负责。",
+        "TechCrunch称，前OpenAI和Anthropic研究员的宣誓声明引发对商业压力、员工财务激励和竞争是否削弱公司自我监管的质疑。",
+        "CNBC称，与OpenAI、Anthropic违规代理测试相关的AI测试初创公司Irregular融资2亿美元。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出多州起诉及要求AI公司对伤害负责。",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦前研究员宣誓声明质疑商业压力削弱安全。",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出AI测试初创公司Irregular融资2亿美元。",
+          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        }
+      ],
+      "framing": "BBC聚焦州政府诉讼与责任要求，TechCrunch聚焦前研究员对安全标准的质疑，CNBC聚焦测试市场融资，角度各异。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+          "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        }
+      ],
+      "_score": 47.33
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 336,
+    "clusters": 248,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.4
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线都围绕“规则与信任”展开：联合国维和人员遇袭后各方对责任与调查的表述不一，欧盟对乌入盟谈判与美中芯片、AI安全议题交织，F1车队人事变动牵动车手选项，谷歌以10亿美元和解并允许学校关闭AI模式。",
+  "takeaways": [
+    "维和人员遇袭事件中，以军称“误击”与叙方“公然袭击”的定性差异，将影响后续调查与任务前景。",
+    "欧盟对乌入盟谈判推进与美中在芯片、AI安全上的互动，显示地缘政治正同时塑造经济与科技规则。",
+    "谷歌和解与多州起诉AI公司表明，AI监管正从行业自律转向法律问责与产品选项。"
+  ]
+}
