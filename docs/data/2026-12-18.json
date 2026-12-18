@@ -1,147 +1,64 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T04:48:34+00:00",
+  "generated_at": "2026-12-18T13:45:04+00:00",
+  "lede": "今天的主线是“问责与利率同时收紧”：美国国会两院推翻特朗普否决、参议院追问芯片输华责任，日本央行加息至31年新高、欧盟重罚TikTok；F1方面，法拉利在领队辞职后一周内再现高层出走，AI则围绕Claude的生物学猜想、Mistral开放模型、谷歌10亿美元和解与AI数据中心的环境成本展开。",
+  "takeaways": [
+    "政治：美国会两院推翻特朗普否决，爱泼斯坦文件法案成法；卢特尼克在参议院否认英伟达芯片输华责任；埃及与和平委员会签署加沙警察培训协议；曼焦内周五宣判。",
+    "经济：日本央行加息至1.5%创31年新高；欧盟重罚TikTok 19.1亿欧元；美光营收增366%但股价盘后跌近9%；Poundland出售保住约1万岗位。",
+    "F1：法拉利赛道工程主管托尼纳利离职，一周内第二位高层出走；瓦塞尔首度发声；SF-27定于2月17日发布；凯迪拉克股东旗下保险公司不再被DOJ调查。",
+    "AI：Anthropic让Claude生成数万条生物学猜想并悬赏1亿美元验证；Mistral发布开放权重模型；谷歌10亿美元和解允许学校关闭AI模式；AI数据中心扩张引发电费与甲烷争议。"
+  ],
+  "stats": {
+    "stories": 16,
+    "sources": 47,
+    "curated": true
+  },
+  "errors": [],
+  "warnings": [],
+  "llm_used": false,
+  "llm_provider": "curated",
   "stories": [
     {
       "id": "P1",
       "category": "政治",
-      "title": "美国国会推翻特朗普否决，爱泼斯坦文件法案成法",
+      "title": "美国会两院推翻特朗普否决，爱泼斯坦文件法案成法",
       "facts": [
         "美国众议院以415票对5票推翻特朗普对《爱泼斯坦文件透明法案II》的否决，参议院随后也推翻否决，法案成为法律。",
         "特朗普此前在最后一刻否决该法案，称其危及受害者隐私并使官员面临法律“攻击”。",
-        "这是自2008年以来国会第三次推翻总统否决，也是特朗普任内罕见遭共和党主导国会否决。"
+        "这是特朗普任内罕见遭共和党主导国会推翻否决；NPR称这是第二项成为法律的同类透明法案。"
       ],
       "sources": [
         {
           "name": "The Guardian",
           "lean": "左",
-          "angle": "以直播博客形式记录幸存者起诉司法部及特朗普坚持否决。",
+          "angle": "直播记录两院投票、幸存者反应与特朗普坚持否决。",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
         },
         {
           "name": "BBC",
           "lean": "中",
-          "angle": "突出国会罕见推翻特朗普否决，法案成为法律。",
+          "angle": "以投票结果与法案生效为核心。",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Fox News",
           "lean": "右",
-          "angle": "强调共和党主导国会给特朗普带来罕见挫败。",
+          "angle": "强调共和党主导的国会罕见推翻特朗普否决。",
           "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency"
         },
         {
           "name": "Al Jazeera",
           "lean": "中左",
-          "angle": "聚焦特朗普在否决被推翻后批评国会。",
+          "angle": "视频报道特朗普对国会推翻否决的反应。",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
         }
       ],
-      "framing": "各来源均聚焦国会推翻否决，但福克斯强调这是卡特总统以来未见的对特朗普的挫败，卫报则突出幸存者起诉司法部及特朗普坚持否决。",
-      "items": [
-        {
-          "outlet": "The Guardian",
-          "lean": "左",
-          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-          "summary": "This live blog is now closed. Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can o",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
-        },
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Fox News",
-          "lean": "右",
-          "title": "GOP-led Congress deals Trump a defeat not seen since Carter’s presidency",
-          "summary": "Congress voted 415-5 to override Donald Trump's veto of the Epstein Files Transparency Act II, only the third override since 2008, defying the White House.",
-          "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "lean": "中左",
-          "title": "Trump blasts Congress for overriding his Epstein files bill",
-          "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
-        }
-      ],
-      "_score": 69.67
+      "framing": "四家均确认众议院推翻否决并送交参议院、最终成法；Fox 把它框定为卡特以来未见的总统挫败，Guardian 更关注幸存者与特朗普的坚持。不同立场对“胜利”归属不同，但投票程序与结果一致。"
     },
     {
       "id": "P2",
       "category": "政治",
-      "title": "共和党人加入民主党推翻特朗普否决，推动公布爱泼斯坦文件",
-      "facts": [
-        "共和党议员与民主党人联手推翻特朗普对要求公布更多爱泼斯坦文件的法案的否决。",
-        "众议院投票推翻否决后，法案送交参议院，需三分之二多数通过。",
-        "NPR采访了爱泼斯坦虐待幸存者Dani Bensky，她对特朗普深夜否决透明法案作出反应。"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "lean": "中左",
-          "angle": "突出共和党人违抗特朗普，与民主党联手推翻否决。",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
-        },
-        {
-          "name": "France 24",
-          "lean": "中",
-          "angle": "以快讯形式报道参众两院违抗特朗普推翻否决。",
-          "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill"
-        },
-        {
-          "name": "Fox News",
-          "lean": "右",
-          "angle": "聚焦众议院投票推翻否决并将法案送交参议院。",
-          "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate"
-        },
-        {
-          "name": "NPR",
-          "lean": "中左",
-          "angle": "采访幸存者对特朗普否决透明法案的反应。",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
-        }
-      ],
-      "framing": "各来源角度接近，均报道国会两院推翻否决；NPR侧重幸存者反应，福克斯侧重众议院投票程序。",
-      "items": [
-        {
-          "outlet": "Al Jazeera",
-          "lean": "中左",
-          "title": "Republicans defy Trump and override veto to release Epstein files",
-          "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
-        },
-        {
-          "outlet": "France 24",
-          "lean": "中",
-          "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-          "summary": "",
-          "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill"
-        },
-        {
-          "outlet": "Fox News",
-          "lean": "右",
-          "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
-          "summary": "The House voted to override Trump’s veto of a bill requiring the Justice Department to release unredacted Jeffrey Epstein records. The measure now needs a two-thirds vote in the Senate.",
-          "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate"
-        },
-        {
-          "outlet": "NPR",
-          "lean": "中左",
-          "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-          "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation"
-        }
-      ],
-      "_score": 69.37
-    },
-    {
-      "id": "P3",
-      "category": "政治",
-      "title": "美商务部长在参议院听证会否认对英伟达芯片输华负责",
+      "title": "卢特尼克参议院听证会否认对英伟达芯片输华负责",
       "facts": [
         "美国商务部长卢特尼克在参议院听证会上否认对英伟达先进芯片流入中国负责，称参议员引用的是“假新闻”。",
         "一名共和党参议员对卢特尼克说：“你在伤害你的国家。”",
@@ -151,63 +68,32 @@
         {
           "name": "BBC",
           "lean": "中",
-          "angle": "突出卢特尼克否认责任并称参议员引用“假新闻”。",
+          "angle": "突出“假新闻”回应与共和党人批评。",
           "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR",
           "lean": "中左",
-          "angle": "聚焦卢特尼克在英伟达丑闻中就出口管制作证。",
+          "angle": "记录听证会的交锋与卢特尼克的辩护。",
           "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
         },
         {
           "name": "France 24",
           "lean": "中",
-          "angle": "以回放形式报道卢特尼克在英伟达丑闻中面临参议院质询。",
+          "angle": "以“卢特尼克在英伟达丑闻中受参议院盘问”为框架。",
           "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal"
         },
         {
           "name": "CNBC",
           "lean": "中",
-          "angle": "聚焦斯科特将询问美国是否行动太慢阻止芯片输华。",
+          "angle": "聚焦斯科特将提出的出口管制问题。",
           "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
         }
       ],
-      "framing": "各来源均报道卢特尼克在听证会上强硬辩护，但BBC突出“假新闻”与共和党人批评，CNBC聚焦斯科特将提出的问题。",
-      "items": [
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR",
-          "lean": "中左",
-          "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-          "summary": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
-        },
-        {
-          "outlet": "France 24",
-          "lean": "中",
-          "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-          "summary": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national security. Lutnick, the former head of investment bank Cantor Fitzgerald and a close associate of US President Donald Trump, has come under fire in the wake of the affair. Watch our replay.",
-          "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal"
-        },
-        {
-          "outlet": "CNBC",
-          "lean": "中",
-          "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-          "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
-        }
-      ],
-      "_score": 63.09
+      "framing": "四家都报道卢特尼克在听证会上强硬辩护，BBC 突出“假新闻”与共和党人批评，CNBC 聚焦斯科特将提出的问题；NPR 与 France 24 补充听证会气氛，核心事实一致。"
     },
     {
-      "id": "P4",
+      "id": "P3",
       "category": "政治",
       "title": "埃及与加沙和平委员会签署协议，培训新加沙警察部队",
       "facts": [
@@ -219,579 +105,351 @@
         {
           "name": "BBC",
           "lean": "中",
-          "angle": "突出新民事部队将有助于在转移治理权计划下管理加沙。",
+          "angle": "以协议签署与培训安排为核心。",
           "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "lean": "中左",
-          "angle": "突出近400名巴勒斯坦人预计参加埃及培训项目。",
+          "angle": "从巴勒斯坦视角审视和平委员会与治理安排。",
           "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
         },
         {
           "name": "The Guardian",
           "lean": "左",
           "angle": "强调这是取代哈马斯统治的安全安排一步。",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt"
         }
       ],
-      "framing": "各来源角度接近，均报道埃及与和平委员会签署警察培训协议；卫报突出这是取代哈马斯统治的安全安排一步。",
-      "items": [
+      "framing": "三家均报道协议签署；BBC 聚焦协议本身，Al Jazeera 从巴勒斯坦视角审视治理安排，Guardian 强调这是取代哈马斯统治的安全安排一步。“近400人”来自《纽约时报》转引，未独立核实。"
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "联合健康CEO枪杀案：曼焦内周五宣判，检方求终身监禁",
+      "facts": [
+        "路易吉·曼焦内预计于12月18日就与2024年联合健康集团CEO布赖恩·汤普森枪杀案相关的联邦跟踪指控被判刑。",
+        "检方要求判处终身监禁，并将该案称为“有政治目的的处决”。",
+        "宣判前，汤普森家属的信函描述悲痛与损失，曼焦内亲属的信函也描述个人生活受到的打击。"
+      ],
+      "sources": [
         {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
+          "name": "NPR",
           "lean": "中左",
-          "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-          "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+          "angle": "以汤普森家属与曼焦内亲属的信函、个人代价为主。",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
         },
         {
-          "outlet": "The Guardian",
-          "lean": "左",
-          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administr",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以联邦跟踪指控与检方求终身监禁为核心。",
+          "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss"
         }
       ],
-      "_score": 53.54
+      "framing": "NPR 聚焦汤普森家属与曼焦内亲属的信函、个人代价；France 24 聚焦联邦跟踪指控与检方求终身监禁。两家都确认12月18日宣判，但“政治处决”是检方表述，不是媒体定性。"
     },
     {
       "id": "E1",
       "category": "经济",
-      "title": "Poundland被出售给布莱克本地产投资者，保住约一万个岗位",
+      "title": "日本央行加息至1.5%，创31年新高",
       "facts": [
-        "Poundland被出售给鲜为人知的布莱克本地产投资者Salim Patel，后者是Adhan地产集团联合创始人。",
-        "该交易涵盖Poundland在英国和爱尔兰的600家门店，预计在圣诞节前保住超过1万个工作岗位。",
-        "BBC报道称，佩斯利的Poundland员工在得知零售商获救后作出反应。"
+        "日本央行12月18日将政策利率从1.25%上调至1.5%，以7比2的投票通过，创31年来新高。",
+        "这是日本央行今年第三次加息（6月、9月、12月），为1989年以来首次一年内加息三次。",
+        "日本11月整体通胀从2.3%升至2.5%，剔除生鲜食品和能源的“核心核心”通胀保持在2.2%；央行称需防范通胀超预期风险。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "补充通胀分项（整体2.5%、核心核心2.2%）与市场解读。",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        },
+        {
+          "name": "Xinhua",
+          "lean": "官媒",
+          "angle": "官方通讯社报道利率、7比2投票与1989年以来首次一年三次加息。",
+          "url": "http://english.news.cn/20261218/397af2313e504bae8b939b184e3bb9b0/c.html"
+        }
+      ],
+      "framing": "新华社作为官方通讯社提供利率、投票与历史对比，CNBC 补充通胀分项与市场解读；两家都确认1.5%与31年高位，但 CNBC 标题中的“核心通胀”与“核心核心”2.2%口径需区分。"
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "欧盟重罚TikTok 19.1亿欧元，指其成瘾设计危害用户",
+      "facts": [
+        "欧盟委员会12月17日对TikTok处以19.1亿欧元（约20.4亿美元）纪录罚款，指其未能充分评估“成瘾性设计”对用户身心健康的危害，尤其是未成年人。",
+        "欧委会点名无限滚动、自动播放和高度个性化推荐等功能，要求TikTok整改；欧盟副主席维尔库宁称该应用“像老虎机”。",
+        "TikTok拒绝该决定并表示将上诉，认为欧盟认定缺乏依据。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "以纪录罚款与要求移除无限滚动、自动播放为主。",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出欧委会“忽视成瘾性设计危害”的指控。",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "name": "China Daily",
+          "lean": "官媒",
+          "angle": "呈现TikTok拒绝罚款并誓言上诉的回应。",
+          "url": "https://global.chinadaily.com.cn/a/202612/17/WS6b23ef76e4b03ebf851a2f3b.html"
+        }
+      ],
+      "framing": "NPR 与 CNBC 均引述欧委会对成瘾设计的指控，China Daily 突出 TikTok 的否认与上诉计划；罚款金额有19.1亿欧元与约20亿美元两种表述（汇率），并非事实冲突。"
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美光营收暴增366%，股价盘后仍跌近9%",
+      "facts": [
+        "美光2027财年第一财季营收636.13亿美元，同比增长约366%，GAAP净利润472.11亿美元，同比增长800%，摊薄后每股收益41.19美元。",
+        "公司预计第二财季营收约680亿美元，高于分析师平均预期，但部分机构原本预期超过700亿美元。",
+        "财报公布后美光盘后股价一度跌近9%；CNBC 称营收超四倍仍下跌，MarketWatch 称市场担心内存周期见顶。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "以“营收超四倍、股价仍跌”为核心。",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "强调财报未能平息内存繁荣见顶的担忧。",
+          "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046"
+        },
+        {
+          "name": "央视财经（新浪转载）",
+          "lean": "官媒",
+          "angle": "补充净利润、每股收益与机构预期差距。",
+          "url": "https://finance.sina.cn/2026-12-18/detail-inkeqkae5894506.d.html?vt=4"
+        }
+      ],
+      "framing": "CNBC 强调“营收超四倍、股价仍跌”，MarketWatch 把焦点放在内存周期见顶担忧，央视财经补充净利润与机构预期差距；三家都确认财报强劲与股价回落并存。"
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "Poundland 被出售给布莱克本地产投资者，保住约一万个岗位",
+      "facts": [
+        "Poundland 被出售给鲜为人知的布莱克本地产投资者 Salim Patel，后者是 Adhan 地产集团联合创始人。",
+        "交易涵盖 Poundland 在英国和爱尔兰的600家门店，预计在圣诞节前保住超过1万个工作岗位。",
+        "BBC 报道佩斯利的 Poundland 员工得知零售商获救后的反应；Guardian 强调买家身份与1万岗位。"
       ],
       "sources": [
         {
           "name": "BBC",
           "lean": "中",
-          "angle": "聚焦佩斯利员工得知零售商获救后的反应。",
+          "angle": "侧重门店员工得知公司获救后的反应。",
           "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
           "lean": "左",
-          "angle": "突出鲜为人知的布莱克本投资者收购600家门店并保住1万岗位。",
+          "angle": "强调买家身份、600家门店与约1万岗位。",
           "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs"
         }
       ],
-      "framing": "两家来源角度接近，均报道Poundland获救；卫报突出买家身份与1万岗位，BBC侧重员工反应。",
-      "items": [
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "Christmas joy for Poundland workers after jobs are saved",
-          "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-          "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "lean": "左",
-          "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-          "summary": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that is set to save more than 10,000 jobs just before Christmas. Salim Patel, the co-founder of the property group Adhan, has bought all of the 600 budget stores in the UK and Ireland, including the Dealz chain, its distribution centres and head office. Continue reading...",
-          "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs"
-        }
-      ],
-      "_score": 42.3
-    },
-    {
-      "id": "E2",
-      "category": "经济",
-      "title": "美光业绩超预期但股价下跌，市场意外感消退",
-      "facts": [
-        "美光周四公布的业绩展望仅以微弱优势超过预期。",
-        "CNBC报道称，美光营收增长超过四倍，但股价仍然下跌。",
-        "MarketWatch指出，美光因AI需求和内存涨价处于增长期，但业绩惊喜元素已消退。"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lean": "中",
-          "angle": "聚焦美光业绩展望仅微弱超预期，惊喜元素消退。",
-          "url": "WP-MKTW-0005395727"
-        },
-        {
-          "name": "CNBC",
-          "lean": "中",
-          "angle": "突出美光营收增长超过四倍但股价仍下跌。",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-        }
-      ],
-      "framing": "两家来源角度接近，均报道美光业绩超预期但股价承压；CNBC突出营收增长，MarketWatch强调惊喜消退。",
-      "items": [
-        {
-          "outlet": "MarketWatch",
-          "lean": "中",
-          "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-          "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-          "url": "WP-MKTW-0005395727"
-        },
-        {
-          "outlet": "CNBC",
-          "lean": "中",
-          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-        }
-      ],
-      "_score": 37.38
-    },
-    {
-      "id": "E3",
-      "category": "经济",
-      "title": "英伟达股价创黄仁勋回归CEO以来最大涨幅",
-      "facts": [
-        "英伟达股价因有报道称与Anthropic达成新芯片交易以及半导体板块整体热情而上涨。",
-        "MarketWatch称，这是英伟达股价自黄仁勋回归CEO以来最大单日涨幅。",
-        "TechCrunch报道，商务部长卢特尼克为陷入争议的英伟达CEO黄仁勋辩护，称不知道黄仁勋以何种方式危及国家安全。"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lean": "中",
-          "angle": "突出英伟达股价因Anthropic芯片交易报道创最大涨幅。",
-          "url": "WP-MKTW-0005394926"
-        },
-        {
-          "name": "TechCrunch",
-          "lean": "中",
-          "angle": "聚焦卢特尼克为黄仁勋辩护，称不知其危及国家安全。",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-        }
-      ],
-      "framing": "两家来源角度不同：MarketWatch聚焦股价与交易报道，TechCrunch聚焦卢特尼克对黄仁勋的辩护。",
-      "items": [
-        {
-          "outlet": "MarketWatch",
-          "lean": "中",
-          "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-          "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-          "url": "WP-MKTW-0005394926"
-        },
-        {
-          "outlet": "TechCrunch",
-          "lean": "中",
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-        }
-      ],
-      "_score": 36.82
-    },
-    {
-      "id": "E4",
-      "category": "经济",
-      "title": "日本加息至31年新高，核心通胀升至一年最高",
-      "facts": [
-        "日本将利率上调至31年来新高。",
-        "整体通胀从2.3%升至2.5%。",
-        "剔除生鲜食品和能源的“核心核心”通胀指标保持在2.2%。"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lean": "中",
-          "angle": "突出日本加息至31年新高及核心通胀升至一年最高。",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        }
-      ],
-      "framing": "单一来源，CNBC报道日本加息与通胀数据。",
-      "items": [
-        {
-          "outlet": "CNBC",
-          "lean": "中",
-          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-          "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        }
-      ],
-      "_score": 27.86
+      "framing": "Guardian 把交易写成“不知名地产投资者接手、保住1万岗位”，BBC 侧重门店员工反应；两家都确认出售与约600家门店，但对交易条款与买家背景的细节有限。"
     },
     {
       "id": "F1",
       "category": "F1",
-      "title": "法拉利领队瓦塞尔突然辞职，2027赛车规划引发疑问",
+      "title": "法拉利一周内第二位高层出走：赛道工程主管托尼纳利离职",
       "facts": [
-        "弗雷德·瓦塞尔于12月14日突然辞职，法拉利尚未安排永久继任者。",
-        "法拉利CEO兼临时领队贝内代托·维尼亚表示，希望新领队具备“自信的谦逊”。",
-        "Motorsport.com称，瓦塞尔辞职引发对法拉利2027年F1赛车规划的疑问；Sky Sports报道法拉利宣布2027年赛车发布日与名称。"
+        "法拉利12月18日宣布，长期担任赛道工程主管的马特奥·托尼纳利（Matteo Togninalli）离职，成为一周内第二位高层出走。",
+        "领队弗雷德·瓦塞尔已于12月14日以个人原因辞职，CEO 贝内代托·维尼亚暂代领队，永久继任者尚未确定。",
+        "The Race 与 ESPN 称，外界猜测托尼纳利离职可能与汉密尔顿的摩擦有关，但报道未获法拉利证实。"
       ],
       "sources": [
         {
           "name": "Motorsport.com",
           "lean": "专业",
-          "angle": "聚焦瓦塞尔辞职引发对法拉利2027年赛车规划的疑问。",
-          "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+          "angle": "确认托尼纳利离职并回顾其长期职位。",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
         },
         {
-          "name": "BBC",
+          "name": "ESPN",
           "lean": "中",
-          "angle": "突出法拉利希望新领队具备“自信的谦逊”。",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss"
+          "angle": "以“一周内第二位高层离职”串联瓦塞尔辞职。",
+          "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
         },
         {
           "name": "Formula1.com",
           "lean": "一手",
-          "angle": "报道法拉利CEO兼临时领队维尼亚首次面对媒体谈新领队品质。",
-          "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe"
+          "angle": "官方确认赛道工程主管离职。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
         },
         {
-          "name": "Sky Sports",
-          "lean": "中",
-          "angle": "报道法拉利宣布2027年赛车发布日与名称。",
-          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
-        }
-      ],
-      "framing": "各来源角度不同：Motorsport.com聚焦2027赛车规划疑问，BBC与Formula1.com聚焦新领队所需品质，Sky Sports聚焦2027赛车发布。",
-      "items": [
-        {
-          "outlet": "Motorsport.com",
+          "name": "The Race",
           "lean": "专业",
-          "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
-          "summary": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing boards for 2027. With no permanent replacement lined up and CEO Benedetto Vigna stepping in as an emergency interim boss, Sky Sports F1 reporter Craig Slater wondered whether the 58-year-old walked away after seeing ... Keep reading",
-          "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
-        },
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "Ferrari want 'confident humility' from new team boss",
-          "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Formula1.com",
-          "lean": "一手",
-          "title": "Ferrari name key qualities required for new Team Principal",
-          "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
-          "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe"
-        },
-        {
-          "outlet": "Sky Sports",
-          "lean": "中",
-          "title": "Ferrari announce 2027 car launch date and name",
-          "summary": "",
-          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+          "angle": "将离职与汉密尔顿摩擦的猜测并列。",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
         }
       ],
-      "_score": 68.37
+      "framing": "Motorsport、ESPN 与 Formula1.com 确认离职事实与瓦塞尔辞职背景，The Race 把事件与汉密尔顿摩擦传闻并列；关于“摩擦”目前是猜测，不能当作已证实原因。"
     },
     {
       "id": "F2",
       "category": "F1",
-      "title": "F1评论员呼吁法拉利让汉密尔顿参与选新领队",
+      "title": "瓦塞尔首度发声“这是特权”，维尼亚称法拉利选帅不迷信大牌",
       "facts": [
-        "法拉利正赶在2027年F1赛季开始前寻找瓦塞尔的永久继任者。",
-        "天空体育评论员卡伦·钱德霍克认为，法拉利最有价值的顾问就在车库内，即刘易斯·汉密尔顿。",
-        "Formula1.com报道了瓦塞尔辞职数天后法拉利年度媒体午餐会的幕后情况。"
+        "瓦塞尔在离任后首次公开发声，称在法拉利的时光是“特权”，并向 Tifosi 致意。",
+        "法拉利CEO兼临时领队维尼亚表示，新领队不必是“大牌”，球队需要领导力、谦逊以及让汉密尔顿与勒克莱尔和谐相处的能力。",
+        "维尼亚称已收到大量接任意向，但不会对霍纳等传闻置评；选帅仍在进行。"
       ],
       "sources": [
         {
           "name": "Motorsport.com",
           "lean": "专业",
-          "angle": "突出评论员呼吁法拉利让汉密尔顿参与选择瓦塞尔继任者。",
-          "url": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+          "angle": "记录瓦塞尔向法拉利车迷的首次公开表态。",
+          "url": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
         },
         {
           "name": "Formula1.com",
           "lean": "一手",
-          "angle": "聚焦瓦塞尔辞职数天后法拉利年度媒体午餐会的幕后。",
-          "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et"
-        }
-      ],
-      "framing": "两家来源角度不同：Motorsport.com聚焦评论员呼吁让汉密尔顿参与选帅，Formula1.com聚焦媒体午餐会幕后。",
-      "items": [
-        {
-          "outlet": "Motorsport.com",
-          "lean": "专业",
-          "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
-          "summary": "Ferrari is racing to find a permanent replacement for Fred Vasseur before the 2027 Formula 1 season begins, and Sky Sports pundit Karun Chandhok believes the Scuderia has its most valuable advisor sitting inside the garage. Speaking on Sky Sports News after Vasseur resigned with immediate effect on 14 December citing \"personal reasons\", the former F1 driver implored Ferrari’s hierarchy to ... Keep reading",
-          "url": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+          "angle": "官方引述瓦塞尔“这是特权”的表态。",
+          "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6"
         },
         {
-          "outlet": "Formula1.com",
-          "lean": "一手",
-          "title": "Inside the Ferrari media summit days after Vasseur’s departure",
-          "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
-          "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et"
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "报道维尼亚的选帅标准与对霍纳传闻的回避。",
+          "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
         }
       ],
-      "_score": 38.2
+      "framing": "Motorsport 与 Formula1.com 记录瓦塞尔本人的表态，ESPN 报道维尼亚的选帅标准；三家共同指向“不迷信大牌、强调团队和谐”，但霍纳是否在候选人名单上仍无官方确认。"
     },
     {
       "id": "F3",
       "category": "F1",
-      "title": "美国结束对凯迪拉克F1股东公司的刑事调查",
+      "title": "法拉利确认2027赛车命名 SF-27，2月17日发布",
       "facts": [
-        "凯迪拉克F1股东马克·沃尔特不再因其保险公司之间潜在欺诈的调查对象。",
-        "美国司法部结束对沃尔特旗下保险公司的调查。",
-        "Motorsport.com称，这位66岁的美国人曾面临在佛罗里达南区联邦法院提起的集体诉讼。"
+        "法拉利CEO兼临时领队维尼亚确认，2027年赛车将命名为 SF-27，并于2月17日在马拉内罗发布；车队也将参加米兰的 F1 Live 活动。",
+        "维尼亚称，车队目前运转良好，他担任临时领队的一部分职责是管理交接，避免每次重启。",
+        "维尼亚还表示，汉密尔顿与勒克莱尔的关系需要“和谐”，但两位车手都重要。"
+      ],
+      "sources": [
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "官方确认 SF-27 名称、2月17日发布日期与维尼亚讲话。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "从瓦塞尔离职后的首次媒体活动解读法拉利规划。",
+          "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "直播博客跟进法拉利发布日与2027赛季动态。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        }
+      ],
+      "framing": "Formula1.com 提供一手确认，The Race 与 Sky Sports 补充发布会背景；三家都确认 SF-27 与2月17日发布日期，但对“和谐”的具体安排没有更多细节。"
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "美国司法部不再把凯迪拉克F1股东旗下三家保险公司列为调查对象",
+      "facts": [
+        "美国司法部将不再把凯迪拉克F1大股东马克·沃尔特旗下 Group 1001 拥有的三家印第安纳州保险公司列为联邦欺诈调查对象；纽约南区联邦检察官发出不起诉意向书。",
+        "Indianapolis Star 称，针对这些公司的联邦调查虽不再推进，但美国证券交易委员会（SEC）的平行调查仍在进行。",
+        "Motorsport 与 The Race 称，沃尔特是凯迪拉克F1车队大股东，此前调查曾涉及保险公司间潜在欺诈的集体诉讼。"
       ],
       "sources": [
         {
           "name": "Motorsport.com",
           "lean": "专业",
-          "angle": "突出沃尔特不再因保险公司潜在欺诈被调查，并提及集体诉讼。",
+          "angle": "报道凯迪拉克股东公司从刑事调查中被排除。",
           "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
         },
         {
           "name": "The Race",
           "lean": "专业",
-          "angle": "聚焦美国司法部结束对沃尔特保险公司的调查。",
+          "angle": "确认美国司法部结束对沃尔特旗下保险公司的调查。",
           "url": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/"
-        }
-      ],
-      "framing": "两家来源角度接近，均报道美国结束对凯迪拉克F1股东公司的调查；Motorsport.com补充集体诉讼背景。",
-      "items": [
-        {
-          "outlet": "Motorsport.com",
-          "lean": "专业",
-          "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-          "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
-          "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
         },
         {
-          "outlet": "The Race",
-          "lean": "专业",
-          "title": "US government ends investigation into Cadillac F1 owner's firms",
-          "summary": "Cadillac Formula 1 team majority-owner Mark Walter's insurance companies are no longer the subject of investigation by the US Department of Justice",
-          "url": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/"
-        }
-      ],
-      "_score": 28.01
-    },
-    {
-      "id": "F4",
-      "category": "F1",
-      "title": "F2冠军邓恩称F1梦想“尚未完成”",
-      "facts": [
-        "F2冠军亚历克斯·邓恩表示，他参加F1的目标“尚未完成”。",
-        "邓恩已确认参加IndyCar赛程，同时考虑可能的双重角色。",
-        "BBC报道称，邓恩在瞄准F1机会的同时已确认IndyCar安排。"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
+          "name": "Indianapolis Star",
           "lean": "中",
-          "angle": "突出邓恩称F1梦想“尚未完成”并考虑双重角色。",
-          "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss"
+          "angle": "提醒 SEC 平行调查仍未结束，避免“完全清白”的误读。",
+          "url": "https://www.indystar.com/story/sports/motor/2026/12/16/twg-global-doj-fraud-investigation-results-awaits-sec-mark-walter-dan-towriss/93262717007/"
         }
       ],
-      "framing": "单一来源，BBC报道邓恩的F1梦想与IndyCar安排。",
-      "items": [
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-          "summary": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-          "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "_score": 26.24
+      "framing": "Motorsport 与 The Race 强调“刑事调查结束/被澄清”，Indianapolis Star 提醒 SEC 调查仍未完结；三家都确认 DOJ 不再针对三家保险公司，但“完全清白”的说法并不完整。"
     },
     {
       "id": "A1",
       "category": "AI",
-      "title": "卢特尼克在参议院听证会否认英伟达芯片走私责任，面临辞职呼声",
+      "title": "Anthropic让Claude生成数万条生物学猜想，悬赏1亿美元请科学家验证",
       "facts": [
-        "美国商务部长卢特尼克在参议院银行委员会听证会上否认对英伟达芯片走私负责，称参议员引用“假新闻”。",
-        "一名共和党参议员对卢特尼克说：“你在伤害你的国家。”",
-        "TechCrunch报道，议员们要求英伟达董事会明年公开作证，说明其在涉嫌AI芯片走私至中国中的角色。"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lean": "中",
-          "angle": "突出卢特尼克面临辞职呼声并否认芯片走私责任。",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR",
-          "lean": "中左",
-          "angle": "聚焦卢特尼克在参议院银行委员会听证会上为英伟达政策辩护。",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-        },
-        {
-          "name": "France 24",
-          "lean": "中",
-          "angle": "报道卢特尼克在参议院因英伟达丑闻遭两党质询。",
-          "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
-        },
-        {
-          "name": "TechCrunch",
-          "lean": "中",
-          "angle": "突出议员要求英伟达董事会明年公开作证。",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-        }
-      ],
-      "framing": "各来源均报道卢特尼克在听证会上强硬辩护，但BBC突出辞职呼声，TechCrunch聚焦要求英伟达董事会作证。",
-      "items": [
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "NPR",
-          "lean": "中左",
-          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-          "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-        },
-        {
-          "outlet": "France 24",
-          "lean": "中",
-          "title": "Lutnick grilled in US Senate over Nvidia scandal",
-          "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
-          "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
-        },
-        {
-          "outlet": "TechCrunch",
-          "lean": "中",
-          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-          "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-        }
-      ],
-      "_score": 63.09
-    },
-    {
-      "id": "A2",
-      "category": "AI",
-      "title": "Mistral推出新开放权重模型，瞄准中国AI主导地位",
-      "facts": [
-        "法国AI初创公司Mistral发布两个更小、能力强的开放权重模型，在性能和效率上与中国竞争对手匹敌。",
-        "Wired称，Mistral认为其新开放权重模型足够便宜，可超越中国模型。",
-        "TechCrunch报道，Mistral瞄准中国在开放AI领域的主导地位，并设定了引领AI前沿的目标。"
-      ],
-      "sources": [
-        {
-          "name": "Wired",
-          "lean": "中左",
-          "angle": "突出Mistral新开放权重模型足够便宜以超越中国模型。",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-        },
-        {
-          "name": "TechCrunch",
-          "lean": "中",
-          "angle": "聚焦Mistral推出两个新模型挑战中国开放AI主导地位。",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        },
-        {
-          "name": "South China Morning Post",
-          "lean": "中",
-          "angle": "标题与摘要来自该媒体的 RSS。",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist"
-        },
-        {
-          "name": "MIT Technology Review",
-          "lean": "中",
-          "angle": "标题与摘要来自该媒体的 RSS。",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-        }
-      ],
-      "framing": "两家来源角度接近，均报道Mistral推出新模型挑战中国开放AI主导地位；Wired突出价格优势，TechCrunch突出性能与效率。",
-      "items": [
-        {
-          "outlet": "Wired",
-          "lean": "中左",
-          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-          "summary": "",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "lean": "中",
-          "title": "Mistral takes aim at China’s open AI dominance with two new models",
-          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "lean": "中",
-          "title": "US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist",
-          "summary": "US restrictions on artificial intelligence-assisted cryptography research have created a “black hole” for Chinese scientists seeking to understand emerging threats to cybersecurity, a leading Chinese quantum scientist has warned. Speaking at the Hong Kong Cybersecurity Symposium and Summit 2026 on Thursday, Peng Cheng-Zhi, an academician of the Chinese Academy of Sciences who has led national quantum research projects, said China’s lag in AI capabilities made it difficult for domestic...",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist"
-        },
-        {
-          "outlet": "MIT Technology Review",
-          "lean": "中",
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-        }
-      ],
-      "_score": 62.32
-    },
-    {
-      "id": "A3",
-      "category": "AI",
-      "title": "英伟达CEO黄仁勋被曝向国会承认更多与外国人的性接触",
-      "facts": [
-        "BBC报道，英伟达CEO黄仁勋向美国国会议员承认与外国人有更多性接触。",
-        "福克斯新闻报道，黄仁勋据称告诉国会他与外国国民发生性关系的次数比最初披露的更多，议员正在调查可能的勒索风险。",
-        "The Verge报道，国会发现了一个比黄仁勋更让他们愤怒的人，即商务部长卢特尼克，他在三小时听证会上试图转移对英伟达芯片走私的指责。"
+        "Anthropic称，Claude AI代理在生物学领域生成了“数万条”潜在发现或“猜想”，需要人类科学家在真实世界验证。",
+        "Anthropic推出新项目，最多提供1亿美元，资助科学家追查Claude生成的生物学猜想。",
+        "Wired指出，并非所有人都乐见AI系统设定研究优先方向；MIT Technology Review亦把这一项目列入当日AI观察。"
       ],
       "sources": [
         {
           "name": "The Verge",
           "lean": "中左",
-          "angle": "突出国会更愤怒的对象是卢特尼克而非黄仁勋。",
-          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+          "angle": "以“数万条生物学发现”与请科学家验证为主。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
         },
         {
-          "name": "BBC",
-          "lean": "中",
-          "angle": "报道黄仁勋向国会议员承认与外国人有更多性接触。",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Fox News",
-          "lean": "右",
-          "angle": "突出黄仁勋据称告诉国会与外国国民性接触次数多于最初披露。",
-          "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
-        }
-      ],
-      "framing": "各来源角度不同：BBC与福克斯聚焦黄仁勋向国会承认更多性接触，The Verge聚焦卢特尼克在听证会上成为议员愤怒对象。",
-      "items": [
-        {
-          "outlet": "The Verge",
+          "name": "Wired",
           "lean": "中左",
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+          "angle": "补充最多1亿美元资助，以及科学界对AI设定研究议程的保留。",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
         },
         {
-          "outlet": "BBC",
+          "name": "MIT Technology Review",
           "lean": "中",
-          "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-          "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Fox News",
-          "lean": "右",
-          "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
-          "summary": "Nvidia CEO Jensen Huang reportedly told Congress he had sex with more foreign nationals than first disclosed, as lawmakers probe possible blackmail risks.",
-          "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+          "angle": "在当日AI观察中收录该项目。",
+          "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
         }
       ],
-      "_score": 58.85
+      "framing": "The Verge 与 Wired 确认“数万条猜想+1亿美元”项目，MIT TR 从行业观察角度补充；Wired 同时呈现科学界对AI设定研究议程的保留，乐观叙事与质疑并存。"
     },
     {
-      "id": "A4",
+      "id": "A2",
       "category": "AI",
-      "title": "谷歌将支付10亿美元和解FTC指控，允许学校关闭AI模式",
+      "title": "Mistral发布两款开放权重模型，以性价比挑战中国开源AI",
+      "facts": [
+        "法国AI初创公司Mistral发布两款更小、能力较强的开放权重模型，瞄准中国在开放AI领域的主导地位。",
+        "Wired称，这两款模型能力不及中国最强模型，但Mistral认为价格优势可以弥补。",
+        "TechCrunch称，Mistral称新模型在性能与效率上可与竞争对手匹敌，并把目标设为引领AI前沿。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "以“挑战中国开放AI主导地位”为框架。",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "强调“能力不及但更便宜”的价格点。",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        }
+      ],
+      "framing": "TechCrunch 把发布写成对中国开放模型主导地位的挑战，Wired 强调“能力不及但更便宜”；两家都确认两款开放权重模型，但对“能否超越中国模型”的判断不同，需以实际基准为准。"
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "谷歌支付10亿美元和解FTC指控，允许学校关闭AI模式",
       "facts": [
         "谷歌同意支付10亿美元，并允许家长和学校使用不带AI模式的在线搜索引擎，以和解美国联邦贸易委员会的指控。",
         "谷歌表示，即使学校禁止AI，也将允许其使用搜索引擎，这与其11月宣布的政策相比是重大逆转。",
@@ -801,95 +459,54 @@
         {
           "name": "BBC",
           "lean": "中",
-          "angle": "突出谷歌支付创纪录10亿美元，被指向儿童和学校“推送”AI工具。",
+          "angle": "以10亿美元和解与学校可关闭AI模式为核心。",
           "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Verge",
           "lean": "中左",
-          "angle": "聚焦谷歌放弃强迫学校允许AI摘要才能使用搜索的计划。",
+          "angle": "解释政策逆转：放弃要求学校允许AI摘要才能用搜索。",
           "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
         },
         {
           "name": "South China Morning Post",
           "lean": "中",
-          "angle": "报道谷歌支付10亿美元并允许学校选择退出AI模式。",
+          "angle": "从和解金额与学校选择权报道。",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
         },
         {
           "name": "The Guardian",
           "lean": "左",
-          "angle": "突出谷歌支付10亿美元并允许美国学校关闭AI模式。",
+          "angle": "突出谷歌被指强迫学生使用AI的批评。",
           "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
         }
       ],
-      "framing": "各来源角度接近，均报道谷歌支付10亿美元和解并允许学校关闭AI模式；卫报突出谷歌被指强迫学生使用AI。",
-      "items": [
-        {
-          "outlet": "BBC",
-          "lean": "中",
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Verge",
-          "lean": "中左",
-          "title": "Google scraps plan to force schools to allow AI summaries to use search",
-          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
-          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "lean": "中",
-          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-          "summary": "Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. The settlement responds to a wave ‌of criticism from parents and schools...",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
-        },
-        {
-          "outlet": "The Guardian",
-          "lean": "左",
-          "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-          "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products meant for schools. As part of the agreement with the US Federal Trade Commission, the tech company agreed to allow US schools to use a version of Google Search that does not include generative artificial intelligence. Cont",
-          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-        }
-      ],
-      "_score": 58.74
-    }
-  ],
-  "stats": {
-    "feeds_ok": 42,
-    "feeds_failed": 2,
-    "items": 354,
-    "clusters": 258,
-    "stories": 16,
-    "feeds_total": 44,
-    "errors": 2,
-    "elapsed_sec": 3.9
-  },
-  "errors": [
-    {
-      "source": "Arab News",
-      "feed": "arabnews",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "framing": "BBC、SCMP 与 Guardian 确认10亿美元和解与学校可关闭AI模式，The Verge 解释政策逆转的细节；Guardian 更突出“谷歌被指强迫学生使用AI”的批评，事实核心一致。"
     },
     {
-      "source": "VentureBeat",
-      "feed": "venturebeat-ai",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "id": "A4",
+      "category": "AI",
+      "title": "AI数据中心扩张撞上气候账：Meta路易斯安那项目与甲烷排放",
+      "facts": [
+        "Meta计划在路易斯安那州农村建设大型AI数据中心，当地公用事业公司 Entergy 拟新建七座燃气发电厂为其供电。",
+        "The Verge称，该项目成为国会新许可法面临的测试，并可能让附近居民承担更高电费。",
+        "MIT Technology Review警告，在争夺AI算力的竞赛中，部分大型科技公司依赖的一类发动机可能显著增加甲烷排放。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "从地方电费与国会新许可法切入。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        },
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "从数据中心发动机的甲烷排放切入。",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+        }
+      ],
+      "framing": "The Verge 从地方电费与许可法切入，MIT Technology Review 从甲烷排放切入；两家都指向AI数据中心的能源与环境成本，但关注点分别是监管与气候。"
     }
-  ],
-  "warnings": [
-    "经济 单一来源条目：E4",
-    "F1 单一来源条目：F4"
-  ],
-  "llm_used": true,
-  "llm_provider": "deepseek",
-  "lede": "今天四条线都围绕权力与问责展开：美国国会两院推翻总统否决，商务部长在参议院为芯片出口管制辩护，埃及与加沙机构签署警察培训协议，F1法拉利在领队辞职后寻找继任者，AI领域则聚焦英伟达芯片走私调查与谷歌和解。",
-  "takeaways": [
-    "国会推翻否决显示共和党内部对特朗普的罕见制约，但后续执行仍取决于司法部。",
-    "卢特尼克在听证会上将责任外推，参议院两党质疑可能推动更严格的芯片出口审查。",
-    "法拉利领队空缺与2027赛车规划交织，继任者选择将影响车队短期稳定。",
-    "谷歌和解与英伟达调查表明，AI监管正从产品层面转向企业问责与出口合规。"
   ]
 }

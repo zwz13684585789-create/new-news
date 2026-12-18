@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:43:28+00:00",
+  "lede": "今天的主线是“问责与利率同时收紧”：美国国会两院推翻特朗普否决、参议院追问芯片输华责任，日本央行加息至31年新高、欧盟重罚TikTok；F1方面，法拉利在领队辞职后一周内再现高层出走，AI则围绕Claude的生物学猜想、Mistral开放模型、谷歌10亿美元和解与AI数据中心的环境成本展开。",
+  "takeaways": [
+    "政治：美国会两院推翻特朗普否决，爱泼斯坦文件法案成法；卢特尼克在参议院否认英伟达芯片输华责任；埃及与和平委员会签署加沙警察培训协议；曼焦内周五宣判。",
+    "经济：日本央行加息至1.5%创31年新高；欧盟重罚TikTok 19.1亿欧元；美光营收增366%但股价盘后跌近9%；Poundland出售保住约1万岗位。",
+    "F1：法拉利赛道工程主管托尼纳利离职，一周内第二位高层出走；瓦塞尔首度发声；SF-27定于2月17日发布；凯迪拉克股东旗下保险公司不再被DOJ调查。",
+    "AI：Anthropic让Claude生成数万条生物学猜想并悬赏1亿美元验证；Mistral发布开放权重模型；谷歌10亿美元和解允许学校关闭AI模式；AI数据中心扩张引发电费与甲烷争议。"
+  ],
+  "stats": {
+    "stories": 16,
+    "sources": 47,
+    "curated": true
+  },
+  "errors": [],
+  "warnings": [],
+  "llm_used": false,
+  "llm_provider": "curated",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美国会两院推翻特朗普否决，爱泼斯坦文件法案成法",
+      "facts": [
+        "美国众议院以415票对5票推翻特朗普对《爱泼斯坦文件透明法案II》的否决，参议院随后也推翻否决，法案成为法律。",
+        "特朗普此前在最后一刻否决该法案，称其危及受害者隐私并使官员面临法律“攻击”。",
+        "这是特朗普任内罕见遭共和党主导国会推翻否决；NPR称这是第二项成为法律的同类透明法案。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "直播记录两院投票、幸存者反应与特朗普坚持否决。",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以投票结果与法案生效为核心。",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "强调共和党主导的国会罕见推翻特朗普否决。",
+          "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "视频报道特朗普对国会推翻否决的反应。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss"
+        }
+      ],
+      "framing": "四家均确认众议院推翻否决并送交参议院、最终成法；Fox 把它框定为卡特以来未见的总统挫败，Guardian 更关注幸存者与特朗普的坚持。不同立场对“胜利”归属不同，但投票程序与结果一致。"
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "卢特尼克参议院听证会否认对英伟达芯片输华负责",
+      "facts": [
+        "美国商务部长卢特尼克在参议院听证会上否认对英伟达先进芯片流入中国负责，称参议员引用的是“假新闻”。",
+        "一名共和党参议员对卢特尼克说：“你在伤害你的国家。”",
+        "参议院银行委员会主席蒂姆·斯科特计划询问卢特尼克，美国是否行动太慢以阻止先进英伟达芯片抵达中国。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出“假新闻”回应与共和党人批评。",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "记录听证会的交锋与卢特尼克的辩护。",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以“卢特尼克在英伟达丑闻中受参议院盘问”为框架。",
+          "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦斯科特将提出的出口管制问题。",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+        }
+      ],
+      "framing": "四家都报道卢特尼克在听证会上强硬辩护，BBC 突出“假新闻”与共和党人批评，CNBC 聚焦斯科特将提出的问题；NPR 与 France 24 补充听证会气氛，核心事实一致。"
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "埃及与加沙和平委员会签署协议，培训新加沙警察部队",
+      "facts": [
+        "埃及与特朗普的“和平委员会”及美国支持的巴勒斯坦行政机构签署协议，在埃及培训新的加沙民事警察部队。",
+        "据《纽约时报》报道，预计近400名巴勒斯坦人将参加在埃及的培训项目。",
+        "这支新民事部队将有助于在从哈马斯转移治理权的计划下管理加沙。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以协议签署与培训安排为核心。",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "从巴勒斯坦视角审视和平委员会与治理安排。",
+          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调这是取代哈马斯统治的安全安排一步。",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt"
+        }
+      ],
+      "framing": "三家均报道协议签署；BBC 聚焦协议本身，Al Jazeera 从巴勒斯坦视角审视治理安排，Guardian 强调这是取代哈马斯统治的安全安排一步。“近400人”来自《纽约时报》转引，未独立核实。"
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "联合健康CEO枪杀案：曼焦内周五宣判，检方求终身监禁",
+      "facts": [
+        "路易吉·曼焦内预计于12月18日就与2024年联合健康集团CEO布赖恩·汤普森枪杀案相关的联邦跟踪指控被判刑。",
+        "检方要求判处终身监禁，并将该案称为“有政治目的的处决”。",
+        "宣判前，汤普森家属的信函描述悲痛与损失，曼焦内亲属的信函也描述个人生活受到的打击。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "以汤普森家属与曼焦内亲属的信函、个人代价为主。",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以联邦跟踪指控与检方求终身监禁为核心。",
+          "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss"
+        }
+      ],
+      "framing": "NPR 聚焦汤普森家属与曼焦内亲属的信函、个人代价；France 24 聚焦联邦跟踪指控与检方求终身监禁。两家都确认12月18日宣判，但“政治处决”是检方表述，不是媒体定性。"
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "日本央行加息至1.5%，创31年新高",
+      "facts": [
+        "日本央行12月18日将政策利率从1.25%上调至1.5%，以7比2的投票通过，创31年来新高。",
+        "这是日本央行今年第三次加息（6月、9月、12月），为1989年以来首次一年内加息三次。",
+        "日本11月整体通胀从2.3%升至2.5%，剔除生鲜食品和能源的“核心核心”通胀保持在2.2%；央行称需防范通胀超预期风险。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "补充通胀分项（整体2.5%、核心核心2.2%）与市场解读。",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        },
+        {
+          "name": "Xinhua",
+          "lean": "官媒",
+          "angle": "官方通讯社报道利率、7比2投票与1989年以来首次一年三次加息。",
+          "url": "http://english.news.cn/20261218/397af2313e504bae8b939b184e3bb9b0/c.html"
+        }
+      ],
+      "framing": "新华社作为官方通讯社提供利率、投票与历史对比，CNBC 补充通胀分项与市场解读；两家都确认1.5%与31年高位，但 CNBC 标题中的“核心通胀”与“核心核心”2.2%口径需区分。"
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "欧盟重罚TikTok 19.1亿欧元，指其成瘾设计危害用户",
+      "facts": [
+        "欧盟委员会12月17日对TikTok处以19.1亿欧元（约20.4亿美元）纪录罚款，指其未能充分评估“成瘾性设计”对用户身心健康的危害，尤其是未成年人。",
+        "欧委会点名无限滚动、自动播放和高度个性化推荐等功能，要求TikTok整改；欧盟副主席维尔库宁称该应用“像老虎机”。",
+        "TikTok拒绝该决定并表示将上诉，认为欧盟认定缺乏依据。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "以纪录罚款与要求移除无限滚动、自动播放为主。",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出欧委会“忽视成瘾性设计危害”的指控。",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "name": "China Daily",
+          "lean": "官媒",
+          "angle": "呈现TikTok拒绝罚款并誓言上诉的回应。",
+          "url": "https://global.chinadaily.com.cn/a/202612/17/WS6b23ef76e4b03ebf851a2f3b.html"
+        }
+      ],
+      "framing": "NPR 与 CNBC 均引述欧委会对成瘾设计的指控，China Daily 突出 TikTok 的否认与上诉计划；罚款金额有19.1亿欧元与约20亿美元两种表述（汇率），并非事实冲突。"
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美光营收暴增366%，股价盘后仍跌近9%",
+      "facts": [
+        "美光2027财年第一财季营收636.13亿美元，同比增长约366%，GAAP净利润472.11亿美元，同比增长800%，摊薄后每股收益41.19美元。",
+        "公司预计第二财季营收约680亿美元，高于分析师平均预期，但部分机构原本预期超过700亿美元。",
+        "财报公布后美光盘后股价一度跌近9%；CNBC 称营收超四倍仍下跌，MarketWatch 称市场担心内存周期见顶。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "以“营收超四倍、股价仍跌”为核心。",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "强调财报未能平息内存繁荣见顶的担忧。",
+          "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046"
+        },
+        {
+          "name": "央视财经（新浪转载）",
+          "lean": "官媒",
+          "angle": "补充净利润、每股收益与机构预期差距。",
+          "url": "https://finance.sina.cn/2026-12-18/detail-inkeqkae5894506.d.html?vt=4"
+        }
+      ],
+      "framing": "CNBC 强调“营收超四倍、股价仍跌”，MarketWatch 把焦点放在内存周期见顶担忧，央视财经补充净利润与机构预期差距；三家都确认财报强劲与股价回落并存。"
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "Poundland 被出售给布莱克本地产投资者，保住约一万个岗位",
+      "facts": [
+        "Poundland 被出售给鲜为人知的布莱克本地产投资者 Salim Patel，后者是 Adhan 地产集团联合创始人。",
+        "交易涵盖 Poundland 在英国和爱尔兰的600家门店，预计在圣诞节前保住超过1万个工作岗位。",
+        "BBC 报道佩斯利的 Poundland 员工得知零售商获救后的反应；Guardian 强调买家身份与1万岗位。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "侧重门店员工得知公司获救后的反应。",
+          "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调买家身份、600家门店与约1万岗位。",
+          "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs"
+        }
+      ],
+      "framing": "Guardian 把交易写成“不知名地产投资者接手、保住1万岗位”，BBC 侧重门店员工反应；两家都确认出售与约600家门店，但对交易条款与买家背景的细节有限。"
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利一周内第二位高层出走：赛道工程主管托尼纳利离职",
+      "facts": [
+        "法拉利12月18日宣布，长期担任赛道工程主管的马特奥·托尼纳利（Matteo Togninalli）离职，成为一周内第二位高层出走。",
+        "领队弗雷德·瓦塞尔已于12月14日以个人原因辞职，CEO 贝内代托·维尼亚暂代领队，永久继任者尚未确定。",
+        "The Race 与 ESPN 称，外界猜测托尼纳利离职可能与汉密尔顿的摩擦有关，但报道未获法拉利证实。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "确认托尼纳利离职并回顾其长期职位。",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "以“一周内第二位高层离职”串联瓦塞尔辞职。",
+          "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "官方确认赛道工程主管离职。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "将离职与汉密尔顿摩擦的猜测并列。",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+        }
+      ],
+      "framing": "Motorsport、ESPN 与 Formula1.com 确认离职事实与瓦塞尔辞职背景，The Race 把事件与汉密尔顿摩擦传闻并列；关于“摩擦”目前是猜测，不能当作已证实原因。"
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "瓦塞尔首度发声“这是特权”，维尼亚称法拉利选帅不迷信大牌",
+      "facts": [
+        "瓦塞尔在离任后首次公开发声，称在法拉利的时光是“特权”，并向 Tifosi 致意。",
+        "法拉利CEO兼临时领队维尼亚表示，新领队不必是“大牌”，球队需要领导力、谦逊以及让汉密尔顿与勒克莱尔和谐相处的能力。",
+        "维尼亚称已收到大量接任意向，但不会对霍纳等传闻置评；选帅仍在进行。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "记录瓦塞尔向法拉利车迷的首次公开表态。",
+          "url": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "官方引述瓦塞尔“这是特权”的表态。",
+          "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6"
+        },
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "报道维尼亚的选帅标准与对霍纳传闻的回避。",
+          "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+        }
+      ],
+      "framing": "Motorsport 与 Formula1.com 记录瓦塞尔本人的表态，ESPN 报道维尼亚的选帅标准；三家共同指向“不迷信大牌、强调团队和谐”，但霍纳是否在候选人名单上仍无官方确认。"
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "法拉利确认2027赛车命名 SF-27，2月17日发布",
+      "facts": [
+        "法拉利CEO兼临时领队维尼亚确认，2027年赛车将命名为 SF-27，并于2月17日在马拉内罗发布；车队也将参加米兰的 F1 Live 活动。",
+        "维尼亚称，车队目前运转良好，他担任临时领队的一部分职责是管理交接，避免每次重启。",
+        "维尼亚还表示，汉密尔顿与勒克莱尔的关系需要“和谐”，但两位车手都重要。"
+      ],
+      "sources": [
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "官方确认 SF-27 名称、2月17日发布日期与维尼亚讲话。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "从瓦塞尔离职后的首次媒体活动解读法拉利规划。",
+          "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "直播博客跟进法拉利发布日与2027赛季动态。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        }
+      ],
+      "framing": "Formula1.com 提供一手确认，The Race 与 Sky Sports 补充发布会背景；三家都确认 SF-27 与2月17日发布日期，但对“和谐”的具体安排没有更多细节。"
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "美国司法部不再把凯迪拉克F1股东旗下三家保险公司列为调查对象",
+      "facts": [
+        "美国司法部将不再把凯迪拉克F1大股东马克·沃尔特旗下 Group 1001 拥有的三家印第安纳州保险公司列为联邦欺诈调查对象；纽约南区联邦检察官发出不起诉意向书。",
+        "Indianapolis Star 称，针对这些公司的联邦调查虽不再推进，但美国证券交易委员会（SEC）的平行调查仍在进行。",
+        "Motorsport 与 The Race 称，沃尔特是凯迪拉克F1车队大股东，此前调查曾涉及保险公司间潜在欺诈的集体诉讼。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道凯迪拉克股东公司从刑事调查中被排除。",
+          "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "确认美国司法部结束对沃尔特旗下保险公司的调查。",
+          "url": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/"
+        },
+        {
+          "name": "Indianapolis Star",
+          "lean": "中",
+          "angle": "提醒 SEC 平行调查仍未结束，避免“完全清白”的误读。",
+          "url": "https://www.indystar.com/story/sports/motor/2026/12/16/twg-global-doj-fraud-investigation-results-awaits-sec-mark-walter-dan-towriss/93262717007/"
+        }
+      ],
+      "framing": "Motorsport 与 The Race 强调“刑事调查结束/被澄清”，Indianapolis Star 提醒 SEC 调查仍未完结；三家都确认 DOJ 不再针对三家保险公司，但“完全清白”的说法并不完整。"
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "Anthropic让Claude生成数万条生物学猜想，悬赏1亿美元请科学家验证",
+      "facts": [
+        "Anthropic称，Claude AI代理在生物学领域生成了“数万条”潜在发现或“猜想”，需要人类科学家在真实世界验证。",
+        "Anthropic推出新项目，最多提供1亿美元，资助科学家追查Claude生成的生物学猜想。",
+        "Wired指出，并非所有人都乐见AI系统设定研究优先方向；MIT Technology Review亦把这一项目列入当日AI观察。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "以“数万条生物学发现”与请科学家验证为主。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "补充最多1亿美元资助，以及科学界对AI设定研究议程的保留。",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        },
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "在当日AI观察中收录该项目。",
+          "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+        }
+      ],
+      "framing": "The Verge 与 Wired 确认“数万条猜想+1亿美元”项目，MIT TR 从行业观察角度补充；Wired 同时呈现科学界对AI设定研究议程的保留，乐观叙事与质疑并存。"
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Mistral发布两款开放权重模型，以性价比挑战中国开源AI",
+      "facts": [
+        "法国AI初创公司Mistral发布两款更小、能力较强的开放权重模型，瞄准中国在开放AI领域的主导地位。",
+        "Wired称，这两款模型能力不及中国最强模型，但Mistral认为价格优势可以弥补。",
+        "TechCrunch称，Mistral称新模型在性能与效率上可与竞争对手匹敌，并把目标设为引领AI前沿。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "以“挑战中国开放AI主导地位”为框架。",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "强调“能力不及但更便宜”的价格点。",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        }
+      ],
+      "framing": "TechCrunch 把发布写成对中国开放模型主导地位的挑战，Wired 强调“能力不及但更便宜”；两家都确认两款开放权重模型，但对“能否超越中国模型”的判断不同，需以实际基准为准。"
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "谷歌支付10亿美元和解FTC指控，允许学校关闭AI模式",
+      "facts": [
+        "谷歌同意支付10亿美元，并允许家长和学校使用不带AI模式的在线搜索引擎，以和解美国联邦贸易委员会的指控。",
+        "谷歌表示，即使学校禁止AI，也将允许其使用搜索引擎，这与其11月宣布的政策相比是重大逆转。",
+        "The Verge报道，谷歌在与FTC的和解中放弃了要求学校允许AI摘要才能使用搜索的计划。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以10亿美元和解与学校可关闭AI模式为核心。",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "解释政策逆转：放弃要求学校允许AI摘要才能用搜索。",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "从和解金额与学校选择权报道。",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出谷歌被指强迫学生使用AI的批评。",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+        }
+      ],
+      "framing": "BBC、SCMP 与 Guardian 确认10亿美元和解与学校可关闭AI模式，The Verge 解释政策逆转的细节；Guardian 更突出“谷歌被指强迫学生使用AI”的批评，事实核心一致。"
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "AI数据中心扩张撞上气候账：Meta路易斯安那项目与甲烷排放",
+      "facts": [
+        "Meta计划在路易斯安那州农村建设大型AI数据中心，当地公用事业公司 Entergy 拟新建七座燃气发电厂为其供电。",
+        "The Verge称，该项目成为国会新许可法面临的测试，并可能让附近居民承担更高电费。",
+        "MIT Technology Review警告，在争夺AI算力的竞赛中，部分大型科技公司依赖的一类发动机可能显著增加甲烷排放。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "从地方电费与国会新许可法切入。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        },
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "从数据中心发动机的甲烷排放切入。",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+        }
+      ],
+      "framing": "The Verge 从地方电费与许可法切入，MIT Technology Review 从甲烷排放切入；两家都指向AI数据中心的能源与环境成本，但关注点分别是监管与气候。"
+    }
+  ]
+}
