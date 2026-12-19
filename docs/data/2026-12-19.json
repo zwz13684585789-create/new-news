@@ -1,0 +1,894 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:39:47+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美国国会推翻特朗普对爱泼斯坦文件法案的否决",
+      "facts": [
+        "美国国会以压倒性票数推翻特朗普对《爱泼斯坦文件透明度法案II》的否决，该法案现已生效。",
+        "France 24称共和党人加入民主党阵营，构成对特朗普的“羞辱性斥责”；特朗普称否决在共和党议员中“受欢迎”。",
+        "DeSantis表态支持国会推翻否决，称佛罗里达州多年前已公布棕榈滩相关爱泼斯坦记录。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以直播博客记录特朗普称否决“受欢迎”及议员致电感谢。",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "追问国会推翻否决后爱泼斯坦文件将如何处理。",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "聚焦DeSantis就特朗普否决表态后遭批评。",
+          "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "称国会推翻否决是对特朗普的“羞辱性斥责”。",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+        }
+      ],
+      "framing": "左翼与中间来源强调跨党推翻否决对特朗普的打击，右翼来源则聚焦DeSantis表态及特朗普所称的议员支持。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+          "summary": "This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
+          "summary": "Ron DeSantis backs Congress' veto override of the Epstein Files Transparency Act II, saying Florida released the Epstein records from Palm Beach years ago.",
+          "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+          "summary": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to pass into law at midnight, saying it was \"UNCONSTITUTIONAL.\"",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
+        }
+      ],
+      "_score": 69.71
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "法国预算通过但财政危机阴影未散，圣诞前抗议再起",
+      "facts": [
+        "Politico报道法国通过2027年预算，但称财政困境只得到喘息，直到总统选举。",
+        "Channel NewsAsia称法国在圣诞购物高峰之际出现新一轮抗议，不满情绪指向明年替换马克龙的选举。",
+        "The Guardian报道英国圣诞前最后一个“恐慌周末”消费预计达创纪录36亿英镑，同比增长4%。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "报道法国圣诞购物季出现新一轮抗议，指向明年选举。",
+          "url": "https://www.channelnewsasia.com/world/france-protests-christmas-shopping-yellow-vests-movement-students-6726766"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦英国圣诞前“恐慌周末”消费预计创36亿英镑纪录。",
+          "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "称法国通过2027年预算，但财政危机阴影仅推迟到总统选举。",
+          "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "介绍法国尚蒂伊城堡等圣诞文化演出与展览。",
+          "url": "https://www.france24.com/en/tv-shows/arts24/20261218-a-very-cultural-christmas"
+        }
+      ],
+      "framing": "Politico聚焦预算与选举后的财政风险，Channel NewsAsia聚焦抗议与选举，Guardian则转向英国消费数据，角度分散。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "France faces fresh protests amid Christmas shopping rush",
+          "summary": "France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron.",
+          "url": "https://www.channelnewsasia.com/world/france-protests-christmas-shopping-yellow-vests-movement-students-6726766"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+          "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Traffic on UK roads expected to peak on Friday as Christmas getaway begins Britons are expected to splash out a record £3.6bn over the final “panic weekend” before Christmas, as fashion retailers slash prices to reel in last-minute shoppers. The amount spent in UK stores is forecast to be 4% higher than the final festive shopping weekend of 2025, with nearly 37 million shoppers hitting the high street, ",
+          "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "France passes 2027 budget, but specter of financial crisis remains",
+          "summary": "France's fiscal woes will get a reprieve, but only until the presidential election.",
+          "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "A very cultural Christmas",
+          "summary": "As the end of the year approaches, a rich selection of performances, exhibitions and outings are bringing magic and light to the holiday season. France's Château de Chantilly has put horses and riders centre stage in an enchanting show that transports the audience to the mysterious land of \"The Forgotten Christmas\". FRANCE 24's reporters go behind the scenes to get a closer look at the dressage, vaulting and stunning visual effects in this equestrian performance.",
+          "url": "https://www.france24.com/en/tv-shows/arts24/20261218-a-very-cultural-christmas"
+        }
+      ],
+      "_score": 63.9
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "以色列新政府面临民主期待、巴勒斯坦拘留与叙安全协议",
+      "facts": [
+        "The Guardian报道60岁巴勒斯坦女性Amal Rifi患晚期癌症，因携带耳机被以色列拘留两个月且未获治疗。",
+        "Deutsche Welle称以色列与叙利亚安全协议需求高但细节仍不清楚，本周以军杀害联合国维和人员凸显其必要性。",
+        "The Jerusalem Post评论称以色列民主已发声，应给新政府机会，并追问公众代表应有行为。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "评论称以色列民主已发声，应给新政府机会。",
+          "url": "https://www.jpost.com/opinion/article-918509"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道患晚期癌症的巴勒斯坦女性因携带耳机被以色列拘留两月。",
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "称以叙安全协议需求高但细节仍不清楚。",
+          "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "framing": "右翼评论呼吁给新政府机会，左翼聚焦巴勒斯坦拘留个案，中间来源关注以叙安全协议细节不明，叙事差异明显。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Israel's democracy has spoken - now give the new government a chance - opinion",
+          "summary": "Our children and grandchildren watch these exchanges. What are they supposed to learn about the behavior expected of a public representative?",
+          "url": "https://www.jpost.com/opinion/article-918509"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+          "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told he",
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "Israel-Syria security deal in high demand, but details still unclear",
+          "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+          "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "_score": 58.52
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "路易吉·曼吉奥内因杀害医保CEO被判35年监禁",
+      "facts": [
+        "美国法院周五判处Luigi Mangione 35年监禁，罪名涉及2024年杀害UnitedHealthcare CEO Brian Thompson。",
+        "The Guardian称Mangione在庭上道歉，Thompson家人陈述其死亡影响，案件终结两年风波。",
+        "Al Jazeera称此案引发对美国医疗行业公众愤怒的更广泛辩论。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以庭审细节和道歉收束两年风波。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "简明报道法院判处35年监禁。",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调案件引发对美国医保行业公众愤怒的辩论。",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss"
+        }
+      ],
+      "framing": "三家来源均报道35年刑期，Guardian补充庭上道歉与家属陈述，Al Jazeera强调医保行业公众愤怒，角度接近但侧重点不同。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+          "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga. Mangione, who on 14 August pleaded guilty to two stalking charges in the 2024 death of UnitedHealthcare CEO Brian Thompson, would hear his fate in the federal case against him. Prosecutors asked Judge Margaret Garnett for a li",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "summary": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss"
+        }
+      ],
+      "_score": 53.24
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "Anthropic股价大涨，市值首次突破2万亿美元",
+      "facts": [
+        "CNBC报道Anthropic股价上涨12%，首次收于2万亿美元市值上方。",
+        "MarketWatch称仅七家其他美国公司曾达到该市值门槛。",
+        "CNBC称Anthropic于11月完成创纪录IPO，但纳斯达克上市后交易开局不稳。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "强调仅七家美国公司曾达到2万亿美元市值门槛。",
+          "url": "WP-MKTW-0005396418"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道股价涨12%首破2万亿美元，并提IPO后开局不稳。",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        }
+      ],
+      "framing": "两家来源均聚焦市值突破，CNBC补充IPO与交易开局，MarketWatch强调历史对比，角度接近。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+          "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+          "url": "WP-MKTW-0005396418"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        }
+      ],
+      "_score": 37.09
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "日本央行再次加息，核心通胀升至一年高位",
+      "facts": [
+        "BBC报道日本央行今年第三次加息，为1989年以来最多加息年份。",
+        "CNBC称日本利率升至31年新高，核心通胀升至一年最高。",
+        "CNBC称整体通胀从2.3%升至2.5%，剔除生鲜食品和能源的“核心核心”通胀稳定在2.2%。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称日本央行今年第三次加息，为1989年以来最多。",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称利率升至31年新高，核心通胀升至一年最高。",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        }
+      ],
+      "framing": "BBC侧重加息次数与历史对比，CNBC侧重利率水平与通胀数据，角度接近但数据侧重不同。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        }
+      ],
+      "_score": 34.59
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "MarketWatch读者担忧失控AI代理清空银行账户",
+      "facts": [
+        "MarketWatch以读者提问形式报道：失控AI代理是否可能清空银行账户和毕生储蓄。",
+        "提问者称其担忧的是银行等机构遭网络攻击，而非个人被骗。",
+        "报道未提供具体案例、数据或机构回应，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以读者提问形式呈现对AI代理攻击银行的担忧。",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "framing": "单一来源，以读者提问形式呈现担忧，未提供具体案例或数据。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "_score": 27.14
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "泡泡玛特Twinkle Twinkle入选2027春晚官方吉祥物",
+      "facts": [
+        "South China Morning Post报道泡泡玛特旗下Twinkle Twinkle入选2027年春节联欢晚会三个官方吉祥物之一。",
+        "报道称春晚是年度综艺盛事，提供类似美国超级碗的全国性营销平台。",
+        "报道以“明星诞生？”设问，称其追赶Labubu的成功，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称Twinkle Twinkle入选春晚吉祥物，追赶Labubu成功。",
+          "url": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role"
+        }
+      ],
+      "framing": "单一来源，以商业营销视角报道吉祥物入选，未提供销售或合作细节。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+          "summary": "Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’s growing ability to develop home-grown intellectual property (IP), although an analyst said it would take much more for the character to replicate Labubu’s blockbuster success. State broadcaster...",
+          "url": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role"
+        }
+      ],
+      "_score": 27.06
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利2026赛季升级被指“不必要”，或影响2027",
+      "facts": [
+        "Motorsport.com称法拉利2026赛季引入五项主要升级，前领队Vasseur认为最后一项或许可以不做。",
+        "报道称升级包括四项底盘侧更新及蒙扎套件。",
+        "Sky Sports称法拉利在Vasseur离职数日后裁撤一名长期高级人物，未提供姓名。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称Vasseur认为法拉利最后一项升级“不必要”且或影响2027。",
+          "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "称法拉利在Vasseur离职数日后裁撤长期高级人物。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "报道法拉利公布2027赛车发布日期与名称。",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        }
+      ],
+      "framing": "Motorsport.com聚焦升级技术评估，Sky Sports聚焦人事变动，Formula1.com聚焦2027赛车发布，角度分散。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+          "summary": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team principal Fred Vasseur. There were four updates on the chassis side, plus the Monza package, which – aside from its low-drag specification – was predominantly focused on the turbo and power unit (Ferrari’s second ADUO ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Ferrari axe long-time senior figure days after Vasseur exit",
+          "summary": "",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Ferrari reveal launch date and name of 2027 challenger",
+          "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk"
+        }
+      ],
+      "_score": 57.71
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "法拉利赛道工程主管离职，汉密尔顿摩擦传闻升温",
+      "facts": [
+        "The Race称法拉利长期赛道工程主管Matteo Togninalli周五宣布离职，冬季人事动荡持续。",
+        "ESPN称Vasseur辞职引发两个问题：为何此时离开，以及法拉利是否转向Christian Horner。",
+        "Formula1.com刊出Eddie Irvine谈法拉利、勒克莱尔对汉密尔顿及安东内利的专访。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称Togninalli离职，冬季动荡持续，并提汉密尔顿摩擦传闻。",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+        },
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "追问Vasseur为何辞职，以及Horner是否接任。",
+          "url": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "刊出Eddie Irvine谈法拉利、勒克莱尔对汉密尔顿及安东内利。",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "framing": "The Race聚焦Togninalli离职与汉密尔顿摩擦传闻，ESPN聚焦Vasseur辞职原因与继任者，Formula1.com为人物专访，角度分散。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
+          "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+        },
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+          "summary": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
+          "url": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+          "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "_score": 56.98
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "法拉利新领队标准曝光：要和谐谦逊，Horner未必合适",
+      "facts": [
+        "BBC称法拉利CEO Benedetto Vigna阐述下一任领队应具备“自信的谦逊”等品质。",
+        "ESPN称法拉利CEO未暗示Vasseur继任者人选，并问是否排除Christian Horner。",
+        "Motorsport.com称Martin Brundle认为Horner不会接“毒酒杯”般的法拉利领队职位，并称其发消息未获回复。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "称法拉利CEO未暗示继任者，并问是否排除Horner。",
+          "url": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称Brundle认为Horner不会接“毒酒杯”职位。",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称法拉利CEO提出新领队需有“自信的谦逊”。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "BBC聚焦CEO提出的品质标准，ESPN聚焦继任者悬念，Motorsport.com聚焦Horner是否接任，角度接近但侧重不同。",
+      "items": [
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+          "summary": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+          "url": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role",
+          "summary": "Martin Brundle did not wait long to test the waters after Fred Vasseur’s shock resignation from Ferrari on 14 December. Speaking on Sky Sports News, the former Formula 1 driver revealed he immediately messaged free agent Christian Horner - and got silence back. \"I WhatsApped him today to say 'go for it' with an appropriate emoji, which blue-ticked immediately, and didn't get a reply to ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Ferrari want 'confident humility' from new team boss",
+          "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.71
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "法拉利一周内第二位高层离职：赛道工程主管被解职",
+      "facts": [
+        "ESPN称法拉利赛道工程主管Matteo Togninalli离职，为本周继Vasseur辞职后第二次重大人事变动。",
+        "Motorsport.com称Togninalli在法拉利工作数十年，是车队关键人物。",
+        "BBC称法拉利解雇Togninalli的赛道工程主管职务。"
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "lean": "中",
+          "angle": "称Togninalli离职是一周内第二次重大人事变动。",
+          "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "称Togninalli在法拉利工作数十年，是关键工程师。",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称法拉利解雇赛道工程主管Togninalli。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "三家来源均报道Togninalli离职，ESPN强调一周内第二人，Motorsport.com强调其数十年资历，BBC用“解雇”措辞，角度接近。",
+      "items": [
+        {
+          "outlet": "ESPN",
+          "lean": "中",
+          "title": "Ferrari rocked by second senior departure in a week as Togninalli leaves",
+          "summary": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
+          "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+          "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Ferrari fire head of track engineering Togninalli",
+          "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.02
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "Anthropic英国员工人均薪酬120万英镑，并悬赏1亿美元验证生物发现",
+      "facts": [
+        "The Guardian称Anthropic 2025年在英国103名员工身上支出1.208亿英镑，人均薪酬120万英镑。",
+        "BBC称Anthropic公布数百项潜在生物AI发现，并向科学家提供最高1亿美元资助以验证。",
+        "The Verge称Claude AI代理生成“数万项”潜在生物发现，公司需人类科学家在现实世界测试其“猜想”。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称Anthropic英国员工人均薪酬120万英镑，近乎翻倍。",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称Anthropic公布数百项潜在生物AI发现，并提供最高1亿美元资助。",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称Claude生成数万项生物“发现”，需科学家验证。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "称Anthropic想解决生物学问题，但需要科学家帮助。",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ],
+      "framing": "Guardian聚焦薪酬数据，BBC与The Verge聚焦生物发现与资助，Wired标题呼应但无摘要，角度分散。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "outlet": "Wired",
+          "lean": "中左",
+          "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+          "summary": "",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ],
+      "_score": 61.72
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Nvidia要求云服务商监管客户，Lutnick在参议院听证会遭追问",
+      "facts": [
+        "CNBC称文件显示Nvidia要求云服务商报告已知或疑似违反出口管制的行为。",
+        "NPR称商务部长Lutnick在参议院银行委员会听证会上为其对Nvidia的处理方式辩护，并面临关于其与Nvidia关系及芯片规避出口管制的质询。",
+        "BBC称Lutnick拒绝为Nvidia芯片走私担责，面临辞职呼声，并称参议员引用“假新闻”。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "称文件显示Nvidia要求云服务商报告出口管制违规。",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "称Lutnick在参议院银行委员会听证会上为其Nvidia处理方式辩护。",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称Lutnick拒绝为芯片走私担责，面临辞职呼声。",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称Lutnick为黄仁勋辩护，称不知其如何危及国家安全。",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+        }
+      ],
+      "framing": "CNBC聚焦Nvidia文件要求，NPR与BBC聚焦Lutnick听证会交锋，TechCrunch聚焦Lutnick为黄仁勋辩护，角度分散。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+          "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+          "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+        }
+      ],
+      "_score": 61.53
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "中国用AI打击诈骗与深度伪造，Lutnick拟要求芯片“变砖”",
+      "facts": [
+        "South China Morning Post称中国动员移动运营商和互联网巨头，用AI打击网络诈骗和深度伪造。",
+        "TechCrunch称Lutnick表示将要求芯片制造商在出口管制芯片中加入软件，使其在禁运地点无法使用。",
+        "Wired称Mistral认为其新开放权重AI模型足够便宜，可超越中国模型，未提供摘要细节。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "称中国动员运营商与互联网巨头用AI打击诈骗和深度伪造。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+        },
+        {
+          "name": "Wired",
+          "lean": "中左",
+          "angle": "称Mistral认为新开放权重模型足够便宜，可超越中国模型。",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "称Lutnick将要求芯片加入软件，使走私芯片“变砖”。",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "name": "MIT Technology Review",
+          "lean": "中",
+          "angle": "以10张图表回顾2026年AI变化，并提中国稀土。",
+          "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+        }
+      ],
+      "framing": "SCMP聚焦中国反诈AI，TechCrunch聚焦Lutnick芯片“变砖”要求，Wired聚焦Mistral模型，MIT Technology Review为年度图表综述，角度分散。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+          "summary": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very technology that has fuelled the crisis. The Ministry of Industry and Information Technology (MIIT) on Thursday urged industry to accelerate its use of AI to choke off fraudulent communication channels at the source, according to a statement posted on the ministry’s website. Alongside the AI push, the ministry ordered firms...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech"
+        },
+        {
+          "outlet": "Wired",
+          "lean": "中左",
+          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+          "summary": "",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "outlet": "MIT Technology Review",
+          "lean": "中",
+          "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
+          "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+        }
+      ],
+      "_score": 60.47
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "亚马逊测试可爬台阶送货机器人，与沃尔玛竞速配送",
+      "facts": [
+        "Fox News称亚马逊在得克萨斯州奥斯汀测试四足送货机器人，可爬台阶和驶上车道。",
+        "Fox News称顾客可选择退出，隐私问题仍然存在。",
+        "BBC称亚马逊与沃尔玛投入数十亿美元加速配送，并问谁将胜出。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "称亚马逊在奥斯汀测试可爬台阶的四足送货机器人，隐私问题仍存。",
+          "url": "https://www.foxnews.com/tech/amazon-tests-delivery-robots-climb-front-steps"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "称亚马逊与沃尔玛投入数十亿美元竞速配送，问谁将胜出。",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "Fox News聚焦机器人测试与隐私退出选项，BBC聚焦两家零售巨头配送竞赛，角度接近但侧重不同。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Amazon tests delivery robots that climb your front steps",
+          "summary": "Amazon's four-legged delivery robots in Austin, Texas, climb steps and roll up driveways, but customers can opt out and privacy questions remain.",
+          "url": "https://www.foxnews.com/tech/amazon-tests-delivery-robots-climb-front-steps"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Amazon versus Walmart – the race for faster delivery",
+          "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 42.64
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 334,
+    "clusters": 243,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.6
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E3, E4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今天四条线都指向同一件事：权力与规则正在被重新校准。美国国会推翻总统否决，法国预算与抗议并行，F1法拉利高层接连出走，AI公司一边扩张一边面对监管与伦理追问。各方都在追问：谁有权决定下一步，以及代价由谁承担。",
+  "takeaways": [
+    "国会推翻否决显示立法机构在特定议题上仍能形成跨党多数，但后续执行与文件公开节奏才是真正考验。",
+    "法国预算通过只是把财政压力推迟到总统选举之后，街头不满与选举周期正在相互放大。",
+    "法拉利一周内两位高层离开，说明问题不止于个人去留，而是团队治理与继任安排的系统性压力。",
+    "AI企业估值与科研承诺同步膨胀，但监管听证与出口管制追问表明，扩张速度已快过规则共识。"
+  ]
+}
