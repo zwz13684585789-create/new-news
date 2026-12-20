@@ -1,0 +1,777 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T04:28:25+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美国国会推翻特朗普否决，卢特尼克就英伟达受质询",
+      "facts": [
+        "美国国会推翻总统特朗普对《爱泼斯坦文件透明法案》的否决，该法案现已生效。",
+        "特朗普此前指责国会存在“爱泼斯坦式紧张”，NPR报道称国会随后完成推翻。",
+        "商务部长霍华德·卢特尼克就英伟达问题在听证会上受到严厉质询。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "批评特朗普政府英伟达举措“裙带”并称其拖累股价。",
+          "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "以国会推翻否决与卢特尼克听证会为本周政治主线。",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+        },
+        {
+          "name": "Deutsche Welle",
+          "lean": "中",
+          "angle": "追问国会推翻否决后爱泼斯坦文件将如何推进。",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出特朗普与越南达成贸易协议及2027年价格影响。",
+          "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027"
+        }
+      ],
+      "framing": "右翼来源聚焦英伟达股价与“裙带资本主义”批评，中左与中间来源侧重国会否决与听证会程序，角度差异明显。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+          "summary": "Some might point to the Nvidia scandal to make a case that capitalism has failed, but step back and you realize that our system, when left alone, does just fine.",
+          "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+          "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "lean": "中",
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump scores deal with fifth-largest US trade partner to stop sharp price spikes in 2027",
+          "summary": "Donald Trump and Tô Lâm announced a trade deal at the G20 summit, and the White House says Vietnam will eliminate tariffs on most U.S. exports.",
+          "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027"
+        }
+      ],
+      "_score": 69.53
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "以色列反政府抗议转暴力，二十九名警察受伤",
+      "facts": [
+        "以色列反政府抗议在特拉维夫等地转为暴力，二十九名警察受伤。",
+        "警方逮捕二十多名骚乱者，抗议者封锁公路与铁路并投掷石块、燃放烟火。",
+        "前总理内塔尼亚胡在特拉维夫向数千名反政府抗议者发表讲话。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "以二十九名警察受伤为标题重点，详述逮捕与封锁行为。",
+          "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出反政府抗议爆发，并提及内塔尼亚胡向抗议者讲话。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦警察受伤与抗议转暴力，提及内塔尼亚胡号召。",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调二十九名警察受伤，并引艾森科特呼吁冷静。",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+        }
+      ],
+      "framing": "四家来源均以警察受伤与暴力冲突为核心，角度接近；左翼来源额外提及艾森科特呼吁冷静。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
+          "summary": "Police arrested more than 20 rioters, while protesters blocked highways and rail lines, threw rocks, fired pyrotechnics, set fires and burned tyres.",
+          "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Anti-govt protests erupt in Israel",
+          "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+        }
+      ],
+      "_score": 63.62
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "法国生活成本抗议遭警方催泪瓦斯与禁令压制",
+      "facts": [
+        "法国多地反政府抗议中，警方发射催泪瓦斯并逮捕数百人。",
+        "当局在抗议前部署警力并实施限制，巴黎计划游行被禁止。",
+        "法国通过2027年预算，但报道称财政危机阴影仍在。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以警方发射催泪瓦斯和逮捕数百人为核心画面。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "侧重抗议前警力部署与限制措施，并引入专家访谈。",
+          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调警方与法院对节前抗议的压制及巴黎游行禁令。",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "name": "Politico",
+          "lean": "中",
+          "angle": "转向法国2027年预算通过，但指出财政危机阴影未消。",
+          "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "framing": "三家来源聚焦警方镇压与抗议限制，角度接近；Politico单独转向预算与财政危机，叙事重点不同。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Police fire tear gas as anti-government protests sweep France",
+          "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+          "summary": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
+          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas. Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 n",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "outlet": "Politico",
+          "lean": "中",
+          "title": "France passes 2027 budget, but specter of financial crisis remains",
+          "summary": "France's fiscal woes will get a reprieve, but only until the presidential election.",
+          "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "_score": 62.9
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "美国称数千索马里难民可被驱逐，卢比奥指其构成威胁",
+      "facts": [
+        "美国国务卿卢比奥发布命令，将一批索马里难民列为外交政策威胁。",
+        "该命令针对超过四千四百名索马里国民，启动驱逐程序。",
+        "国务院称缺乏永久居留身份的索马里难民可被驱逐，理由包括“持续恐怖威胁”。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "突出卢比奥称索马里难民为“威胁”并针对四千四百人。",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "侧重国务院声明中“严重不利外交后果”的措辞。",
+          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调卢比奥认定国家安全威胁并启动驱逐程序。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以数千索马里难民可能被驱逐为题，引“持续恐怖威胁”。",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "四家来源均报道驱逐令与威胁定性，角度接近；NPR突出“威胁”措辞与具体人数，BBC强调“持续恐怖威胁”。",
+      "items": [
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "US says Somali refugees without permanent residence can be deported",
+          "summary": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\"",
+          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported. The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not becom",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US says thousands of Somali refugees could be deported",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 62.76
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "市场观察： rogue AI代理能否清空银行账户引担忧",
+      "facts": [
+        "MarketWatch以读者提问形式讨论 rogue AI代理是否可能清空银行账户与毕生储蓄。",
+        "提问者明确所指为银行及其他机构遭受网络攻击的情形。",
+        "报道未提供具体案例、数据或机构回应，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以读者“夜不能寐”的提问切入AI代理与银行网络攻击风险。",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "framing": "单一来源，仅以读者担忧与提问呈现，未提供独立核实或多方回应。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "_score": 26.84
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "美银称网络安全股是“反AI交易”，几乎任何情景下可赢",
+      "facts": [
+        "美银分析师将网络安全股称为“反AI交易”，称其在几乎任何情景下可赢。",
+        "分析师称无论AI支出加速、持平还是放缓，需求都会保持。",
+        "理由是有能力的模型会留在攻击者手中。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "引美银分析师称网络安全股为“反AI交易”且需求跨情景持稳。",
+          "url": "WP-MKTW-0005396024"
+        }
+      ],
+      "framing": "单一来源，仅呈现美银分析师观点，未提供对立观点或市场数据。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+          "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+          "url": "WP-MKTW-0005396024"
+        }
+      ],
+      "_score": 26.51
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "极氪推出镶钻二十万美元MPV，限量九十九辆",
+      "facts": [
+        "吉利旗下高端电动车品牌极氪推出一款镶钻内饰的限量版MPV，售价二十万美元。",
+        "该车限量九十九辆，内饰以珠宝装饰为特色。",
+        "报道称包括地产CEO陈凯韵在内的名人关注该车。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以“最闪亮汽车”为切入点，突出镶钻内饰、限量与名人关注。",
+          "url": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan"
+        }
+      ],
+      "framing": "单一来源，以产品奢华细节与名人关注为叙事重点，未涉及市场反应或销售数据。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+          "summary": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpose vehicles, which are priced at 1,399,000 yuan (US$208,500). On sale since Thursday, the car is designed to showcase Geely Auto’s ability to compete at the very top of the global automotive market,...",
+          "url": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan"
+        }
+      ],
+      "_score": 24.59
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "美国士兵因利用机密信息在预测市场下注欺诈被定罪",
+      "facts": [
+        "美国士兵甘农·范戴克因利用机密信息在预测市场下注获利被定罪。",
+        "他面临一项电信欺诈指控，最高可判二十年联邦监禁。",
+        "报道称其利用机密信息从预测市场平台下注中获利。"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "以士兵因马杜罗突袭相关下注欺诈被定罪为标题重点。",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+        }
+      ],
+      "framing": "单一来源，以案件事实与量刑信息为主，未提供辩方回应或平台声明。",
+      "items": [
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+          "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+        }
+      ],
+      "_score": 23.36
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "法拉利高层连续离职，瓦塞尔发声后托尼纳利被解职",
+      "facts": [
+        "法拉利在瓦塞尔离职数日后解雇长期高级人物马泰奥·托尼纳利。",
+        "瓦塞尔在离职后首次公开发声，称在马拉内罗的时光是“荣幸”。",
+        "托尼纳利是法拉利数十年的关键人物，此次为瓦塞尔之后第二次重大离职。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "以法拉利在瓦塞尔离职数日后解雇长期高级人物为标题。",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出瓦塞尔打破沉默并向Tifosi发信息。",
+          "url": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "报道瓦塞尔辞职后首次公开反应。",
+          "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6"
+        }
+      ],
+      "framing": "专业与一手来源聚焦瓦塞尔发声与托尼纳利离职事实，角度接近；The Race提及汉密尔顿摩擦猜测，但未提供证据。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Ferrari axe long-time senior figure days after Vasseur exit",
+          "summary": "",
+          "url": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Fred Vasseur breaks silence after Ferrari exit with message to Tifosi",
+          "summary": "Former Ferrari team principal Fred Vasseur has called his time at the Maranello outfit a privilege in his first public words on his departure since the team's official statement on Monday. The Frenchman shared a message on his LinkedIn page on Thursday morning, singling out the fans and partners for special thanks. \"As my chapter at Scuderia Ferrari comes to an end, I would like to express ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Vasseur issues first reaction after Ferrari resignation",
+          "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+          "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6"
+        }
+      ],
+      "_score": 53.59
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "安东内利伊莫拉主场庆祝F1 2026世界冠军，两万车迷欢呼",
+      "facts": [
+        "新科F1世界冠军基米·安东内利在伊莫拉主场庆祝，两万名车迷欢呼。",
+        "安东内利在恩佐与迪诺·法拉利赛道完成十二圈表演并做烧胎动作。",
+        "Formula1.com称其返回意大利参加特别主场活动并展示照片。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以两万车迷欢呼、十二圈与烧胎细节描绘伊莫拉庆祝。",
+          "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "以最佳照片集形式呈现安东内利伊莫拉主场回归。",
+          "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV"
+        }
+      ],
+      "framing": "两家来源均以主场庆祝与车迷欢呼为核心，角度接近；Motorsport.com补充十二圈与烧胎细节。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+          "summary": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport. Andrea Kimi Antonelli set Autodromo Enzo e Dino Ferrari ablaze with passion on Saturday, amidst Emilia-Romagna’s fog and mist – typical from the region in December. Two stints of six laps each, interspersed with burnouts on the main straight. This is the ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Check out the best photos from Antonelli’s Imola homecoming",
+          "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
+          "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV"
+        }
+      ],
+      "_score": 37.72
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "法拉利解雇赛道工程主管托尼纳利，系瓦塞尔后第二起离职",
+      "facts": [
+        "法拉利解雇赛道工程主管马泰奥·托尼纳利。",
+        "托尼纳利是法拉利数十年的关键人物，此次为瓦塞尔离职后第二次重大离职。",
+        "BBC称法拉利将托尼纳利从赛道工程主管职位上解职。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以法拉利解雇赛道工程主管托尼纳利为标题重点。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "强调托尼纳利是法拉利数十年关键人物及第二次重大离职。",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "两家来源均报道托尼纳利离职事实，角度接近；Motorsport.com补充其长期任职与“第二起重大离职”定位。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Ferrari fire head of track engineering Togninalli",
+          "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+          "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 36.99
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "法拉利再失领导层，托尼纳利离职伴随汉密尔顿摩擦猜测",
+      "facts": [
+        "法拉利宣布长期赛道工程主管马泰奥·托尼纳利离职。",
+        "The Race称法拉利冬季动荡持续，并提及汉密尔顿摩擦猜测。",
+        "Formula1.com刊出埃迪·欧文谈法拉利、勒克莱尔对汉密尔顿及安东内利。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "称法拉利冬季动荡持续，并提及汉密尔顿摩擦猜测。",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "以埃迪·欧文访谈谈法拉利、勒克莱尔对汉密尔顿及安东内利。",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "framing": "The Race聚焦人事动荡与摩擦猜测，Formula1.com转向人物访谈，两家叙事重点不同，均未提供摩擦猜测的证据。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Another Ferrari leader leaves amid speculation of Hamilton friction",
+          "summary": "Ferrari’s winter upheaval is continuing with the Formula 1 team announcing on Friday that its long-time head of track engineering Matteo Togninalli is to leave",
+          "url": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+          "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "_score": 33.02
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "Anthropic限制AI研究引争议，英国员工均薪120万英镑",
+      "facts": [
+        "Anthropic称其限制AI研究的做法“预计不受欢迎”，TechCrunch质疑是否在“削弱”竞争对手。",
+        "Anthropic英国员工去年平均薪酬为120万英镑，103名员工共支出1.208亿英镑。",
+        "Anthropic股价上涨12%，首次收盘市值超过2万亿美元；11月完成创纪录IPO。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "质疑Anthropic限制AI研究是出于安全还是削弱竞争对手。",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以英国员工均薪120万英镑及总支出1.208亿英镑为标题重点。",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出股价涨12%、市值首破2万亿美元及IPO背景。",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "称Anthropic邀科学家测试Claude数千项生物学“发现”并提供资助。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "framing": "四家来源分别聚焦安全争议、薪酬、市值与科研资助，叙事重点分散，角度差异明显。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "_score": 62.6
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "AI助粉丝在PC运行盗版GTA VI，分析称对销量影响有限",
+      "facts": [
+        "粉丝利用AI在官方发布前将主机独占版GTA VI运行于PC。",
+        "CNBC称分析师预计此举对未来平台销量影响有限。",
+        "The Verge称GTA VI由人制作，是巨大技术成就，AI无法替代。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道粉丝用AI让GTA VI在PC运行，并引分析师称销量影响有限。",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "以“AI当然做不出GTA VI”强调其由人制作的文化意义。",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+        }
+      ],
+      "framing": "CNBC侧重技术实现与销量影响，The Verge强调“由人制作”的文化价值，角度不同但均未提供销量数据。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+          "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Of course AI can’t make GTA VI",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+        }
+      ],
+      "_score": 41.75
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "AI展现数学能力后，香港学者思考人类思维的价值",
+      "facts": [
+        "香港学者称在AI时代，应用数学最难的不再是解方程，而是确定问题本身。",
+        "该评论出现在OpenAI发布十二项数学成果之后。",
+        "报道未提供学者姓名、机构或具体成果细节，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以香港学者观点切入，称AI时代应用数学难点在于定义问题。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds"
+        }
+      ],
+      "framing": "单一来源，以学者观点与OpenAI发布背景为主，未提供其他来源核实或完整引语。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+          "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, including a claimed proof of an extended version of the Riemann hypothesis – a 167-year-old unsolved problem about the distribution of prime numbers, widely considered one of the greatest mysteries in...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds"
+        }
+      ],
+      "_score": 27.75
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "BBC记者让AI机器人代打电话，体验后附警告",
+      "facts": [
+        "BBC记者让AI机器人代其拨打电话，并记录实际体验。",
+        "报道称AI机器人正代表人类拨打数百万通电话。",
+        "报道附有警告，但未在摘要中说明警告具体内容，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以记者让AI机器人代打电话的体验为切入，并提示存在警告。",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源，以记者亲身体验与警告为叙事重点，未提供具体案例或数据。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.37
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 257,
+    "clusters": 201,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.2
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E1, E2, E3, E4",
+    "AI 单一来源条目：A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——政治、经济、F1与AI——均呈现机构与个人在规则、权力或技术边界上的摩擦：美国国会与白宫角力、以色列与法国街头冲突、F1车队人事震荡、AI企业扩张与争议并存。各方叙事侧重不同，但都指向同一问题：谁在设定边界，以及代价由谁承担。",
+  "takeaways": [
+    "政治线中，国会否决权与街头抗议同时出现，显示制度制衡与社会动员并行，但具体因果细节有限。",
+    "F1人事变动密集，车队高层连续离职，报道多聚焦个人去留，对成绩影响的判断尚缺数据支撑。",
+    "AI线中，企业估值、薪酬与安全争议并存，报道角度分化明显，但均未给出可验证的长期结论。"
+  ]
+}
