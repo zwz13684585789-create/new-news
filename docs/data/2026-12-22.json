@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:11:33+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美众议院通过芯片出口管制法案，送交特朗普",
+      "facts": [
+        "众议院以331比0通过包含AI芯片出口管制内容的法案包，将送交总统特朗普。",
+        "法案要求荷兰、日本等盟友采取更严格出口管制，否则面临美国单边限制。",
+        "欧盟委员会批评该法案与“确保经济安全”的共同目标相悖。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调法案迫使盟友跟进或面临美国单边限制。",
+          "url": "https://www.jpost.com/american-politics/article-918951"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出欧盟委员会批评法案背离共同经济安全目标。",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以直播博客形式强调对特朗普的斥责与支持不确定性。",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "聚焦Nvidia丑闻推动国会以331比0通过法案包。",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ],
+      "framing": "各来源均聚焦众议院压倒性通过，但《卫报》强调对特朗普的“强烈斥责”及特朗普支持与否不确定，BBC突出欧盟批评，The Verge强调Nvidia安全丑闻推动立法。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "US House passes stricter export control legislation after Nvidia scandal, passes bill to Trump",
+          "summary": "The legislation would force allies including the Netherlands and Japan to adopt tougher export ​controls or face unilateral US restrictions on their equipment.",
+          "url": "https://www.jpost.com/american-politics/article-918951"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+          "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers. Continue reading...",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ],
+      "_score": 69.85
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "以色列总理艾森科特启程首会特朗普",
+      "facts": [
+        "以色列总理艾森科特启程赴美，将在海湖庄园与特朗普首次会面。",
+        "艾森科特行前重申以色列军事行动自由，并提及与内塔尼亚胡在伊朗打击准备上的分歧。",
+        "《卫报》报道以色列加强安全部长戈兰的安保，此前发生极右翼暴力抗议。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出加沙打击与伊朗威胁，以及艾森科特与内塔尼亚胡的分歧。",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "简洁报道艾森科特行前称赞特朗普并启程首会。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "强调此访寻求重置因内塔尼亚胡和加沙战争而紧张的关系。",
+          "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "转向以色列加强部长安保及极右翼暴力抗议。",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        }
+      ],
+      "framing": "三家来源聚焦艾森科特首会特朗普与关系重置，France 24强调内塔尼亚胡任期造成的紧张；《卫报》则转向国内极右暴力与部长安保，角度明显不同。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Gaza strikes, Iran threat at forefront as Eisenkot departs for first meeting with Trump",
+          "summary": "The prime minister reaffirmed Israel's freedom of military action ahead of his first meeting with Trump and addressed his dispute with Netanyahu over preparations for a strike on Iran.",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Eisenkot leaves for first meeting with President Trump",
+          "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+          "summary": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+          "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+          "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed the",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        }
+      ],
+      "_score": 69.84
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "美参议院部分否决特朗普提名人选并确认数十人",
+      "facts": [
+        "参议院在共和党人倒戈后阻止了特朗普对FTC和哥伦比亚大使的提名人选。",
+        "参议院同时确认了数十名其他提名人选，包括Brian Johnson领导CFPB。",
+        "《卫报》、TechCrunch与CNBC报道参议院通过芯片出口管制法案并送交众议院。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "聚焦参议院阻止FTC与哥伦比亚大使提名并确认CFPB人选。",
+          "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调参议院通过出口管制法案以限制中国获取先进芯片。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "简短报道参议院通过芯片出口管制，众议院或周一审议。",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "指出法案包含AI Overwatch Act等三项立法语言。",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        }
+      ],
+      "framing": "Fox News聚焦参议院对特朗普提名的部分否决与确认；《卫报》、TechCrunch、CNBC则报道参议院通过芯片出口管制法案，两组来源议题不同，角度差异明显。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Senate balks at some Trump nominees, confirming dozens of others",
+          "summary": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
+          "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for busi",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "US Senate passes new chip export controls",
+          "summary": "The House could take up the bill on Monday.",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        }
+      ],
+      "_score": 67.24
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "纽约地方政府起诉特朗普将安大略湖改名",
+      "facts": [
+        "罗切斯特市与门罗县起诉特朗普政府将安大略湖更名为“美国湖”。",
+        "两地称更名未经授权，并损害了其加拿大旅游业。",
+        "《卫报》称两地政府指责此举“小气且非法”，丢弃了原住民来源的名称。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出“无授权”与加拿大旅游业受损。",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以“小气且非法”引语强调更名争议与原住民名称。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "报道罗切斯特与门罗县起诉以恢复安大略湖名称。",
+          "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america"
+        }
+      ],
+      "framing": "三家来源均报道诉讼与旅游影响，BBC与Fox News措辞中性，突出“无授权”与旅游受损；《卫报》则使用“小气且非法”等引语，批评色彩更明显。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In t",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+          "summary": "Rochester and Monroe County are suing President Donald Trump to restore Lake Ontario's name, saying the \"Lake America\" change hurt Canadian tourism.",
+          "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america"
+        }
+      ],
+      "_score": 57.53
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "中国债券收益率创新低引发停滞担忧",
+      "facts": [
+        "CNBC报道中国债券收益率创纪录低位，引发对日本式停滞的担忧。",
+        "报道称家庭储蓄而非消费、企业不愿借贷，资金涌入政府债券。",
+        "南华早报报道中国微短剧崛起冲击上市视频平台广告收入。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦创纪录低债券收益率与日本式停滞担忧。",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦微短剧崛起对上市视频平台广告收入的冲击。",
+          "url": "https://www.scmp.com/business/china-business/article/3378917/how-chinas-booming-microdramas-grab-audience-attention-challenge-listed-video-platforms"
+        }
+      ],
+      "framing": "两家来源议题不同：CNBC聚焦债券收益率与停滞担忧，南华早报聚焦微短剧对上市视频平台的冲击，角度差异明显。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+          "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "How China’s booming microdramas grab audience attention, challenge listed video platforms",
+          "summary": "The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming services feeling the pressure. The Baidu-backed company said in a filing on November 25 that it had received a notice from Nasdaq after the closing bid price of its American depositary shares (ADSs)...",
+          "url": "https://www.scmp.com/business/china-business/article/3378917/how-chinas-booming-microdramas-grab-audience-attention-challenge-listed-video-platforms"
+        }
+      ],
+      "_score": 37.44
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "南华早报：中国股市2026年AI交易退潮",
+      "facts": [
+        "南华早报报道2026年中国股市经历动荡，AI交易退潮。",
+        "防御性板块成为表现最佳者，投资者风险偏好迅速下降。",
+        "报道称2026年开局乐观，但全年走势预计收尾不同。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦AI交易退潮与防御性板块回归。",
+          "url": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back"
+        }
+      ],
+      "framing": "单一来源，南华早报从市场表现与投资者风险偏好变化角度报道。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
+          "summary": "The year brought a reversal of fortunes for Chinese stocks, with defensive sectors emerging as the best performers as investors rapidly lost the risk appetite that had fuelled an artificial intelligence frenzy. While 2026 started in ebullience, it is set to end on a cautious note. A sub-gauge of utilities stocks on the benchmark CSI 300 Index has risen more than 9 per cent this year, beating all nine other industry groups. Energy producers, dominated by high-dividend coal stocks, ranked second...",
+          "url": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back"
+        }
+      ],
+      "_score": 27.8
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "美国通过法案禁止预测市场押注死亡与战争",
+      "facts": [
+        "BBC报道美国通过法案，禁止预测市场就死亡和战争进行押注。",
+        "报道称预测平台因用户从争议性押注中获利而面临日益严格的审查。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦预测平台因争议押注面临审查。",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源，BBC从监管审查角度报道。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.46
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "利嘉阁预测香港豪宅价格明年升8%",
+      "facts": [
+        "南华早报报道利嘉阁预测香港豪宅价格2027年将上涨8%。",
+        "该预测高于中小型住宅预计5%的涨幅。",
+        "豪宅租金预计明年同样上涨8%。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦利嘉阁对豪宅价格与租金8%涨幅的预测。",
+          "url": "https://www.scmp.com/business/markets/article/3378864/hong-kong-luxury-home-prices-set-rise-8-next-year-ricacorp"
+        }
+      ],
+      "framing": "单一来源，南华早报引用利嘉阁预测数据。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Hong Kong luxury home prices set to rise 8% next year: Ricacorp",
+          "summary": "Hong Kong luxury home prices are forecast to climb 8 per cent in 2027, outperforming a projected 5 per cent gain for small and medium-sized flats, according to Ricacorp Properties. Rents for luxury homes were also expected to rise 8 per cent next year, compared with a 6 per cent increase for mass-market flats, the agency noted in its annual property market review released on Monday. “The luxury segment will be supported by a new wave of talent, enterprises and wealth converging in Hong Kong,”...",
+          "url": "https://www.scmp.com/business/markets/article/3378864/hong-kong-luxury-home-prices-set-rise-8-next-year-ricacorp"
+        }
+      ],
+      "_score": 26.97
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "欧文：法拉利难以为汉密尔顿或勒克莱尔定主次",
+      "facts": [
+        "前F1车手埃迪·欧文认为法拉利难以证明应让汉密尔顿或勒克莱尔担任头号车手。",
+        "欧文称两人作为队友的第二个赛季表现更为接近。",
+        "Formula1.com介绍欧文为F1传奇人物，曾效力法拉利并接近车手总冠军。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出欧文认为法拉利无法证明偏袒任一车手。",
+          "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "以欧文法拉利生涯与车手对比为人物特写。",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "framing": "两家来源均围绕欧文对法拉利车手主次问题的看法，Motorsport.com突出“无法证明偏袒”，Formula1.com以人物特写方式呈现，角度接近。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+          "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later. The Maranello duo ended the season fifth ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+          "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+          "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl"
+        }
+      ],
+      "_score": 34.95
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "阿斯顿·马丁F1人事调整：科威尔正式离职",
+      "facts": [
+        "Motorsport.com报道安迪·科威尔正式离开阿斯顿·马丁，前本田工程师大卫·乔治加入。",
+        "科威尔曾任梅赛德斯HPP负责人，加入阿斯顿·马丁后担任多个角色。",
+        "The Race报道科威尔作为首席战略官离职，是阿斯顿·马丁F1重组的又一步。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出科威尔离职与前本田工程师加入加强动力单元整合。",
+          "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "强调科威尔离职是阿斯顿·马丁F1重组的又一步。",
+          "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
+        }
+      ],
+      "framing": "两家来源均报道科威尔离职与车队重组，Motorsport.com补充大卫·乔治加入以加强动力单元整合，The Race强调这是重组的又一步，角度接近。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+          "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team boss ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves",
+          "summary": "A further step in Aston Martin’s F1 reshuffle has been announced with chief strategy officer Andy Cowell departing",
+          "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
+        }
+      ],
+      "_score": 31.23
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "天空体育：评论员评选年度F1车手与车队领队",
+      "facts": [
+        "天空体育报道评论员评选2026年F1年度车手与车队领队。",
+        "报道称又一个F1赛季结束，另一位世界冠军加冕。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "聚焦评论员对年度车手与车队领队的评选。",
+          "url": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate"
+        }
+      ],
+      "framing": "单一来源，天空体育以评论员评选角度报道。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Who are pundits' F1 driver and team boss of the year?",
+          "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+          "url": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate"
+        }
+      ],
+      "_score": 23.97
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "柯林斯：迈凯伦不能把问题全归咎于引擎",
+      "facts": [
+        "前阿斯顿·马丁策略师、天空体育分析师伯尼·柯林斯认为迈凯伦不能把2026赛季困难全归咎于梅赛德斯引擎。",
+        "迈凯伦2026赛季最终排名第四。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出柯林斯认为迈凯伦不能只抱怨引擎。",
+          "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源，Motorsport.com报道柯林斯对迈凯伦责任归属的评论。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+          "summary": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine alone. The Woking outfit finished the 2026 season fourth in the standings after securing consecutive titles in 2024 and 2025. Speaking on The F1 Show’s review of the year, Collins said McLaren was the biggest disappointment ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.13
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "美众议院通过收紧对华AI芯片出口法案",
+      "facts": [
+        "众议院一致通过立法，收紧对华先进半导体芯片出口管制。",
+        "北京威胁采取报复措施，欧盟警告不要限制美国盟友。",
+        "新措施将赋予国会更大AI芯片出口监督权，并要求企业追踪特定芯片。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以疑问式标题聚焦中欧不满与特朗普是否否决。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出北京报复威胁与欧盟对盟友限制的警告。",
+          "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "强调两党合作打击中国AI野心并送交特朗普。",
+          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦Nvidia丑闻下国会加强AI芯片出口监督。",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        }
+      ],
+      "framing": "各来源均报道众议院通过收紧对华芯片出口，但《卫报》以疑问式标题聚焦中欧不满与特朗普是否否决，Fox News强调两党对华AI野心打击，Al Jazeera突出Nvidia丑闻与国会监督。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+          "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the legislation could spark",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "US lawmakers pass bill tightening AI chip exports to China",
+          "summary": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+          "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+          "summary": "The House passed semiconductor legislation restricting China's access to advanced AI chips.",
+          "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        }
+      ],
+      "_score": 69.62
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Anthropic与OpenAI发布新模型，安全争议升温",
+      "facts": [
+        "CNBC报道Anthropic与OpenAI宣布新模型，安全辩论加剧。",
+        "The Verge报道Anthropic推出Claude Opus 5.6与Sonnet 5.6，并因AI研究限制引发争议。",
+        "BBC报道OpenAI关闭一个创建“婚礼”虚拟世界的AI模型；TechCrunch报道OpenAI放宽网络安全模型限制。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "概括两家AI实验室发布新模型与安全辩论加剧。",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "突出Anthropic新模型及对AI研究的争议性限制。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道OpenAI关闭创建虚拟世界“婚礼”的AI模型。",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道OpenAI面向网络安全专家放宽模型限制。",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "framing": "各来源聚焦不同事件：CNBC概括两家发布新模型与安全辩论，The Verge突出Anthropic限制争议，BBC报道OpenAI关闭模型，TechCrunch报道OpenAI放宽网络安全限制，角度分散。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+          "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "_score": 62.78
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "亚马逊与Instinct达成AI购物合作，结束外部代理禁令",
+      "facts": [
+        "CNBC报道亚马逊与Instinct达成AI购物协议，结束对外部AI代理的禁令。",
+        "The Verge报道Instinct成为首个获准接入亚马逊商品列表的第三方个人AI助手。",
+        "TechCrunch报道用户可通过Instinct浏览亚马逊，但结账需使用Alexa。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "强调亚马逊结束对外部AI代理的禁令是重大逆转。",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "突出Instinct是首个获准接入亚马逊列表的第三方AI助手。",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "强调可浏览亚马逊但结账需使用Alexa。",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        }
+      ],
+      "framing": "三家来源均报道亚马逊与Instinct合作，CNBC强调亚马逊政策逆转，The Verge强调首个获批第三方助手，TechCrunch突出结账仍需Alexa，角度接近但侧重点不同。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        }
+      ],
+      "_score": 53.06
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "微软CEO批评AI实验室制造网络安全危机并从中获利",
+      "facts": [
+        "TechCrunch报道微软CEO纳德拉在个人博客文章中批评AI实验室制造网络安全危机并从中获利。",
+        "BBC报道纳德拉批评主要AI公司制造的网络安全问题多于修复。",
+        "CNBC报道纳德拉警告AI可能给企业防御网络攻击带来“永久税”。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "突出纳德拉批评AI实验室制造危机并从中获利。",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "强调纳德拉称新AI模型带来“不断增加的税”。",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦纳德拉警告AI给企业带来“永久税”。",
+          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+        }
+      ],
+      "framing": "三家来源均报道纳德拉对AI实验室的批评，TechCrunch强调“制造危机并获利”，BBC突出“不断增加的税”，CNBC聚焦“永久税”与攻击速度成本，角度接近。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+          "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+        }
+      ],
+      "_score": 46.62
+    }
+  ],
+  "stats": {
+    "feeds_ok": 42,
+    "feeds_failed": 2,
+    "items": 275,
+    "clusters": 190,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 2,
+    "elapsed_sec": 2.2
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "F1 单一来源条目：F3, F4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——政治、经济、F1与AI——共同指向规则与信任的重塑：美国国会以压倒性票数收紧芯片出口并引发盟友与北京反弹，以色列总理赴美寻求关系重置，香港豪宅价格获上调预测，F1车队人事与责任归属争议，AI企业则在安全与商业之间反复调整边界。",
+  "takeaways": [
+    "美国芯片出口立法以罕见跨党派一致通过，但特朗普是否签署仍不确定，盟友与北京的反应将决定执行摩擦。",
+    "以色列新总理首访特朗普聚焦加沙与伊朗，但国内极右暴力与安保升级显示对外重置难掩内部裂痕。",
+    "AI企业一边发布新模型一边收紧或放宽限制，安全叙事与商业利益之间的摇摆正在成为行业常态。"
+  ]
+}
