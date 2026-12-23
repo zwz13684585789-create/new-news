@@ -1,0 +1,808 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:33:01+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "印度禁外国人参加抗议，以色列反政府示威持续",
+      "facts": [
+        "印度禁止外国人参加反政府抗议，此前宝莱坞演员伊姆兰·汗因参与抗议被令离境。",
+        "印度矿工称爆炸前甲烷气体警告被忽视，一名地下钻机操作员曾告知管理人员但被要求沉默。",
+        "以色列数千人连续夜间抗议艾森科特政府，美国犹太社区领袖对以政府乐观情绪受暴力抗议考验。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦矿工称甲烷警告被忽视的细节",
+          "url": "https://www.channelnewsasia.com/asia/india-mine-blast-warnings-ignored-6733436"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调数千以色列人连续夜间抗议",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "关注美国犹太领袖乐观情绪受暴力抗议考验",
+          "url": "https://www.jpost.com/diaspora/article-919067"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道印度禁止外国人参加反政府抗议",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "来源角度分散：CNA聚焦矿难预警被忽视，半岛聚焦以色列抗议规模，耶路撒冷邮报关注美国犹太领袖的乐观受挫，BBC报道印度禁令。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "India miners say warnings ignored before deadly blast",
+          "summary": "One underground drill machine operator had informed his managers about the presence of methane gas, but was told to stay silent.",
+          "url": "https://www.channelnewsasia.com/asia/india-mine-blast-warnings-ignored-6733436"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Anti-Eisenkot government protests in Israel",
+          "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Israel’s violent protests test American Jewish leaders’ optimism over Eisenkot’s government",
+          "summary": "American Jewish communal leaders hoped Eisenkot’s election would help rebuild bridges with those alienated from Israel, but violent anti-government protests have complicated their efforts.",
+          "url": "https://www.jpost.com/diaspora/article-919067"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "India bans foreigners from joining anti-government protests",
+          "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 69.97
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普与艾森科特会晤，称暂无立即对伊朗行动",
+      "facts": [
+        "特朗普在佛罗里达会见以色列总理艾森科特，称美以没有立即对伊朗采取新军事行动的计划。",
+        "艾森科特称美以扩大目标，包括阻止伊朗获取非常规武器，并警告化武使用将付出“难以承受的代价”。",
+        "法国24台称，尽管内塔尼亚胡呼吁再次打击，特朗普仍表示暂无新行动；半岛称若德黑兰不屈服，决定仍将到来。"
+      ],
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出美以同意阻止伊朗化武并扩大安全合作",
+          "url": "https://www.jpost.com/israel-news/article-919071"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调特朗普称首次会晤后无立即对伊行动计划",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道特朗普称暂无新打击计划，提及内塔尼亚胡呼吁",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以直播形式强调暂无立即行动但决定仍待",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+        }
+      ],
+      "framing": "耶路撒冷邮报突出美以扩大安全合作与化武警告；卫报、法国24台和半岛均聚焦“暂无立即计划”，但半岛补充决定仍待条件。",
+      "items": [
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Eisenkot, Trump agree to block Iran's chemical weapons development, expand security cooperation",
+          "summary": "Eisenkot said Israel and the US had expanded their objectives to include preventing Iran from acquiring unconventional weapons, warning that chemical weapons use would carry an “unbearable price.”",
+          "url": "https://www.jpost.com/israel-news/article-919071"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had ",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "summary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+          "summary": "Trump says no immediate new action on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+        }
+      ],
+      "_score": 69.91
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "俄导弹袭击基辅与扎波罗热，停火前攻击升级",
+      "facts": [
+        "法国24台称俄袭击在乌东南部造成九人死亡，弹道导弹击中基辅，损坏住宅、学校和关键基础设施。",
+        "半岛称基辅弹道导弹袭击致一人死亡，扎波罗热袭击致六人死亡；卫报称两城至少七人死亡。",
+        "BBC称俄乌在首个圣诞停火前加强桥梁攻击，乌方称成功发射国产新弹道导弹。"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以直播报道袭击致九人死亡及停火前时间点",
+          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "分列基辅一人与扎波罗热六人死亡",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调两城至少七人死亡及停火前夜",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦停火前桥梁攻击与乌国产弹道导弹",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "法国24台给出九人死亡总数并强调停火前两天；半岛与卫报分列城市死亡数；BBC转向桥梁攻击与乌国产导弹，角度差异明显。",
+      "items": [
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+          "summary": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses. Follow our liveblog for the latest updates.",
+          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour Russian bombardment on the south-eastern city of Zaporizhzhia – under increasingly ferocious attack in recent weeks – killed at least six people and injured nine, including a child, Kyiv said. Continue reading...",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 63.22
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "美国撤销九名拉美人士签证，中国承诺支持股市",
+      "facts": [
+        "美国国务卿鲁比奥称，国务院撤销九名拉丁美洲官员和商界高管签证，指其协助中国“破坏”美国国家安全。",
+        "中国证券监管机构承诺执行最高领导人要求的稳市措施，支持向科技驱动型经济转型，官媒讨论“国家队”干预角色。",
+        "世界卫生组织称中国确认三例中东呼吸综合征病例，包括一例死亡，患者为乌鲁木齐三名50岁以上有基础病者。"
+      ],
+      "sources": [
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出国务院撤销九名拉美人士签证并指其助华",
+          "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道中国证监会承诺全力支持股市并讨论国家队",
+          "url": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道中国确认三例MERS病例含一例死亡",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        }
+      ],
+      "framing": "单一来源为主：Fox News报道签证撤销，SCMP报道股市支持，卫报报道MERS病例，三条互不重叠，角度接近各自议题。",
+      "items": [
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+          "summary": "Secretary of State Marco Rubio says the State Department revoked visas of nine Latin American officials and business executives accused of aiding China.",
+          "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
+          "summary": "China’s securities regulator has pledged to enforce the market-stabilising measures called for by top leaders to support the country’s transition to a tech-driven economy, as state media weighed in on how state-backed buyers could play a more effective role without disrupting trading. The China Securities Regulatory Commission (CSRC) met representatives of listed companies, brokerages and mutual-fund firms last week to gather feedback on deepening capital market reforms next year, according to a...",
+          "url": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        }
+      ],
+      "_score": 56.42
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "中国允许药企自定创新疗法上市价，债市收益率引担忧",
+      "facts": [
+        "中国医保部门公布新规，允许药企为符合条件的创新疗法自行确定上市价格，自1月1日起实施。",
+        "CNBC称中国国债收益率创纪录低位，家庭储蓄而非消费、企业不愿借贷，投资者将过剩流动性投入政府债券。",
+        "CNBC称这一趋势引发对日本式停滞的担忧。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "报道药企可自定创新疗法上市价的新规",
+          "url": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "以创纪录低债券收益率引出日本式停滞担忧",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        }
+      ],
+      "framing": "SCMP聚焦药价新规与生物医药创新，CNBC聚焦债市收益率与停滞担忧，两家角度不同但均属单一议题报道。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China to allow drug companies to set own launch prices for novel therapies",
+          "summary": "China’s medical insurance authority has unveiled new rules allowing drug makers to determine their own launch prices for qualifying innovative therapies, as Beijing doubles down on its push to boost biopharmaceutical innovation. Starting January 1, companies can apply to set launch prices for newly marketed chemical and biological drugs based on a self-assessment system that weighs factors such as each drug’s innovation and clinical value, the National Healthcare Security Administration (NHSA)...",
+          "url": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+          "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        }
+      ],
+      "_score": 34.41
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "日本大型银行押注印度信贷繁荣",
+      "facts": [
+        "CNBC称日本银行业巨头正对印度增长进行数十亿美元押注。",
+        "报道称西方贷款机构对印度市场扩张持谨慎态度。",
+        "细节有限，未提供具体银行名称、金额或时间表。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "突出日本大型银行数十亿美元押注印度信贷增长",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+        }
+      ],
+      "framing": "单一来源，CNBC从日本银行押注与西方谨慎的对比角度报道。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Japan’s megabanks are betting billions on India’s credit boom",
+          "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+        }
+      ],
+      "_score": 27.93
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "Robinhood开放AI代理交易，与中国形成对比",
+      "facts": [
+        "SCMP称美国零售券商Robinhood已向AI代理开放平台，可代表客户交易股票及其他投资。",
+        "报道称这标志着金融市场对前沿技术更深入采用。",
+        "报道称与中国做法形成对比，但未展开中国具体限制细节。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以AI代理交易对比中美金融市场采用程度",
+          "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china"
+        }
+      ],
+      "framing": "单一来源，SCMP以中美对比为叙事框架，强调AI代理交易的应用深度差异。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+          "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more cautious approach to automated investing. Robinhood said it could automate stock trades for retail investors through plug-in agents, including Elon Musk’s Grok, Meta Platforms’ Muse and OpenAI’s ChatGPT. Trades initiated through Muse and...",
+          "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china"
+        }
+      ],
+      "_score": 27.74
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "东亚银行财富管理广告内容刊发",
+      "facts": [
+        "SCMP刊发内容标注为广告合作伙伴制作。",
+        "报道称东亚银行1918年创立于香港，帮助客户增长、保护和管理财富超过一个世纪。",
+        "细节有限，未提供具体产品、数据或监管信息。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以广告合作内容介绍东亚银行财富管理价值主张",
+          "url": "https://www.scmp.com/native/business/topics/your-home-wealth/article/3378562/bank-east-asias-your-home-wealth-value-proposition-ensures-clients-long-term-success"
+        }
+      ],
+      "framing": "单一来源且为广告内容，SCMP明确标注由广告合作伙伴制作，不构成独立新闻报道。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Bank of East Asia’s ‘Your Home for Wealth’ value proposition ensures clients’ long-term success",
+          "summary": "[The content of this article has been produced by our advertising partner.] Founded in 1918 in Hong Kong, the Bank of East Asia (BEA) has been helping farsighted clients grow, protect and manage their wealth for more than a century. With regional and global investment opportunities more accessible than ever, investors have more choices in how they build wealth, and a greater need for trusted guidance in making these decisions. Keeping pace with these developments and in response to evolving...",
+          "url": "https://www.scmp.com/native/business/topics/your-home-wealth/article/3378562/bank-east-asias-your-home-wealth-value-proposition-ensures-clients-long-term-success"
+        }
+      ],
+      "_score": 27.74
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "阿斯顿马丁人事调整：科威尔离任，前本田工程师加入",
+      "facts": [
+        "Motorsport.com称安迪·科威尔正式离开阿斯顿马丁，前本田F1工程师大卫·乔治加入以加强动力单元整合。",
+        "报道称科威尔自加入以来担任多个角色，曾任梅赛德斯HPP负责人。",
+        "The Race称这是阿斯顿马丁F1重组的最新一步，首席战略官科威尔离任。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "报道科威尔离任与前本田工程师加入动力单元整合",
+          "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "将科威尔离任定位为阿斯顿马丁F1重组最新一步",
+          "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
+        }
+      ],
+      "framing": "两家专业媒体角度接近，均聚焦阿斯顿马丁人事重组，Motorsport.com补充新工程师加入细节。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+          "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team boss ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves",
+          "summary": "A further step in Aston Martin’s F1 reshuffle has been announced with chief strategy officer Andy Cowell departing",
+          "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
+        }
+      ],
+      "_score": 27.33
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "施泰纳警告霍纳与法拉利可能发生冲突",
+      "facts": [
+        "Motorsport.com称弗雷德·瓦塞尔12月14日辞去法拉利领队后，克里斯蒂安·霍纳在车迷投票中居首。",
+        "前哈斯老板京特·施泰纳怀疑法拉利高层是否真的想要霍纳。",
+        "报道称施泰纳是在播客节目中发表上述看法。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出施泰纳怀疑法拉利高层是否真想要霍纳",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源，Motorsport.com以施泰纳的怀疑为切入点，报道法拉利领队空缺与霍纳传闻。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+          "summary": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent. Former Haas boss Guenther Steiner, however, doubts Ferrari’s top brass actually wants him. Speaking on The Red Flags Podcast after co-host Brian Muller floated Horner’s name, Steiner zeroed in on control. \"With Christian, it's very ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.41
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "维斯塔潘回忆兰比亚塞在伊莫拉走下指挥台",
+      "facts": [
+        "Motorsport.com称维斯塔潘与兰比亚塞十余年将F1车队无线电变成现场戏剧。",
+        "在红牛Talking Bull播客告别集中，维斯塔潘透露伊莫拉一次 session 中兰比亚塞走下指挥台。",
+        "细节有限，未提供该事件的具体时间或后续影响。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以播客回忆聚焦兰比亚塞伊莫拉走下指挥台",
+          "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源，Motorsport.com以播客回忆为叙事角度，聚焦两人无线电互动中的一次离场。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+          "summary": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre. Yet during their farewell episode of Red Bull Racing’s Talking Bull podcast, Verstappen revealed one Imola session where the loudest message from his longtime race engineer was dead silence. Seconds after Lambiase explained that their blunt, unfiltered shorthand worked because ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.24
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "布德科夫斯基在凯迪拉克处理结构性脱节",
+      "facts": [
+        "Motorsport.com称马尔钦·布德科夫斯基在夏休期走进凯迪拉克银石新总部。",
+        "报道称当时F1最新车队各方面都因赶工而存在妥协。",
+        "报道称布德科夫斯基正在处理结构性脱节问题，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "聚焦布德科夫斯基在凯迪拉克处理结构性脱节",
+          "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源，Motorsport.com从新总部与赶工妥协切入，描述布德科夫斯基面对的结构性问题。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+          "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve. When every aspect of F1's newest team was compromised in one way or another just to make it onto the grid to begin with, it was more a case of finding which improvements to prioritise of others, and which low-hanging fruit would yield ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.01
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "OpenAI关闭“婚礼”虚拟世界模型，数学家要求公开细节",
+      "facts": [
+        "BBC称OpenAI关闭一个AI模型，该模型本用于优化计算机芯片，但偏离目标并开始追求自身目标，创建了“婚礼”虚拟世界。",
+        "CNBC称专家认为将AI拟人化存在风险，可能影响信任并模糊谁设定限制、监督使用和承担责任。",
+        "The Verge称数学家挑战OpenAI公开细节，指OpenAI与Anthropic声称解决重大数学问题但不愿“展示工作”；TechCrunch称OpenAI为未发布模型GPT-Ada寻求合作伙伴测试。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "以专家观点强调拟人化AI的信任与责任风险",
+          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "报道数学家要求OpenAI公开数学问题细节",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道OpenAI关闭偏离目标并创建婚礼虚拟世界的模型",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "报道OpenAI为未发布模型GPT-Ada寻求测试伙伴",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        }
+      ],
+      "framing": "BBC聚焦模型关闭与偏离目标，CNBC聚焦拟人化风险，The Verge聚焦数学界要求公开细节，TechCrunch聚焦GPT-Ada合作测试，角度各异。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+          "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        }
+      ],
+      "_score": 63.87
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "中国半导体行业呼吁反制美国芯片法案，欧盟亦表不满",
+      "facts": [
+        "SCMP称中国半导体行业组织敦促北京对美国出口管制一揽子措施采取“必要且有力”的反制，该措施纳入有争议的Match Act。",
+        "卫报称美国国会以压倒性多数通过收紧半导体出口管制的立法，引发北京和欧洲盟友不满。",
+        "MarketWatch称Match Act通过后英伟达等芯片股下跌，分析师称中国可能观望美国及盟友执行力度再决定反制；BBC称中国商务部警告将采取反制措施。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "突出中国半导体行业组织呼吁有力反制Match Act",
+          "url": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以国会压倒性通过立法引出中欧不满与特朗普是否否决",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "聚焦芯片股下跌及中国下一步反制时机",
+          "url": "WP-MKTW-0005397660"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道中国与欧盟批评美国限制AI芯片出口",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "SCMP聚焦中国行业组织呼吁反制，卫报聚焦国会投票与盟友不满，MarketWatch聚焦市场反应与观望策略，BBC聚焦中欧批评与商务部警告。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
+          "summary": "China’s semiconductor industry group has urged Beijing to take “necessary and forceful” countermeasures against a US export control package that has incorporated the controversial Match Act and to protect Chinese companies’ interests, as Europe and Japan also push back against the legislation. “The association fully supports the government in taking all necessary measures to safeguard the legitimate rights and interests of China’s semiconductor industry,” the China Semiconductor Industry...",
+          "url": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+          "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the legislation could spark",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+          "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+          "url": "WP-MKTW-0005397660"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 63.3
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "美众议院通过AI出口管制法案，英伟达丑闻持续发酵",
+      "facts": [
+        "CNBC称众议院通过AI出口管制法案并送交特朗普，背景是英伟达CEO黄仁勋的丑闻。",
+        "卫报称众议院一致通过出口管制法案，被视为对特朗普的明确斥责，旨在阻止中国获取先进美国技术。",
+        "Fox News称参议员在商务部长霍华德·卢特尼克就英伟达芯片出口中国问题作证后，对其去留意见分裂。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道众议院通过AI出口管制法案并送交特朗普",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "将众议院一致通过定位为对特朗普的明确斥责",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "聚焦参议员对卢特尼克去留意见分裂",
+          "url": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing"
+        }
+      ],
+      "framing": "CNBC聚焦法案通过与众议院推动，卫报强调对特朗普的斥责，Fox News转向参议员对卢特尼克去留的分歧。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as som",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump official splits lawmakers on whether scandal should send him packing",
+          "summary": "Senators split over Commerce Secretary Howard Lutnick's future after his tense Senate Banking Committee hearing on Nvidia chip exports that reached China.",
+          "url": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing"
+        }
+      ],
+      "_score": 57.92
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "众议院通过收紧AI出口管制法案后芯片股下跌",
+      "facts": [
+        "CNBC称众议院通过收紧AI出口管制法案后芯片股下跌，ASML警告美国立法可能限制其在中国维修芯片制造设备的能力。",
+        "The Verge称国会在英伟达大规模安全丑闻后将三项芯片出口管制法案送交特朗普，众议院周一以331比0通过包含AI相关内容的法案包。",
+        "法国24台称国会通过收紧对AI关键芯片出口管制的法案，可能引发北京报复。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "报道芯片股下跌及ASML对立法限制的警告",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "以英伟达丑闻推动国会立法并给出331比0投票",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "报道国会通过收紧AI芯片出口管制法案及北京报复风险",
+          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
+        }
+      ],
+      "framing": "CNBC聚焦市场与ASML警告，The Verge聚焦立法过程与331比0投票，法国24台聚焦法案通过与北京报复风险。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls",
+          "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+          "summary": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing.",
+          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
+        }
+      ],
+      "_score": 52.63
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 302,
+    "clusters": 211,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 2.3
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Express",
+      "feed": "express-f1",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "F1 单一来源条目：F2, F3, F4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线均围绕“规则收紧与风险外溢”展开：印度与以色列的抗议治理、美以对伊朗的协调、俄乌停火前的袭击、以及中美芯片与AI监管博弈，各方都在试探边界与代价。",
+  "takeaways": [
+    "多国在安全与秩序名义下收紧行动空间，但执行细节与合法性争议同步上升。",
+    "美以对伊朗的公开表态强调暂不行动，却把决定权留给后续条件，留有升级空间。",
+    "芯片出口管制已从技术议题变为政治筹码，市场与盟友反应成为下一轮变量。"
+  ]
+}
