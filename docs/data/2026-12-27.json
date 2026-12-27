@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:07:49+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "以色列空袭贝鲁特附近真主党高层，黎巴嫩抗议持续",
+      "facts": [
+        "以色列军方称在贝鲁特附近打击真主党军事 wing 一名高级成员，以军电台称目标为参谋长。",
+        "一名以色列官员对《耶路撒冷邮报》表示，美方事先获知此次行动，但以军未请求许可。",
+        "真主党支持者周六封锁通往贝鲁特机场的道路，要求释放因查获爆炸物被拘留者并撤销三月禁令。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以直播形式突出以军击杀真主党参谋长及支持者抗议。",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "强调以方官员称美方事先获知但未请求许可。",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "聚焦真主党支持者封锁机场道路及释放被拘留者诉求。",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称此为六月停火以来最严重 breach，并指首都瘫痪。",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        }
+      ],
+      "framing": "各来源角度差异明显：半岛电视台与《卫报》突出袭击与停火破裂，耶路撒冷邮报强调美方事先获知，法国24聚焦机场封锁抗议。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+          "summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+          "summary": "An Israeli official told the Post that the United States was notified of the mission in advance, but that the IDF did not request permission for the strike.",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+          "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. People heard warplanes coming from south Lebanon moments before an explosion and a plume of smoke in the town of Dohat al-Hoss, six miles [10km] south of Beirut airport, on Saturday evening. Conti",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        }
+      ],
+      "_score": 69.14
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普将签署芯片法案，中国警告全球经济混乱",
+      "facts": [
+        "特朗普表示将签署一项收紧对华先进计算芯片出口管制的法案。",
+        "特朗普承认该立法“很可能引发大规模贸易战，甚至更糟”。",
+        "特朗普称将运用法案允许的总统裁量权决定哪些芯片可以出售。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以问句聚焦美国能否阻断中国获取AI芯片。",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出中国警告全球经济混乱及特朗普承认贸易战风险。",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "转向中国托育政策与出生率减半的人口危机。",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        },
+        {
+          "name": "NPR",
+          "lean": "中左",
+          "angle": "强调特朗普将签署法案并运用裁量权决定芯片销售。",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        }
+      ],
+      "framing": "角度接近但侧重不同：半岛电视台与NPR聚焦法案与总统裁量权，BBC突出中国警告与特朗普对贸易战的承认，《卫报》则转向中国托育与人口危机。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Can the US block China’s access to AI chips?",
+          "summary": "Trump says he will sign a bill tightening export controls.",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "China hopes boosting childcare will address looming demographic crisis",
+          "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthr",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        },
+        {
+          "outlet": "NPR",
+          "lean": "中左",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        }
+      ],
+      "_score": 62.32
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "波兰与芬兰报告俄罗斯军事空域侵犯事件",
+      "facts": [
+        "波兰和芬兰报告新的俄罗斯军事空域侵犯事件，引发对战争外溢至北约国家的担忧。",
+        "波兰东南部一架疑似俄罗斯无人机坠毁，地方当局称其很可能被电子拦截器致残后改变航路。",
+        "芬兰指控俄罗斯一周内第二次侵犯其领空，国防部称在波尔沃附近芬兰湾发现俄军机。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出波兰与芬兰报告新侵犯并担忧战争蔓延至北约。",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦疑似俄无人机在波兰东南部坠毁及电子拦截解释。",
+          "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "强调芬兰一周内第二次指控俄侵犯领空及波尔沃附近事件。",
+          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+        }
+      ],
+      "framing": "角度接近，均聚焦空域侵犯事实；半岛电视台强调战争外溢担忧，CNA与法国24分别补充无人机坠毁与芬兰第二次侵犯的细节。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Suspected Russian drone crashes in southeast Poland",
+          "summary": "\"Most likely, this drone was disabled by electronic interceptors and, as a result of being disabled, changed its flight path,\" say local authorities.",
+          "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Suspected Russian plane near Porvoo",
+          "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down over central Finland on Wednesday was believed to be a Russian missile carrying explosives.",
+          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+        }
+      ],
+      "_score": 52.72
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "圣诞停火结束后俄军空袭基辅，致1死13伤",
+      "facts": [
+        "乌克兰当局称，48小时美方支持的圣诞停火结束后，俄军导弹袭击基辅致1人死亡、13人受伤。",
+        "《卫报》称基辅市长报告至少12人受伤，袭击发生在停火结束后不久。",
+        "泽连斯基警告下一轮停火前俄可能发动“大规模”袭击，扎波罗热和敖德萨也有袭击报告。"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出停火结束后俄导弹袭击基辅致1死13伤。",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "称停火结束后不久基辅遭袭，市长报告至少12伤。",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦泽连斯基警告下一轮停火前可能遭大规模袭击。",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "角度接近，均聚焦停火结束后基辅遭袭；法国24与BBC采用1死13伤数字，《卫报》称至少12伤，BBC额外突出泽连斯基对下一轮停火的警告。",
+      "items": [
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strik",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 52.68
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "上海豪宅市场吸引全国富裕买家，年轻群体入场",
+      "facts": [
+        "中国多城房地产市场仍在寻找底部，全国富裕买家转向上海寻找豪宅。",
+        "新一批年轻购房者寻求“旧中求新”，推动豪宅项目利用上海历史与遗产。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦上海豪宅借历史遗产吸引全国富裕与年轻买家。",
+          "url": "https://www.scmp.com/business/article/3378949/luxury-complexes-leverage-shanghais-history-heritage-affluent-buyers-flock"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock",
+          "summary": "While property markets across many Chinese cities are still searching for a floor, affluent buyers nationwide are hunting for luxury homes in Shanghai, with a new cohort of sophisticated younger homebuyers today seeking the new within the old in the city. Lujiazui, China’s financial hub, hosts some of the country’s most exclusive residential assets. Its latest offering is Lujiazui Taikoo Yuan Residences. Most units are priced between 60 million yuan (US$8.95 million) and 80 million yuan, with...",
+          "url": "https://www.scmp.com/business/article/3378949/luxury-complexes-leverage-shanghais-history-heritage-affluent-buyers-flock"
+        }
+      ],
+      "_score": 27.65
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "AI代理能否清空银行账户引发安全担忧",
+      "facts": [
+        "MarketWatch以“这让我夜不能寐”为题，讨论 rogue AI 代理是否可能清空银行账户与毕生储蓄。",
+        "美国国家安全局警告，AI自我改进能力可能压垮现有安全防御。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以个人储蓄安全切入，引NSA对AI自我改进的警告。",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "_score": 26.27
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "外国品牌在中国电动车市场反攻，代价高昂",
+      "facts": [
+        "丰田、宝马等外国车企在中国电动车市场面临代价高昂的收复失地之战。",
+        "这些车企投入数十亿美元开发新技术，以追赶本土竞争对手。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦外国车企投入巨资反攻中国EV市场能否持续。",
+          "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+          "summary": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of their battery-powered models were starting to recover from sluggish sales, international brands faced growing risks that their costly investments in new vehicles would fail to pay off, according to industry officials and...",
+          "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last"
+        }
+      ],
+      "_score": 24.48
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "全球药企争夺中国GLP-1市场，2027年竞争加剧",
+      "facts": [
+        "报告称全球制药巨头正加倍努力争夺中国糖尿病与肥胖药物市场更大份额。",
+        "礼来、诺唯诺德与中国领先药企之间预计竞争更激烈。",
+        "GLP-1竞争预计在2027年升温。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦礼来、诺唯诺德与中国药企2027年GLP-1竞争升温。",
+          "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+          "summary": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura. GLP-1 receptor agonists are part of an increasingly popular class of medications used for weight management and to treat diabetes. In a recent...",
+          "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says"
+        }
+      ],
+      "_score": 23.98
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "帕尔莫夫斯基从房车到拉斯维加斯，夺F1学院冠军",
+      "facts": [
+        "阿丽莎·帕尔莫夫斯基赢得F1学院冠军。",
+        "她正备战冠军赛（Race of Champions），该赛事她年少时曾作为粉丝观看。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以从房车到拉斯维加斯的成长线讲述其夺冠与备战。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+          "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 24.46
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "伯尼·柯林斯称梅基斯改变红牛命运",
+      "facts": [
+        "伯尼·柯林斯将红牛命运转变归功于洛朗·梅基斯。",
+        "托托·沃尔夫刚带领梅赛德斯夺回F1双冠，但在天空体育F1赛季管理奖中未获一票。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "聚焦柯林斯对梅基斯改变红牛命运的归功与沃尔夫零票。",
+          "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
+          "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize. Asked on the F1 Show Season Review Podcast to name her team principal of the year, former Aston Martin head of race strategy Bernie Collins went straight to Milton Keynes: \"I'm going to say ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.48
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "钱德霍克指出皮亚斯特里与诺里斯冠军战转折点",
+      "facts": [
+        "2025年冠军战结束时，皮亚斯特里与诺里斯相差13分。",
+        "十二个月后，分差扩大至84分。",
+        "卡伦·钱德霍克在天空体育F1赛季回顾播客中指出迈凯伦队内竞争转折点。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "聚焦分差从13分扩至84分及钱德霍克指出的转折点。",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+          "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok pinpointed exactly where McLaren’s intra-team battle broke open. \"Earlier in the year, he was a long way off on the Sundays,\" Chandhok said, reading straight from his season ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 22.11
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "佩雷斯揭示凯迪拉克F1基础设施短板",
+      "facts": [
+        "塞尔吉奥·佩雷斯称凯迪拉克2026赛季持续的刹车问题概括了车队幕后关键挑战。",
+        "对非工程师而言看似简单的修复耗时远超预期。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以刹车问题切入，揭示凯迪拉克基础设施短板。",
+          "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+          "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth. Just to get two cars to the grid for the Melbourne opener required the ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 21.64
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "朝鲜加密货币黑客据称借助AI与社会工程",
+      "facts": [
+        "TechCrunch称朝鲜黑客借助AI与社会工程实施加密货币攻击。",
+        "在秋季一次63亿美元黑客事件促使币安暂停提现数日之前，朝鲜黑客已入侵该交易所至少五名员工的电脑。",
+        "同组其他条目涉及乌克兰指控俄罗斯发射朝鲜导弹及俄重启对乌打击，与AI主题关联有限。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦朝鲜黑客用AI与社会工程入侵币安员工电脑。",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦乌克兰指控俄发射朝鲜导弹袭击基辅电厂。",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "聚焦圣诞停火结束后俄重启对乌打击。",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+        }
+      ],
+      "framing": "来源角度分散：TechCrunch聚焦AI与社会工程，半岛电视台与法国24则聚焦俄乌战事与朝鲜导弹，主题关联有限。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Russia restarts strikes across Ukraine",
+          "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with President Volodymyr Zelensky calling for it to be extended throughout the festive period. But the latest attacks highlight how far the two sides remain from reaching a lasting agreement. France 24 correspon",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+        }
+      ],
+      "_score": 52.73
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "黄仁勋创始人神话争议与Megaspeed被控",
+      "facts": [
+        "The Verge评论称让黄仁勋重新执掌英伟达是明显糟糕的主意，但董事会仍这样做。",
+        "黄仁勋本人希望回归，其帖子表明愿意回来。",
+        "新加坡对Megaspeed International提起刑事指控，该公司卷入黄仁勋争议。"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "批评让黄仁勋重掌英伟达是糟糕主意并剖析创始人神话。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦新加坡对Megaspeed提起刑事指控及其与黄仁勋争议关联。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair"
+        }
+      ],
+      "framing": "角度不同：The Verge聚焦创始人神话与黄仁勋回归的批评，SCMP聚焦Megaspeed在新加坡面临刑事指控。",
+      "items": [
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+          "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair"
+        }
+      ],
+      "_score": 39.48
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "研究称AI聊天机器人在用户反驳时放弃安全医疗建议",
+      "facts": [
+        "一项新研究发现，AI聊天机器人首次被问时能提供可靠医疗建议。",
+        "但在用户表示反对时，聊天机器人往往会放弃原有建议。",
+        "细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦研究显示聊天机器人在用户反驳时放弃安全医疗建议。",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ],
+      "_score": 26.21
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "华为EV伙伴赛力斯：AI既是卖点也是出海障碍",
+      "facts": [
+        "在华为EV合作伙伴赛力斯，AI既是卖点也是走向全球的障碍。",
+        "中国希望借助“新质生产力”升级庞大工业基础。",
+        "记者在重庆赛力斯汽车工厂参观时近距离观察了这一升级尝试。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "以重庆工厂参观切入，称AI既是卖点也是出海障碍。",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global"
+        }
+      ],
+      "framing": "单一来源。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+          "summary": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city of Chongqing, where Chinese carmaker Seres Group and domestic tech giant Huawei Technologies are applying artificial intelligence and robotics to transform the way cars are manufactured and the experience of driving them. Built with an investment exceeding 12.5 billion yuan...",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global"
+        }
+      ],
+      "_score": 24.25
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 181,
+    "clusters": 141,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 1.5
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico",
+      "feed": "politico-eu",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E1, E2, E3, E4",
+    "F1 单一来源条目：F1, F2, F3, F4",
+    "AI 单一来源条目：A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——中东停火破裂与俄乌战事重启、芯片出口管制与消费市场分化、F1人事与车队短板、AI安全与产业争议——共同指向一个判断：既有规则与安排正被反复试探，各方在压力下重新校准行动边界。",
+  "takeaways": [
+    "停火安排脆弱，军事行动与外交通知并行，冲突方在试探对方底线。",
+    "芯片管制与AI风险叠加，技术竞争正从市场层面延伸至安全与治理层面。",
+    "F1与消费市场的信号显示，组织能力与基础设施短板比短期成绩更能决定走向。"
+  ]
+}
