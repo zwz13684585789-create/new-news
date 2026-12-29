@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:40:23+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "古巴领导人称不会屈服，特朗普威胁再打击",
+      "facts": [
+        "古巴共产党领导人誓言绝不屈服，此前特朗普在美方打击后威胁可能进一步攻击古巴。",
+        "中国与欧盟等谴责打击违反国际法，特朗普未排除对古巴发动更多攻击。",
+        "美国民权领袖拒绝特朗普未经证实的指控，将其比作冷战时期将民权运动与共产主义挂钩的做法。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出古巴领导人誓言不屈服及中欧谴责打击违反国际法。",
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦特朗普指控被民权领袖比作冷战式抹黑。",
+          "url": "https://www.jpost.com/international/article-919643"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以分析人士质疑古巴是否具备威胁美国本土的技术能力。",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "追问特朗普为何此时打击古巴，并联系美国对哈瓦那的持续行动。",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+        }
+      ],
+      "framing": "卫报聚焦古巴领导人不屈服与多国谴责；耶路撒冷邮报强调特朗普指控复活冷战式叙事；BBC质疑古巴军事技术能力；半岛电视台追问打击时机。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+          "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since t",
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+          "summary": "US civil rights leaders rejected Trump's unsubstantiated allegations, comparing them to Cold War-era attempts to associate civil rights activism with communism.",
+          "url": "https://www.jpost.com/international/article-919643"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Why did Trump strike Cuba now?",
+          "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+        }
+      ],
+      "_score": 69.82
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "王毅批美打击古巴，称中美关系经历历史性一年",
+      "facts": [
+        "中国外长王毅在年末讲话中批评美国对古巴的“任意”打击，同时称中美关系经历“历史性”一年。",
+        "中美两大经济体已逾一年在特朗普第二任期发起的贸易战中维持脆弱休战。",
+        "南华早报回顾2026年中国芯片自给进程，称行业从求生存转向积极扩张，并在内存与基础制造工具上取得突破。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "突出王毅批评美国对古巴的“任意”打击并称中美关系历史性一年。",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦中美在贸易战中维持逾一年脆弱休战与“历史性”年份。",
+          "url": "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846"
+        },
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "回顾2026年中国芯片自给从生存转向扩张的年度里程碑。",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
+        }
+      ],
+      "framing": "半岛电视台突出王毅批评美国打击古巴；CNA聚焦中美关系“历史性”年份与贸易休战；南华早报转向中国芯片自给年度里程碑，角度差异明显。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+          "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Chinese foreign minister hails 'historic' year in US ties",
+          "summary": "The world's two largest economies have for over a year navigated a shaky truce to a trade war started by US President Donald Trump after he began his second term in January 2025.",
+          "url": "https://www.channelnewsasia.com/east-asia/china-foreign-minister-wang-yi-hails-historic-us-ties-6740846"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+          "summary": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantage of surging domestic AI demand to localise critical links in the supply chain. Here’s a look at...",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026"
+        }
+      ],
+      "_score": 53.97
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "哈西娜返国被拒入境，孟加拉国对印度表关切",
+      "facts": [
+        "孟加拉国被罢免总理哈西娜在印孟边境被拒绝入境，返国尝试受挫。",
+        "哈西娜在孟加拉国面临死刑判决，仍试图从印度返回。",
+        "孟加拉国就印度可能在哈西娜返国中扮演的角色表达关切，并警告事件已使双边关系紧张。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦孟加拉国对印度可能角色的关切及双边关系紧张。",
+          "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-concern-india-assistance-6740881"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "追问哈西娜返国对孟加拉国与印度构成何种难题。",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出哈西娜被拒入境及孟加拉国爆发新一轮政治暴力。",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        }
+      ],
+      "framing": "CNA聚焦孟加拉国对印度角色的关切与双边关系紧张；半岛电视台追问哈西娜对两国构成的难题；卫报突出被拒入境与孟加拉国新一轮政治暴力。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Bangladesh raises 'concern' over possible India role in Hasina's return bid",
+          "summary": "Bangladesh warned India that the incident had strained already fraught bilateral ties.",
+          "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-concern-india-assistance-6740881"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+          "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        }
+      ],
+      "_score": 53.96
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "联合国警告苏丹边境报告令人不安，数千人逃离",
+      "facts": [
+        "联合国人道事务负责人对苏丹与埃塞俄比亚边境附近战斗造成的伤亡和数千人逃离表示关切。",
+        "联合国秘书长警告，若苏丹、埃塞俄比亚及地区力量不停止敌对行动，将产生“毁灭性后果”。",
+        "喀土穆宣布亚的斯亚贝巴为侵略国并召回驻该国使节，此前有报道称RSF武装人员从埃塞俄比亚越境发动袭击。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出联合国人道负责人对边境伤亡与数千人逃离的“令人不安”警告。",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦数千人逃离边境战斗及联合国秘书长“毁灭性后果”警告。",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "强调苏丹宣布埃塞俄比亚为侵略国并召回使节，指RSF越境袭击。",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+        }
+      ],
+      "framing": "BBC突出联合国对“令人不安”报告的警告；半岛电视台聚焦数千人逃离与秘书长“毁灭性后果”警告；法国24强调苏丹宣布埃塞俄比亚为侵略国并召回使节。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+          "summary": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes. And in Kinshasa, breakdancing collectives are working to shed light on a discipline still largely unknown to the genera",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+        }
+      ],
+      "_score": 53.75
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "吴清2027年挑战：国家救市后如何稳住中国股市",
+      "facts": [
+        "中国股市负责人吴清在2027年面临维持股市与恢复投资者信心的关键挑战。",
+        "背景是国家支持的救市措施与不均衡的经济增长。",
+        "MarketWatch报道，对华出口新管制可能冲击更广泛AI交易，光学股下跌、稀土股上涨。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦吴清2027年维持股市与恢复投资者信心的挑战。",
+          "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "关注对华出口新管制可能冲击更广泛AI交易及光学、稀土股反应。",
+          "url": "WP-MKTW-0005400121"
+        }
+      ],
+      "framing": "南华早报聚焦吴清2027年稳市挑战；MarketWatch关注出口管制对AI交易的波及，两家角度不同。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
+          "summary": "China’s stock market chief confronts a tough year in 2027 as sustaining equities and restoring investor confidence emerge as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China Securities Regulatory Commission (CSRC) nearly three years ago, as the world’s second-largest stock market reaches a critical juncture after unprecedented support from China’s top leadership helped stem turbulent...",
+          "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+          "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+          "url": "WP-MKTW-0005400121"
+        }
+      ],
+      "_score": 36.72
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "香港2026年IPO市场逆势繁荣，恒指下跌",
+      "facts": [
+        "香港2026年全球IPO排名第二，募资额为2010年以来最大。",
+        "大量内地“A+H”交易被华尔街巨型上市项目盖过风头。",
+        "全年共有132家公司上市，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦香港IPO募资创2010年以来新高但被华尔街巨型上市盖过。",
+          "url": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled"
+        }
+      ],
+      "framing": "单一来源，南华早报聚焦香港IPO市场在恒指下跌中仍繁荣。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
+          "summary": "Hong Kong finished 2026 in second place in global initial public offering (IPO) rankings despite posting its largest fundraising haul since 2010, underscoring how a flood of mainland “A+H” deals was overshadowed by jumbo Wall Street listings. A total of 132 companies raised US$51.8 billion on the Hong Kong stock exchange’s main board in 2026, up 38.5 per cent from a year earlier, according to full-year data from LSEG Data & Analytics. Two additional companies listed on the second board, GEM,...",
+          "url": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled"
+        }
+      ],
+      "_score": 27.85
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "AI代理能否掏空银行账户？NSA警告安全防御或失效",
+      "facts": [
+        "美国国家安全局警告，AI自我提升能力可能压垮现有安全防御。",
+        "MarketWatch以“这让我夜不能寐”为题，讨论 rogue AI 代理是否可能清空银行账户与毕生储蓄。",
+        "报道未提供具体案例或损失数字，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以“夜不能寐”设问，引NSA警告AI自我提升或压垮安全防御。",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "framing": "单一来源，MarketWatch以个人储蓄安全切入，引述NSA警告。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+          "url": "WP-MKTW-0005394969"
+        }
+      ],
+      "_score": 27.62
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "芯片设计公司Alkaidsemi港股首日翻倍，昆仑新能源转跌",
+      "facts": [
+        "芯片设计公司Alkaidsemi在香港上市首日股价较发行价翻倍。",
+        "同日上市的另一家内地公司昆仑新能源回吐涨幅。",
+        "香港投资者对半导体相关股票表现出强烈兴趣。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦Alkaidsemi首日翻倍与昆仑新能源转跌，显示半导体股受追捧。",
+          "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains"
+        }
+      ],
+      "framing": "单一来源，南华早报聚焦两家内地公司港股首日表现分化。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+          "summary": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi doubling from their offering price. Alkaidsemi, a fabless semiconductor designer, opened at HK$52.80, up 100 per cent from its offering price of HK$26.40. Meanwhile, lithium-ion battery electrolyte supplier Kunlun New Energy opened 1.8 per cent higher and briefly climbed to HK$9.50 before reversing course and...",
+          "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains"
+        }
+      ],
+      "_score": 27.3
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "迈凯伦力争2030年保留梅赛德斯引擎供应",
+      "facts": [
+        "迈凯伦CEO扎克·布朗表示，若梅赛德斯被迫减少2030年供应车队数量，迈凯伦将“全力”争取保留其引擎客户身份。",
+        "Formula1.com回顾迈凯伦2026赛季最佳与最差时刻，称车队以微弱差距无缘车队积分榜第三。",
+        "报道称迈凯伦仍有积极因素可带入2027年。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "聚焦扎克·布朗称迈凯伦将“全力”争取2030年保留梅赛德斯引擎。",
+          "url": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "回顾迈凯伦2026赛季最佳与最差时刻，称其无缘车队第三。",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "framing": "天空体育聚焦迈凯伦争取保留梅赛德斯引擎；Formula1.com回顾赛季得失，角度不同。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
+          "summary": "McLaren chief Zak Brown says his team will be \"all in\" with their attempts to remain a Mercedes engine customer in the event the Silver Arrows are forced to reduce the number of teams they supply in 2030.",
+          "url": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "McLaren’s best and worst moments from 2026",
+          "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "_score": 40.05
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "哈斯2026赛季进步与动荡并存，部件一致性成隐患",
+      "facts": [
+        "Motorsport.com称哈斯2026赛季既有积极表现也有失望，美国车队延续快速开局。",
+        "The Race指出哈斯存在信任两辆赛车表现一致的大问题，被描述为部件不一致问题。",
+        "报道称问题背后还有更多原因，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "评价哈斯2026赛季进步与动荡并存，称其延续快速开局。",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "深挖哈斯数百万美元问题背后是两辆赛车部件不一致。",
+          "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
+        }
+      ],
+      "framing": "Motorsport.com侧重赛季整体评价；The Race深挖部件一致性问题，角度互补。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 2026 recap: Haas making steps forward despite turmoil",
+          "summary": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances. On a positive note, the American-owned outfit made its now-typical fast start out of the blocks, proving its ability to manufacture a strong package at the beginning of the season. This was evidenced by Oliver Bearman's ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "What's really behind Haas's multi-million dollar F1 problem",
+          "summary": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
+          "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
+        }
+      ],
+      "_score": 31.87
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "红牛2026赛季起步缓慢，哈贾尔首季表现难评判",
+      "facts": [
+        "The Race称哈贾尔首个红牛赛季排位出色但正赛痛苦，难以评判。",
+        "Motorsport.com列出红牛2026赛季起步缓慢的三大因素。",
+        "报道称维斯塔潘将以2027年第五个世界冠军热门身份进入赛季，但今年7月时这并不现实。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "聚焦哈贾尔首个红牛赛季排位出色但正赛痛苦，难以评判。",
+          "url": "https://www.the-race.com/formula-1/the-hadjar-effect-untangling-a-bizarre-first-red-bull-season/"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "列出红牛2026赛季起步缓慢三大因素，并提维斯塔潘2027年热门身份。",
+          "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "The Race聚焦哈贾尔个人首季表现；Motorsport.com分析红牛车队起步缓慢因素，角度不同。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Untangling a bizarre first Red Bull season",
+          "summary": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
+          "url": "https://www.the-race.com/formula-1/the-hadjar-effect-untangling-a-bizarre-first-red-bull-season/"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "The three factors behind Red Bull's slow start to F1 2026",
+          "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a slow start to the 2026 regulation switch with no podiums across the opening four rounds, while Verstappen sat as low as sixth for much of the year amid Mercedes ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 30.44
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "霍纳成为法拉利车队领队候选人",
+      "facts": [
+        "法拉利就空缺的车队领队职位接触红牛前车队领队克里斯蒂安·霍纳。",
+        "霍纳在法拉利领队人选竞争中处于候选之列。",
+        "报道未说明接触进展或时间表，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "报道法拉利就空缺领队职位接触红牛前领队霍纳。",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源，BBC报道法拉利接触霍纳。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Horner in the running to be Ferrari team boss",
+          "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 25.63
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "新加坡就1.62亿美元涉嫌犯罪所得起诉Megaspeed",
+      "facts": [
+        "新加坡起诉前英伟达客户Megaspeed，涉及其涉嫌转移576台英伟达服务器、价值1.6184亿美元。",
+        "检方称这些服务器为犯罪所得，Megaspeed被控共谋转移。",
+        "该公司因涉嫌帮助向中国走私先进英伟达AI芯片而在美国受调查。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦新加坡指控Megaspeed涉1.6184亿美元犯罪所得与576台服务器。",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调芯片走私调查及黄仁勋被指与一名中国间谍有婚外情。",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出新加坡成为首个就英伟达芯片丑闻起诉Megaspeed的国家。",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "CNBC聚焦指控金额与服务器数量；卫报强调芯片走私与英伟达CEO黄仁勋被指与一名中国间谍有婚外情；BBC突出新加坡成为首个起诉该公司的国家。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of ​Nvidia, Jensen Huang, who is no relation. Continue reading",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 51.77
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "猜词游戏能否控制AI？Perplexity提出能力测量法",
+      "facts": [
+        "TechCrunch报道Perplexity提供一种准确测量前沿AI模型能力的方法，但并非简单易行。",
+        "卫报发表评论，主张以“懒惰”对抗AI末日叙事，质疑AI未来必然性。",
+        "两篇报道均未提供具体测量结果或数据，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "聚焦Perplexity以猜词游戏测量前沿AI模型能力的方法。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以评论主张用“懒惰”对抗AI末日叙事，质疑AI未来必然性。",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
+        }
+      ],
+      "framing": "TechCrunch聚焦能力测量工具；卫报以评论形式质疑AI必然论，角度差异明显。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "Can a word-guessing game keep AI under control?",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+          "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously according",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
+        }
+      ],
+      "_score": 42.46
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "蚂蚁集团具身智能子公司Robbyant首轮融资8.962亿美元",
+      "facts": [
+        "蚂蚁集团分拆的具身智能公司Robbyant完成首轮融资60亿元人民币，约合8.962亿美元。",
+        "融资反映投资者对中国快速增长的机器人软件领域兴趣浓厚。",
+        "报道未披露投资方名单，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦Robbyant首轮融资60亿元，称投资者对中国机器人软件兴趣浓厚。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+        }
+      ],
+      "framing": "单一来源，南华早报聚焦Robbyant首轮融资规模与投资者对机器人软件的兴趣。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+          "summary": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. It said the fresh capital would go primarily towards further developing its embodied-native foundation...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+        }
+      ],
+      "_score": 27.72
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "美国收紧芯片管制，中美贸易休战面临考验",
+      "facts": [
+        "CNBC报道，更严格的美国芯片出口管制立法出台。",
+        "该立法是在华盛顿与北京贸易休战延长六个月之后推出。",
+        "报道未说明管制具体条款或中方回应，细节有限。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦更严格芯片出口管制立法在贸易休战延长六个月后出台。",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        }
+      ],
+      "framing": "单一来源，CNBC聚焦出口管制立法对中美贸易休战的考验。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+          "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        }
+      ],
+      "_score": 27.67
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 233,
+    "clusters": 147,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 1.9
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico",
+      "feed": "politico-eu",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "F1 单一来源条目：F4",
+    "AI 单一来源条目：A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——古巴遭美打击后的外交与舆论交锋、中国外长年末谈中美关系与芯片自给、孟加拉国前总理哈西娜返国受阻、苏丹与埃塞俄比亚边境冲突升级——共同显示：跨境军事与法律行动正把双边关系推向临界点，各方叙事在“威胁认定”与“合法性”上分歧明显。",
+  "takeaways": [
+    "古巴事件中，美方威胁与中方谴责并行，事实核查类报道成为区分指控与证据的关键。",
+    "哈西娜返国受阻与苏丹边境冲突均显示，流亡政治人物与跨境武装行动正考验地区秩序。",
+    "芯片出口管制与AI企业融资同步升温，技术竞争已从贸易议题扩展至安全与资本层面。"
+  ]
+}
