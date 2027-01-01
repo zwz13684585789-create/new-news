@@ -1,0 +1,796 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:07:23+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "特朗普称不迫近打击伊朗，德黑兰称复仇“确定”",
+      "facts": [
+        "伊朗方面称对哈梅内伊遇害的复仇“确定”，外长阿拉格齐表示伊朗处于“装弹上锁”状态。",
+        "特朗普在抵达海湖庄园新年晚会时对记者称“没有迫近的事”，但指责伊朗“行为不端”。",
+        "报道称特朗普正权衡对伊朗的新一轮打击，地区外交努力同步加强。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "突出伊朗复仇“确定”与特朗普权衡打击的对抗性。",
+          "url": "https://nypost.com/2027/01/01/world-news/iran-warns-revenge-for-killing-khamenei-certain-as-trump-weighs-tehran-attack/"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调特朗普释放不迫近信号与地区外交努力。",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以伊朗外长“装弹上锁”警告为标题重点。",
+          "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "聚焦特朗普“不迫近”表态并指责伊朗“行为不端”。",
+          "url": "https://www.jpost.com/international/article-920024"
+        }
+      ],
+      "framing": "右翼来源突出伊朗复仇表态与特朗普权衡打击，中左来源强调特朗普释放不迫近信号，角度差异明显。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Iran says revenge for Khamenei killing is ‘certain’ as Trump weighs Tehran ‘dust-off’",
+          "summary": "The developments came as President Donald Trump is reportedly weighing new strikes on Iran.",
+          "url": "https://nypost.com/2027/01/01/world-news/iran-warns-revenge-for-killing-khamenei-certain-as-trump-weighs-tehran-attack/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+          "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "summary": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war, would respond to any new strikes. FRANCE 24's International Affairs Editor Rochelle Ferguson Bouyahi tells us more.",
+          "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Trump says new Iran strikes are not imminent, accuses Tehran of ‘misbehaving’",
+          "summary": "“They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told reporters upon arriving at the New Year’s Eve gala at Mar-a-Lago.",
+          "url": "https://www.jpost.com/international/article-920024"
+        }
+      ],
+      "_score": 69.85
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普签署航空安全法案与对华汽车禁令",
+      "facts": [
+        "特朗普签署Rotor Act航空安全立法，设立办公室协调联邦航空局与国防部，并要求使用飞机定位系统。",
+        "该立法回应2025年华盛顿特区致命空中相撞事故后调查人员的建议，福克斯称事故致67人死亡。",
+        "特朗普另签署法案，禁止在美国销售中国汽车至少至2042年，白宫称北京对此强烈批评。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "聚焦罗伯茨警告针对法官的威胁，未涉及航空法案。",
+          "url": "https://nypost.com/2026/12/31/us-news/justice-john-roberts-warns-against-threats-to-judges-after-attacks-from-trump-and-democrats/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "强调航空安全立法由致命相撞事故推动。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "突出对华汽车禁令至2042年及北京批评。",
+          "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "强调事故致67人死亡并暴露系统性失败。",
+          "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures"
+        }
+      ],
+      "framing": "右翼来源强调事故死亡人数与“暴露失败”，中左来源侧重立法内容与北京反应，角度不同。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Justice John Roberts warns against threats to judges after attacks from Trump and Democrats",
+          "summary": "\"Even the most passionate belief in a given policy or result does not justify intimidation clothed in verbal threats,\" Roberts, 71, wrote in his annual report on the federal judiciary.",
+          "url": "https://nypost.com/2026/12/31/us-news/justice-john-roberts-warns-against-threats-to-judges-after-attacks-from-trump-and-democrats/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+          "summary": "Rotor Act establishes office to coordinate FAA and defense department, and requires use of aircraft location systems Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by investigators after a 2025 midair collision over the Potomac River. The Rotor Act establishes an office of coordination between the US Federal Aviation Administration and the Department of Defense to ensure aviation safety information is shared between agencies. Continue reading...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+          "summary": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing.",
+          "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
+          "summary": "President Donald Trump signed the ROTOR Act, mandating new collision-prevention tech nearly two years after the deadly midair collision killed 67 people.",
+          "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures"
+        }
+      ],
+      "_score": 69.55
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "特朗普援引1954年反共法案调查古巴支持者",
+      "facts": [
+        "特朗普指示司法部依据1954年《共产党控制法》调查疑似哈瓦那盟友。",
+        "总统备忘录称，美国司法部长将决定如何适用该法案。",
+        "该法由艾森豪威尔于1954年签署，曾取缔共产党；批评者称将其用于亲古巴团体“表面即违宪”。"
+      ],
+      "sources": [
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "以冷战法案历史背景切入，说明1954年立法由来。",
+          "url": "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "强调特朗普触发反共法案以针对古巴关系。",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出特朗普瞄准古巴在美共产主义盟友。",
+          "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦批评者称适用该法“表面即违宪”。",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        }
+      ],
+      "framing": "右翼来源强调“瞄准古巴共产主义盟友”，左翼来源突出批评者“违宪”指控，角度对立。",
+      "items": [
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+          "summary": "Then-US President Dwight Eisenhower signed into law the Communist Control Act, outlawing the Communist Party, in 1954.",
+          "url": "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+          "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+          "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the do",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        }
+      ],
+      "_score": 69.52
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "特朗普称正协助滞留古巴美国人撤离",
+      "facts": [
+        "特朗普称美国正努力让滞留古巴的美国人撤离，并称已听取以色列情报简报。",
+        "特朗普称情报显示古巴可能针对其佛罗里达庄园，但以色列前总理否认知情。",
+        "消息人士称，美国情报机构尚未认定古巴存在特朗普所提的导弹开发计划。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦特朗普称协助撤离及以色列情报简报争议。",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "lean": "右",
+          "angle": "突出抗议者指责美国政策并称批评古巴政权“荒谬”。",
+          "url": "https://www.foxnews.com/politics/anti-trump-protesters-blame-us-cuba-lack-freedom-call-criticism-communist-rulers-absurd"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "引共和党议员质疑特朗普能否在古巴复制委内瑞拉策略。",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "强调美国情报未认定古巴开发导弹。",
+          "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316"
+        }
+      ],
+      "framing": "右翼来源突出抗议者指责美国政策，中左来源质疑特朗普说法缺乏情报支撑，角度分歧。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "右",
+          "title": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
+          "summary": "Protesters in Washington, D.C. blamed U.S. policies for Cuba's hardships, saying Donald Trump's strikes won't free Cubans from the communist regime.",
+          "url": "https://www.foxnews.com/politics/anti-trump-protesters-blame-us-cuba-lack-freedom-call-criticism-communist-rulers-absurd"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+          "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "summary": "US intelligence agencies have not determined that Cuba has a missile development programme, said the three people, who spoke on condition of anonymity.",
+          "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316"
+        }
+      ],
+      "_score": 68.61
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "英国能源账单上涨26%，新价格上限生效",
+      "facts": [
+        "英国能源账单上涨26%，新价格上限生效，影响数百万家庭。",
+        "超过2000万户家庭将获得一次性100英镑补贴。",
+        "《卫报》称，尽管1月涨价26%，家庭仍可通过更换供应商节省开支。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出26%涨幅与2000万户一次性100英镑补贴。",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "侧重如何更换供应商及是否值得。",
+          "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦涨价与应对，BBC强调补贴，卫报侧重更换供应商。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Energy bills rise for millions as new price cap kicks in",
+          "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Energy bills jump: how to switch providers and is it worth it?",
+          "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap expected to fall by just 1% in April due to cost of grid upgrades The energy price cap in Great Britain is going up by 26% to the equivalent of £2,166 a year. However, your bills might not have to rise by the same amount. If you are paying a tariff that matches the price cap you could save money by switching to a cheaper fixed deal. And if ",
+          "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+        }
+      ],
+      "_score": 42.99
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "香港IPO市场积压超600家企业待上市",
+      "facts": [
+        "香港IPO市场有超过600家企业排队等待上市。",
+        "这被视为去年末放缓后对投资者胃口的决定性考验。",
+        "分析师预计上市节奏将趋缓并更趋平衡。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦600家排队企业及投资者胃口考验。",
+          "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year"
+        }
+      ],
+      "framing": "单一来源，南华早报聚焦IPO积压与投资者胃口考验。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+          "summary": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and pivot towards industrial, healthcare and consumer plays. While regulatory approvals from Beijing and lower valuations remained hurdles, they also said high-quality issuers with clear paths to profit...",
+          "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year"
+        }
+      ],
+      "_score": 27.84
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "BBC列出能源价格上涨时四项考量",
+      "facts": [
+        "英国家庭能源账单即将上涨。",
+        "BBC列出四项考量，称仍有办法控制支出。",
+        "细节有限，未提供具体措施或数字。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以四项考量与控支建议为报道重点。",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "单一来源，BBC以实用建议角度呈现能源涨价。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Four things to consider as energy prices soar",
+          "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 27.24
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "MarketWatch盘点年度最读个人理财故事",
+      "facts": [
+        "MarketWatch年度十大个人理财故事中，四条涉及买卖或持有住房。",
+        "最受欢迎的故事提供读者查看自身财富与同龄人对比的方式。",
+        "该文另列出2027年值得追问的九个问题。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以最读故事盘点财富对比与住房话题。",
+          "url": "WP-MKTW-0005400967"
+        }
+      ],
+      "framing": "单一来源，MarketWatch以读者阅读数据回顾个人理财话题。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+          "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+          "url": "WP-MKTW-0005400967"
+        }
+      ],
+      "_score": 26.83
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "诺里斯获颁MBE，入选国王新年荣誉名单",
+      "facts": [
+        "兰多·诺里斯在国王查尔斯三世2027年新年荣誉名单中获颁MBE。",
+        "Formula1.com称，授勋理由为对赛车运动与慈善的贡献。",
+        "Sky Sports称诺里斯与乔尼·贝尔斯托等体育明星一同入选。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "突出诺里斯加入获认可F1车手名单。",
+          "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+        },
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "将诺里斯与贝尔斯托等体育明星并列。",
+          "url": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "明确授勋理由为赛车运动与慈善贡献。",
+          "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以“比F1冠军更大成就”作评价性标题。",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "专业与官方来源角度接近，均聚焦授勋事实；Motorsport.com以“比F1冠军更大成就”作评价性标题。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Lando Norris awarded MBE in King's New Year Honours",
+          "summary": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
+          "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+        },
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "Norris, Bairstow feature on King's New Year's Honours list",
+          "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list.",
+          "url": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Norris appointed MBE in New Year Honours list",
+          "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
+          "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+          "summary": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours for services to motorsport and charity, the 27-year-old McLaren driver told BBC Sport that helping people outweighs racing glory. In a BBC Sport clip released as the honours ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 67.52
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "维斯塔潘称纽博格林赛车助其留在F1",
+      "facts": [
+        "四届F1冠军维斯塔潘称，在纽博格林赛车帮助他在2026年初留在F1。",
+        "他在Viaplay发布的赛季末采访《To The Max》中作出上述表态。",
+        "Formula1.com称红牛2026年初处境不理想，但赛季末成为状态最佳车队之一。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "聚焦维斯塔潘透露纽博格林赛车阻止其退出F1。",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "回顾红牛2026年最佳与最差时刻。",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK"
+        }
+      ],
+      "framing": "两家来源角度不同，Motorsport.com聚焦维斯塔潘个人去留，Formula1.com回顾红牛赛季起伏。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+          "summary": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the admission in To The Max, an end-of-season interview with Allard Kalff that Viaplay released on 31 December. Speaking in Dutch, Verstappen was asked when he had stopped thinking about the championship, according to excerpts ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Red Bull’s best and worst moments from 2026",
+          "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK"
+        }
+      ],
+      "_score": 37.31
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "迈凯伦2026赛季卫冕失利但收获三冠",
+      "facts": [
+        "Motorsport.com称迈凯伦两车在前两站合计仅一次发车，赛季末仍获三场大奖赛胜利、一场冲刺赛胜利和九次领奖台。",
+        "该队最终在阿布扎比错失第三名。",
+        "Formula1.com称迈凯伦以微弱差距无缘车队积分榜第三，但有积极面可带入2027年。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "强调迈凯伦开局惨淡与赛季末三冠的反差。",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "聚焦迈凯伦错失车队第三及2027年积极面。",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "framing": "两家来源角度接近，均回顾迈凯伦赛季得失，Motorsport.com更强调反差，Formula1.com侧重积极面。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+          "summary": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud of. Yet, in Abu Dhabi when it missed out on third to Red Bull in the FIA stewards' room, it felt flat. A season-long slog against Max Verstappen and Red Bull in 2025 put McLaren ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "McLaren’s best and worst moments from 2026",
+          "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "_score": 36.52
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "Sky Sports展望2027年重大体育赛事看点",
+      "facts": [
+        "Sky Sports称2027年将是重大体育年份之一。",
+        "文章列出莱德杯、英超冠军与F1世界冠军等看点。",
+        "细节有限，未提供具体赛程或预测结论。"
+      ],
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "lean": "中",
+          "angle": "以莱德杯、英超与F1冠军等看点作前瞻。",
+          "url": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more"
+        }
+      ],
+      "framing": "单一来源，Sky Sports以赛事前瞻角度列出2027年看点。",
+      "items": [
+        {
+          "outlet": "Sky Sports",
+          "lean": "中",
+          "title": "What unmissable sporting moments are coming up in 2027?",
+          "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow…",
+          "url": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more"
+        }
+      ],
+      "_score": 24.15
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "谷歌称Gemini代码在圣诞黑客事件中被盗",
+      "facts": [
+        "谷歌称，圣诞黑客事件中尖端AI代码被盗，涉及两个近期发布的Gemini模型。",
+        "CNBC称谷歌将Gemini黑客事件定性为“重大”，但未解释原因，并选择向SEC披露。",
+        "《卫报》称谷歌在AI竞赛中将用户同意视为“减速带”，并称这是10亿美元误判。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "批评谷歌将用户同意视为AI竞赛“减速带”。",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+        },
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦谷歌称事件“重大”却未解释原因及SEC披露路径。",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        },
+        {
+          "name": "The Verge",
+          "lean": "中左",
+          "angle": "突出FBI正调查Gemini代码失窃案。",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "以圣诞黑客事件中尖端AI代码被盗为标题重点。",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "左翼来源批评谷歌漠视用户同意，中性与科技来源聚焦披露方式与FBI调查，角度差异明显。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+          "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps. To juice Gemini’s growth, Google decided it was time to “go big” on AI for kids “to get to the top of ",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+        },
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        },
+        {
+          "outlet": "The Verge",
+          "lean": "中左",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 60.98
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "Meta AI负责人为贬低人类言论道歉",
+      "facts": [
+        "Meta首席AI官亚历山德·王为称AI优于“愚蠢”人类并使用侮辱性词汇道歉。",
+        "他还曾称AI可能掏空“整个人类社会”。",
+        "王称其言论被“断章取义”，并为用词道歉。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出道歉及AI可能掏空人类社会的言论。",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦泄露音频中使用侮辱性词汇并称被断章取义。",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦道歉与争议言论，卫报补充“掏空人类社会”表述。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understan",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 38.29
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "中国科技巨头AI支出2027年或迎转折",
+      "facts": [
+        "伯恩斯坦估计，中国科技巨头2026年AI支出达1740亿美元。",
+        "南华早报称，该支出趋势预计在2027年迎来转折点。",
+        "转折与对美国执行新出口管制严格程度的不确定性有关。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "聚焦1740亿美元支出与2027年转折点。",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+        }
+      ],
+      "framing": "单一来源，南华早报聚焦资本开支趋势与出口管制不确定性。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+          "summary": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the US will enforce new curbs on overseas chip access leaves analysts divided on the sector’s capital expenditure outlook. With a 90-day licensing window for existing overseas data centre leases closing in February, Chinese big tech’s access to advanced chips from...",
+          "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+        }
+      ],
+      "_score": 27.15
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "TechCrunch称AI正提出专家也觉奇怪的新数学",
+      "facts": [
+        "TechCrunch称AI可能正在提出自己的新想法。",
+        "其中包括一种奇怪的新数学。",
+        "细节有限，未提供具体数学内容或专家身份。"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "lean": "中",
+          "angle": "以AI提出奇怪新数学为标题重点。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "framing": "单一来源，TechCrunch以AI产生新数学概念为报道角度。",
+      "items": [
+        {
+          "outlet": "TechCrunch",
+          "lean": "中",
+          "title": "AI is coming up with math that even experts find strange",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "_score": 26.22
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 271,
+    "clusters": 185,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 1.5
+  },
+  "errors": [
+    {
+      "source": "Politico",
+      "feed": "politico-eu",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E2, E3, E4",
+    "F1 单一来源条目：F4",
+    "AI 单一来源条目：A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "今日四条线——美伊对峙、特朗普签署多项法案、F1年度荣誉与回顾、谷歌Gemini代码失窃——共同呈现“官方表态与事实核查之间的张力”：强硬措辞频出，但具体证据、时间表与后果仍待厘清，多家来源对同一事件的定性并不一致。",
+  "takeaways": [
+    "特朗普对伊朗的“不迫近”表态与伊朗“准备开战”的警告并存，双方都在用模糊措辞保留升级空间。",
+    "特朗普同日签署航空安全与对华汽车禁令等法案，政策动作密集但执行细节与法律争议尚未展开。",
+    "谷歌Gemini代码失窃被定性为“重大”，但公司未解释原因，FBI介入使事件从企业安全升级为执法议题。"
+  ]
+}
