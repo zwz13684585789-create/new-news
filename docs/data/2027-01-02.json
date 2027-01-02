@@ -1,0 +1,757 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:36:46+00:00",
+  "stories": [
+    {
+      "id": "P1",
+      "category": "政治",
+      "title": "美以对伊朗发动新一轮打击，德黑兰称已展开回应",
+      "facts": [
+        "法国24台称，美国与以色列周六凌晨对伊朗发动一系列轰炸，特朗普称此类攻击在现代军事时代罕见。",
+        "半岛电视台报道，以色列据称试图刺杀伊朗最高领袖，德黑兰发射导弹，海湾国家准备应对袭击。",
+        "耶路撒冷邮报称，伊朗表示“毁灭性回应”正在进行，当地媒体报告德黑兰发生21起爆炸。"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "以特朗普“现代军事时代罕见”的措辞突出打击规模。",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "聚焦刺杀最高领袖企图与海湾国家备战。",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "突出伊朗“毁灭性回应”与德黑兰21起爆炸。",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920075"
+        },
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "从油价跳涨与比特币下跌切入市场反应。",
+          "url": "WP-MKTW-0005401999"
+        }
+      ],
+      "framing": "四家来源角度差异明显：法国24台突出特朗普对打击规模的定性，半岛电视台聚焦刺杀企图与地区扩散，耶路撒冷邮报侧重伊朗回应与爆炸数字，MarketWatch则转向市场反应。",
+      "items": [
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+          "summary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Iran says ‘crushing response’ underway as local media report 21 explosions in Tehran",
+          "summary": "Sources told Tasnim that US and Israeli strikes also targeted Kataib Hezbollah headquarters in Iraq. Iran placed hospitals nationwide on high alert, Mehr reported.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920075"
+        },
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+          "url": "WP-MKTW-0005401999"
+        }
+      ],
+      "_score": 69.85
+    },
+    {
+      "id": "P2",
+      "category": "政治",
+      "title": "特朗普称伊朗接近获取化学武器材料，各方关注冲突目标",
+      "facts": [
+        "纽约邮报称，特朗普表示伊朗距获得化学武器材料仅数周，并称情报将说明他“绝对有责任采取行动”。",
+        "卫报称，特朗普在古巴导弹打击数日后、民主党控制国会开始前，以“语无伦次的长篇大论”重启对伊战争。",
+        "亚洲新闻台称，伊朗军方对美国军事基础设施发动导弹和无人机袭击，特朗普此前警告伊朗不要攻击地区能源设施。"
+      ],
+      "sources": [
+        {
+          "name": "New York Post",
+          "lean": "右",
+          "angle": "转述特朗普关于化学武器材料与“绝对责任”的说法。",
+          "url": "https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "以“疯狂与火力”批评特朗普在国内权力削弱时重启战争。",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "聚焦伊朗对美国军事基础设施的导弹与无人机袭击。",
+          "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "分析六个月外交后重启战争的目标是否仍为政权更迭。",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920085"
+        }
+      ],
+      "framing": "来源叙事分歧较大：纽约邮报转述特朗普的威胁定性，卫报以“疯狂与火力”批评其国内权力削弱下的行动，亚洲新闻台聚焦伊朗军事回应，耶路撒冷邮报则分析冲突目标是否仍为政权更迭。",
+      "items": [
+        {
+          "outlet": "New York Post",
+          "lean": "右",
+          "title": "Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says",
+          "summary": "Trump said the intelligence would make clear why he “had an absolute duty to act.”",
+          "url": "https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Iran military launch missile, drone attacks against US military infrastructure",
+          "summary": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
+          "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "Why Trump returned to war with Iran after six months of diplomacy - analysis",
+          "summary": "The question of the new round of conflict is whether there is a narrower goal that is achievable or whether the goal is still regime change.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920085"
+        }
+      ],
+      "_score": 69.81
+    },
+    {
+      "id": "P3",
+      "category": "政治",
+      "title": "英国称伯纳姆在通话中敦促替代对伊打击方案",
+      "facts": [
+        "BBC称，唐宁街10号表示伯纳姆在通话中敦促特朗普考虑对伊打击的替代方案，英国基地未用于周五晚的美方打击。",
+        "半岛电视台称，特朗普表示美国与以色列已恢复对伊朗的打击。",
+        "耶路撒冷邮报援引消息人士称，美以对伊打击计划在特朗普与艾森科特的海湖庄园会晤期间制定，重点针对伊朗核与非常规武器能力。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出伯纳姆敦促替代方案及英国基地未参与打击。",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以特朗普表态确认美以恢复对伊打击。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "lean": "中右",
+          "angle": "披露海湖庄园会晤制定打击计划及核与非常规武器目标。",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920069"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "报道特朗普与幕僚讨论新打击选项及英国从德黑兰撤员。",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+        }
+      ],
+      "framing": "四家来源角度接近但侧重不同：BBC聚焦英国外交斡旋与基地未参与，半岛电视台突出特朗普确认恢复打击，耶路撒冷邮报披露会晤与打击目标，卫报则报道特朗普与幕僚讨论新打击选项及英国撤员。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "lean": "中右",
+          "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
+          "summary": "The campaign is focused on Iran’s nuclear and unconventional weapons capabilities, amid Israeli assessments that the regime has accelerated development in both areas in recent months.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920069"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+          "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US. Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. ",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+        }
+      ],
+      "_score": 69.02
+    },
+    {
+      "id": "P4",
+      "category": "政治",
+      "title": "新年停火结束后乌克兰全境发布导弹警报，俄乌互指违约",
+      "facts": [
+        "半岛电视台称，新年停火结束后乌克兰全境发布导弹警报，俄乌双方互相指责对方数千次违反美国斡旋的停火。",
+        "法国24台称，俄乌周五互相指责对方以无人机袭击和炮击数千次违反新年停火，但48小时停火期间没有重大空袭报告，停火基本维持。",
+        "卫报称，乌克兰表示俄罗斯违反新年停火并造成六人死亡，泽连斯基称赞乌克兰的坚韧，同时提到“某些人”的“背叛”。"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lean": "中左",
+          "angle": "以全境导弹警报和双方数千次违约指控为焦点。",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "lean": "中",
+          "angle": "强调48小时停火基本维持但双方互指数千次违约。",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+        },
+        {
+          "name": "Channel NewsAsia",
+          "lean": "中",
+          "angle": "突出数千次违约指控及停火与换俘是少数具体成果。",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦乌方称俄违约致六人死亡及泽连斯基的坚韧表态。",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        }
+      ],
+      "framing": "四家来源角度接近，均围绕停火违约与相互指责，但卫报突出乌方死亡数字与泽连斯基表态，半岛电视台强调全境导弹警报，法国24台与亚洲新闻台侧重违约次数与停火基本维持。",
+      "items": [
+        {
+          "outlet": "Al Jazeera",
+          "lean": "中左",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "outlet": "France 24",
+          "lean": "中",
+          "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+        },
+        {
+          "outlet": "Channel NewsAsia",
+          "lean": "中",
+          "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+          "summary": "The pauses and a series of prisoner swaps are among the few concrete results of years of diplomacy.",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefir",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        }
+      ],
+      "_score": 63.0
+    },
+    {
+      "id": "E1",
+      "category": "经济",
+      "title": "英国能源价格上限上调26%，数百万家庭账单上涨",
+      "facts": [
+        "BBC称，能源价格上限上调26%，燃气和电力成本随天气转冷而上升，2000万家庭将获得100英镑付款。",
+        "卫报称，尽管1月价格上涨26%，家庭仍可通过更换供应商节省开支，并称数百万英国家庭面临“难以忍受”的账单上涨。",
+        "卫报称，由于电网升级成本，预计4月能源价格上限仅下降1%。"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "突出26%涨幅及2000万家庭获100英镑付款。",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "聚焦更换供应商建议与“难以忍受”的账单上涨。",
+          "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+        }
+      ],
+      "framing": "两家来源角度接近，均聚焦26%涨幅与家庭影响，但BBC突出2000万家庭获100英镑付款，卫报侧重更换供应商建议与“难以忍受”的定性。",
+      "items": [
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Energy bills jump: how to switch providers and is it worth it?",
+          "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap expected to fall by just 1% in April due to cost of grid upgrades The energy price cap in Great Britain is going up by 26% to the equivalent of £2,166 a year. However, your bills might not have to rise by the same amount. If you are paying a tariff that matches the price cap you could save money by switching to a cheaper fixed deal. And if ",
+          "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+        }
+      ],
+      "_score": 40.85
+    },
+    {
+      "id": "E2",
+      "category": "经济",
+      "title": "特朗普被指权衡对伊新打击，油价应声跳涨",
+      "facts": [
+        "卫报称，特朗普据报与安全官员会面讨论可能的大规模打击后，全球油价跳涨，布伦特原油有望以较2026年初高45%的水平收官。",
+        "BBC称，伊朗警告其“锁定并装填”，油价因特朗普讨论恢复重大作战行动的报道上涨超过6%。",
+        "BBC称，相关报道称特朗普在周三会议上讨论了恢复重大作战行动。"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "lean": "左",
+          "angle": "突出油价跳涨及布伦特原油较年初高45%的全年表现。",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+        },
+        {
+          "name": "BBC",
+          "lean": "中",
+          "angle": "聚焦伊朗“锁定并装填”警告与油价上涨超6%。",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "framing": "两家来源角度接近，均将油价跳涨与特朗普权衡对伊打击的报道相连，但卫报补充布伦特原油全年涨幅45%，BBC突出伊朗“锁定并装填”的警告与6%涨幅。",
+      "items": [
+        {
+          "outlet": "The Guardian",
+          "lean": "左",
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military ",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+        },
+        {
+          "outlet": "BBC",
+          "lean": "中",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "_score": 37.91
+    },
+    {
+      "id": "E3",
+      "category": "经济",
+      "title": "上海与香港扩大跨境黄金交易生态建设",
+      "facts": [
+        "南华早报称，上海最新五年规划将大宗商品定价权、尤其是具有战略重要性的黄金置于中心位置。",
+        "南华早报称，上海同时提出打造全球人民币资产枢纽的雄心。",
+        "南华早报称，相关使命声明明确提出发展跨境黄金交易生态。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "从上海五年规划切入，突出黄金定价权与人民币资产枢纽。",
+          "url": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem"
+        }
+      ],
+      "framing": "单一来源，南华早报从上海五年规划切入，突出黄金定价权与人民币资产枢纽目标。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
+          "summary": "When Shanghai outlined its newest five-year plan, commodity pricing power – particularly that of strategically important gold – was placed on the centre stage alongside ambitions to create a global yuan asset hub. The mission statement reads clearly: develop the international board of the Shanghai Gold Exchange (SGE) and make the yuan-denominated benchmark price more accepted in overseas markets. Unlike when the Shanghai gold benchmark price was originally launched in 2016, analysts are...",
+          "url": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem"
+        }
+      ],
+      "_score": 27.07
+    },
+    {
+      "id": "E4",
+      "category": "经济",
+      "title": "MarketWatch列出六只受税损抛售打压的股票",
+      "facts": [
+        "MarketWatch称，六只股票因税损抛售而显得有吸引力。",
+        "MarketWatch称，1月可能是投资者以健康折扣买入优质股票的时机。",
+        "MarketWatch称，税损抛售打压了这些股票的价格。"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lean": "中",
+          "angle": "以投资建议角度列出六只受税损抛售打压的股票。",
+          "url": "WP-MKTW-0005400805"
+        }
+      ],
+      "framing": "单一来源，MarketWatch以投资建议角度列出六只受税损抛售打压的股票。",
+      "items": [
+        {
+          "outlet": "MarketWatch",
+          "lean": "中",
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+          "url": "WP-MKTW-0005400805"
+        }
+      ],
+      "_score": 26.08
+    },
+    {
+      "id": "F1",
+      "category": "F1",
+      "title": "诺里斯获英国新年荣誉MBE，F1赛季复盘聚焦红牛与迈凯伦",
+      "facts": [
+        "Formula1.com称，诺里斯因对赛车运动和慈善事业的贡献，在查尔斯三世国王2027年新年荣誉名单中被任命为MBE。",
+        "Motorsport.com称，红牛从2026年“艰难”开局恢复，获得2027年热门标签，维斯塔潘在季前测试中批评2026年规则“驾驶乐趣不多”。",
+        "Motorsport.com称，迈凯伦2026年卫冕失败，但全年获得三场大奖赛胜利、一场冲刺赛胜利和九次领奖台，最终错过车队第三名。"
+      ],
+      "sources": [
+        {
+          "name": "The Race",
+          "lean": "专业",
+          "angle": "强调诺里斯加入受认可的F1车手名单。",
+          "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "突出MBE表彰赛车运动与慈善服务。",
+          "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+        },
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "以“比F1冠军更大的成就”定性该荣誉。",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "framing": "三家来源角度接近，均聚焦诺里斯获MBE，但Motorsport.com以“比F1冠军更大的成就”定性，Formula1.com突出服务赛车运动与慈善，The Race强调加入受认可F1车手名单。",
+      "items": [
+        {
+          "outlet": "The Race",
+          "lean": "专业",
+          "title": "Lando Norris awarded MBE in King's New Year Honours",
+          "summary": "Lando Norris receives an MBE in the King's New Year Honours, joining an illustrious list of F1 drivers recognised.",
+          "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Norris appointed MBE in New Year Honours list",
+          "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
+          "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"
+        },
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+          "summary": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware. Appointed a Member of the Order of the British Empire (MBE) in King Charles III’s 2027 New Year Honours for services to motorsport and charity, the 27-year-old McLaren driver told BBC Sport that helping people outweighs racing glory. In a BBC Sport clip released as the honours ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        }
+      ],
+      "_score": 43.6
+    },
+    {
+      "id": "F2",
+      "category": "F1",
+      "title": "红牛2026赛季复盘：艰难开局后获2027年热门标签",
+      "facts": [
+        "Motorsport.com称，红牛在2026年季前测试中遭遇维斯塔潘对规则的严厉批评，他称驾驶“乐趣不多”。",
+        "Motorsport.com称，红牛从“艰难”开局恢复，获得2027年热门标签。",
+        "Formula1.com称，红牛2026年开局不理想，但赛季结束时堪称F1状态最好的车队。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出维斯塔潘批评2026年规则及红牛获2027年热门标签。",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "以“状态最好车队”概括红牛赛季收尾。",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK"
+        }
+      ],
+      "framing": "两家来源角度接近，均复盘红牛2026赛季从艰难开局到强势收尾，Motorsport.com突出维斯塔潘对规则的批评与2027年热门标签，Formula1.com侧重状态最好车队的定性。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+          "summary": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of fun to be honest,” he said in Bahrain. “I would say the right word is management. It’s not very Formula 1-like. It feels a bit more like Formula E on steroids.” The four-time world champion put it bluntly ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Red Bull’s best and worst moments from 2026",
+          "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK"
+        }
+      ],
+      "_score": 36.9
+    },
+    {
+      "id": "F3",
+      "category": "F1",
+      "title": "佩雷斯称凯迪拉克不能为长期目标牺牲眼前进步",
+      "facts": [
+        "Motorsport.com称，佩雷斯警告凯迪拉克不能为长期雄心牺牲眼前进步，并称“我们是在与时间赛跑”。",
+        "Motorsport.com称，凯迪拉克由TWG Motorsports与通用汽车合作，正在费舍尔建设大型新工厂。",
+        "Formula1.com称，佩雷斯评估了其随新军凯迪拉克重返F1的高低起伏。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出佩雷斯“与时间赛跑”的警告及新工厂建设。",
+          "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "聚焦佩雷斯对重返F1高低起伏的个人评估。",
+          "url": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r"
+        }
+      ],
+      "framing": "两家来源角度接近，均围绕佩雷斯对凯迪拉克重返F1的评估，Motorsport.com突出“与时间赛跑”的警告与新工厂建设，Formula1.com侧重其个人高低起伏的评估。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+          "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of Indianapolis, as well as ramping up to design and build its own power units in Charlotte, North Carolina. At the ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "Perez evaluates the success of his return to F1 with Cadillac",
+          "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
+          "url": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r"
+        }
+      ],
+      "_score": 33.81
+    },
+    {
+      "id": "F4",
+      "category": "F1",
+      "title": "迈凯伦2026赛季复盘：卫冕失败但收获三胜九台",
+      "facts": [
+        "Motorsport.com称，迈凯伦2026年卫冕失败，但全年获得三场大奖赛胜利、一场冲刺赛胜利和九次领奖台。",
+        "Motorsport.com称，迈凯伦在阿布扎比错过车队第三名。",
+        "Formula1.com称，迈凯伦以微弱差距错过车队第三名，但为2027年留下积极因素。"
+      ],
+      "sources": [
+        {
+          "name": "Motorsport.com",
+          "lean": "专业",
+          "angle": "突出三胜九台及阿布扎比错过车队第三名。",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "name": "Formula1.com",
+          "lean": "一手",
+          "angle": "聚焦错过第三名但为2027年留下积极因素。",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "framing": "两家来源角度接近，均复盘迈凯伦2026赛季的起伏，Motorsport.com突出三胜九台与阿布扎比失第三，Formula1.com侧重错过第三名但留下积极因素。",
+      "items": [
+        {
+          "outlet": "Motorsport.com",
+          "lean": "专业",
+          "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+          "summary": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine further podiums was a turnaround to be proud of. Yet, in Abu Dhabi when it missed out on third to Red Bull in the FIA stewards' room, it felt flat. A season-long slog against Max Verstappen and Red Bull in 2025 put McLaren ... Keep reading",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www"
+        },
+        {
+          "outlet": "Formula1.com",
+          "lean": "一手",
+          "title": "McLaren’s best and worst moments from 2026",
+          "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027.",
+          "url": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        }
+      ],
+      "_score": 32.6
+    },
+    {
+      "id": "A1",
+      "category": "AI",
+      "title": "CNBC称行业经验可助求职者获得AI工作",
+      "facts": [
+        "CNBC称，AI初创公司正在招聘具备行业知识的人才，而不仅是工程技能。",
+        "CNBC称，行业经验可以帮助求职者获得理想的AI工作。",
+        "CNBC称，AI初创公司对行业专长的招聘需求上升。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "从求职建议角度强调行业经验在AI招聘中的价值。",
+          "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+        }
+      ],
+      "framing": "单一来源，CNBC从求职建议角度强调行业经验在AI招聘中的价值。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "Domain experts: How industry experience can help you land your dream AI job",
+          "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+          "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+        }
+      ],
+      "_score": 27.9
+    },
+    {
+      "id": "A2",
+      "category": "AI",
+      "title": "纽约RAISE法案生效，六家主要AI实验室受监管",
+      "facts": [
+        "CNBC称，纽约州RAISE法案于周五生效，该AI安全法于2025年通过。",
+        "CNBC称，OpenAI、Anthropic、谷歌、Meta等六家主要AI实验室将面临更严格的安全事件报告要求。",
+        "CNBC称，该法案对AI公司实施监管。"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lean": "中",
+          "angle": "聚焦RAISE法案生效、六家实验室及安全事件报告要求。",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        }
+      ],
+      "framing": "单一来源，CNBC聚焦RAISE法案生效时间、适用对象与安全事件报告要求。",
+      "items": [
+        {
+          "outlet": "CNBC",
+          "lean": "中",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        }
+      ],
+      "_score": 25.96
+    },
+    {
+      "id": "A3",
+      "category": "AI",
+      "title": "南华早报称美国AI模型领先但北京仍有优势",
+      "facts": [
+        "南华早报称，美国AI模型再次领先中国同行。",
+        "南华早报称，两年前DeepSeek的R1模型在多项推理测试中与OpenAI的o1匹敌，曾引发全球关注。",
+        "南华早报称，到2026年7月，最强中国模型为月之暗面的Kimi。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "从模型对比切入，指出美国领先但北京仍有优势。",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge"
+        }
+      ],
+      "framing": "单一来源，南华早报从模型对比切入，既指出美国模型领先，也强调北京仍有优势。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "US AI models are pulling ahead, but Beijing still has an edge",
+          "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth. In December, a separate assessment by the China...",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge"
+        }
+      ],
+      "_score": 25.15
+    },
+    {
+      "id": "A4",
+      "category": "AI",
+      "title": "小红书以Dots模型低调推进AI布局",
+      "facts": [
+        "南华早报称，小红书以生活方式应用闻名，但其开源AI模型在Hugging Face上已积累近1100万次下载。",
+        "南华早报称，这家总部位于上海的公司成为AI领域一个不太可能的参与者。",
+        "南华早报称，小红书正以Dots模型低调推进AI布局。"
+      ],
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "lean": "中",
+          "angle": "从开源模型近1100万次下载切入，突出低调AI布局。",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
+        }
+      ],
+      "framing": "单一来源，南华早报从开源模型下载量切入，突出小红书在AI领域的低调布局。",
+      "items": [
+        {
+          "outlet": "South China Morning Post",
+          "lean": "中",
+          "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+          "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. Known domestically as Xiaohongshu, the company is driving that push through Dots Studio, its artificial intelligence division, and its AI search platform Dots – a name it happens to share with US start-up OpenAI’s...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
+        }
+      ],
+      "_score": 24.4
+    }
+  ],
+  "stats": {
+    "feeds_ok": 41,
+    "feeds_failed": 3,
+    "items": 241,
+    "clusters": 154,
+    "stories": 16,
+    "feeds_total": 44,
+    "errors": 3,
+    "elapsed_sec": 1.7
+  },
+  "errors": [
+    {
+      "source": "Arab News",
+      "feed": "arabnews",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico",
+      "feed": "politico-eu",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VentureBeat",
+      "feed": "venturebeat-ai",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "warnings": [
+    "经济 单一来源条目：E3, E4",
+    "AI 单一来源条目：A1, A2, A3, A4"
+  ],
+  "llm_used": true,
+  "llm_provider": "deepseek",
+  "lede": "新年伊始，多条线索同时指向外部冲击与内部调整：中东军事行动牵动能源与外交，英国能源账单上涨，F1赛季复盘与车手荣誉并行，AI监管落地与中美模型竞争延续。各条线均以具体动作和数字呈现，而非宏大判断。",
+  "takeaways": [
+    "中东冲突的报道重心从军事行动转向外交斡旋与能源市场反应，信息碎片化明显。",
+    "英国能源价格上限上调与油价波动叠加，家庭与企业成本压力成为经济线共同底色。",
+    "F1报道以赛季复盘和车手个人荣誉为主，竞技叙事让位于人物与团队长期规划。",
+    "AI领域监管落地与模型竞争并行，行业招聘与开源生态成为观察产业走向的切口。"
+  ]
+}
